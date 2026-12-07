@@ -28,7 +28,7 @@
 The notes are written for undergraduate and postgraduate students, and for anyone who wants a compact, referenced overview of the field. They are part of [anv.life](https://anv.life) (Analysis Venue), alongside the tutorials on Linux, bacterial genomics and metagenomics.
 
 > [!NOTE]
-> Most of the text is drafted with Claude (Opus 5.5) and curated, fact-checked and edited by me. Each chapter lists the works it cites, so claims can be checked against the original sources.
+> Drafted using Claude (Opus 5.5). Curated, fact-checked and edited by me. Each chapter lists the works it cites, so claims can be checked against the original sources.
 
 > **Status:** early draft. Chapters are added one part at a time. The table below is the plan, not yet the finished book.
 
