@@ -1,0 +1,18 @@
+# Bacterial Taxonomy and Identification {#sec-bacterial-taxonomy-and-identification}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.2  Basis for classification of bacteria: morphological, biochemical, metabolic and molecular criteria
+  I.3  Major taxonomical groups of bacteria
+  I.18  Identification of bacteria: biochemical, serological and molecular methods
+Sections marked .beyond go past the syllabus.
+-->
+
+## Basis of classification {#sec-basis-of-classification}
+
+## Major taxonomic groups of bacteria {#sec-major-taxonomic-groups-of-bacteria}
+
+## Biochemical identification {#sec-biochemical-identification}
+
+## Serological and molecular identification {#sec-serological-and-molecular-identification}
+

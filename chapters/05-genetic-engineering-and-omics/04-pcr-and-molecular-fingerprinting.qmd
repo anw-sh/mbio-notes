@@ -1,0 +1,22 @@
+# PCR and Molecular Fingerprinting {#sec-pcr-and-molecular-fingerprinting}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  XII.3  PCR-dependent approaches: RFLP, AFLP, T-RFLP, ARDRA, RISA, DGGE/TGGE, real-time PCR
+  X.1  DNA fingerprinting and applications; detection of sequences at the gross level
+  X.2  SNPs and their importance; forensic applications of VNTRs
+  X.3  RFLP, RAPD and AFLP
+  XII.4  PCR-independent amplification: multiple displacement amplification (MDA)
+Sections marked .beyond go past the syllabus.
+-->
+
+## PCR and real-time PCR {#sec-pcr-and-real-time-pcr}
+
+## DNA fingerprinting, VNTRs and SNPs {#sec-dna-fingerprinting-vntrs-and-snps}
+
+## RFLP, RAPD and AFLP {#sec-rflp-rapd-and-aflp}
+
+## Community profiling: T-RFLP, ARDRA, RISA and DGGE/TGGE {#sec-community-profiling-t-rflp-ardra-risa}
+
+## PCR-independent amplification (MDA) {#sec-pcr-independent-amplification-mda}
+

@@ -1,0 +1,15 @@
+# Lymphocytes and Their Receptors {#sec-lymphocytes-and-their-receptors}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  II.4  Origin, biology and maturation of B and T lymphocytes (T-dependent and T-independent)
+  II.10  B and T cell receptors
+Sections marked .beyond go past the syllabus.
+-->
+
+## Origin and maturation of B cells {#sec-origin-and-maturation-of-b-cells}
+
+## Origin and maturation of T cells {#sec-origin-and-maturation-of-t-cells}
+
+## B-cell and T-cell receptors {#sec-b-cell-and-t-cell-receptors}
+

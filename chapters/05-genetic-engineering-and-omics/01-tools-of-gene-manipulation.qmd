@@ -1,0 +1,15 @@
+# Tools of Gene Manipulation {#sec-tools-of-gene-manipulation}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VI.2  Isolation and purification of RNA and DNA (genomic and plasmid)
+  VI.1  Core techniques of gene manipulation; generation of DNA fragments
+Sections marked .beyond go past the syllabus.
+-->
+
+## Isolation and purification of DNA and RNA {#sec-isolation-and-purification-of-dna}
+
+## Restriction enzymes and generating DNA fragments {#sec-restriction-enzymes-and-generating-dna}
+
+## Cloning vectors and core techniques {#sec-cloning-vectors-and-core-techniques}
+

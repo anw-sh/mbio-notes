@@ -1,0 +1,12 @@
+# Microalgae and Protozoa {#sec-microalgae-and-protozoa}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.10  Microalgae
+Sections marked .beyond go past the syllabus.
+-->
+
+## Microalgae {#sec-microalgae}
+
+## Protozoa {#sec-protozoa .beyond}
+

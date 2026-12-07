@@ -1,0 +1,16 @@
+# Gene Cloning and Libraries {#sec-gene-cloning-and-libraries}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VI.3  Construction of cDNA and genomic libraries
+  VI.4  Introduction of cloned genes into hosts
+  VI.5  Screening and detection of recombinant clones: genetic and immunochemical methods
+Sections marked .beyond go past the syllabus.
+-->
+
+## Genomic and cDNA libraries {#sec-genomic-and-cdna-libraries}
+
+## Introducing cloned genes into hosts {#sec-introducing-cloned-genes-into-hosts}
+
+## Screening recombinant clones {#sec-screening-recombinant-clones}
+

@@ -1,0 +1,14 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+$font-family-sans-serif: Inter, system-ui, sans-serif;
+$font-family-monospace: "Fira Code", monospace;
+$primary: #5978F6;
+$info: #0090C1;
+$link-color: #4862FE;
+$body-color: #E6E0E9;
+$body-bg: #1B161E;
+
+/*-- scss:rules --*/
+.sidebar-title > a {
+  display: none;
+}

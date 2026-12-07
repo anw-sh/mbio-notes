@@ -1,0 +1,18 @@
+# Downstream Processing {#sec-downstream-processing}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VII.3  Processing of intracellular and extracellular products
+  VII.4  Cell disruption: mechanical and non-mechanical
+  VII.5  Enrichment: precipitation (salts, solvents, polymers), extractive separations, aqueous two-phase, counter-current and supercritical extraction
+Sections marked .beyond go past the syllabus.
+-->
+
+## Intracellular and extracellular products {#sec-intracellular-and-extracellular-products}
+
+## Cell disruption {#sec-cell-disruption}
+
+## Precipitation {#sec-precipitation}
+
+## Extractive separations {#sec-extractive-separations}
+

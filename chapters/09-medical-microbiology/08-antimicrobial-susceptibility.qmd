@@ -1,0 +1,15 @@
+# Antimicrobial Susceptibility and Resistance {#sec-antimicrobial-susceptibility}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.17  Antimicrobial sensitivity tests
+  III.18  Antimicrobial resistance
+Sections marked .beyond go past the syllabus.
+-->
+
+## Antimicrobial susceptibility tests {#sec-antimicrobial-susceptibility-tests}
+
+## Mechanisms of resistance {#sec-mechanisms-of-resistance}
+
+## Spread and surveillance of resistance {#sec-spread-and-surveillance-of-resistance}
+

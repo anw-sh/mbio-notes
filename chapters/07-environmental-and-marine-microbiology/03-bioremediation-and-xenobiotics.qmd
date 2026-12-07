@@ -1,0 +1,24 @@
+# Bioremediation and Xenobiotics {#sec-bioremediation-and-xenobiotics}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IX.2  Bioremediation: ex situ and in situ, intrinsic and engineered; hazardous waste and heavy-metal sites
+  IX.3  Degradation of xenobiotics: oil slicks, detergents, plastics; recalcitrant pesticides (DDT)
+  IX.4  Biopolymers and the superbug
+  IX.5  Applications: replacing petrochemicals, reversing global warming
+  IX.6  Fate of engineered microorganisms in the environment
+Sections marked .beyond go past the syllabus.
+-->
+
+## In situ and ex situ bioremediation {#sec-in-situ-and-ex-situ-bioremediation}
+
+## Hazardous waste and heavy-metal sites {#sec-hazardous-waste-and-heavy-metal-sites}
+
+## Degradation of oil, detergents, plastics and pesticides {#sec-degradation-of-oil-detergents-plastics}
+
+## Biopolymers and the superbug {#sec-biopolymers-and-the-superbug}
+
+## Replacing petrochemicals and reversing global warming {#sec-replacing-petrochemicals-and-reversing}
+
+## Fate of engineered microorganisms {#sec-fate-of-engineered-microorganisms}
+

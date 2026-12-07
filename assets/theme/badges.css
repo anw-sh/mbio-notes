@@ -1,0 +1,167 @@
+/* Organism and section badges (filters/badges.lua). Colours: anv.life "Vivid" palette. */
+.mb-badge {
+  display: inline-block;
+  margin-left: .3em;
+  padding: .1em .45em;
+  border-radius: .4em;
+  font-size: .72em;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  vertical-align: .12em;
+  text-decoration: none !important;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 13%, transparent);
+}
+.mb-badge > i { margin-right: .25em; vertical-align: -.125em; }
+.mb-badge:hover { background: color-mix(in srgb, var(--c) 24%, transparent); }
+.mb-badge::after { content: none !important; }          /* no external-link arrow */
+
+/* Section badges: outlined, so they don't read as organism tags */
+.mb-sec {
+  font-size: .5em;
+  vertical-align: .35em;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--c) 45%, transparent);
+}
+
+/* Keep the TOC and sidebar clean */
+#TOC .mb-badge, .sidebar .mb-badge, .quarto-page-breadcrumbs .mb-badge { display: none; }
+#TOC .mb-sec-wrap, .sidebar .mb-sec-wrap, .quarto-page-breadcrumbs .mb-sec-wrap { display: none; }   /* section-badge text left in the TOC copy */
+
+/* Light mode */
+.b-gp        { --c: #7B2CBF; }
+.b-gn        { --c: #C9184A; }
+.b-acid-fast { --c: #D14519; }
+.b-no-wall   { --c: #5F5664; }
+.b-yeast     { --c: #A85A12; }
+.b-mould     { --c: #13864D; }
+.b-dimorphic { --c: #8A6200; }
+.b-dsdna, .b-ssdna { --c: #006082; }                          /* DNA viruses */
+.b-dsrna, .b-ssrna-pos, .b-ssrna-neg { --c: #3A3FB8; }        /* RNA viruses */
+.b-bsl1      { --c: #13864D; }
+.b-bsl2      { --c: #8A6200; }
+.b-bsl3      { --c: #C45A00; }
+.b-bsl4      { --c: #D14519; }
+.b-exam      { --c: #1C209C; }
+.b-beyond    { --c: #5F5664; }
+
+/* Optional tags: neutral grey so they don't compete with the main tags */
+:is(.mb-g-other, .mb-g-nutrition, .mb-g-biochem, .mb-g-oxygen, .mb-g-applied) { --c: #6B6470; }
+.b-who-critical { --c: #D14519; }
+.b-who-high     { --c: #C45A00; }
+.b-who-medium   { --c: #8A6200; }
+
+/* Dark mode (Quarto adds .quarto-dark to <body>) */
+body.quarto-dark .b-gp        { --c: #A55DF0; }
+body.quarto-dark .b-gn        { --c: #EA4164; }
+body.quarto-dark .b-acid-fast { --c: #E0532A; }
+body.quarto-dark .b-no-wall   { --c: #B8AFBD; }
+body.quarto-dark .b-yeast     { --c: #F28C28; }
+body.quarto-dark .b-mould     { --c: #3FB37A; }
+body.quarto-dark .b-dimorphic { --c: #E0B04A; }
+body.quarto-dark :is(.b-dsdna, .b-ssdna) { --c: #33B5E0; }
+body.quarto-dark :is(.b-dsrna, .b-ssrna-pos, .b-ssrna-neg) { --c: #8C96FF; }
+body.quarto-dark .b-bsl1      { --c: #3FB37A; }
+body.quarto-dark .b-bsl2      { --c: #F4D35E; }
+body.quarto-dark .b-bsl3      { --c: #F28C28; }
+body.quarto-dark .b-bsl4      { --c: #E0532A; }
+body.quarto-dark .b-exam      { --c: #5978F6; }
+body.quarto-dark .b-beyond    { --c: #C9BFCF; }
+body.quarto-dark :is(.mb-g-other, .mb-g-nutrition, .mb-g-biochem, .mb-g-oxygen, .mb-g-applied) { --c: #B8AFBD; }
+body.quarto-dark .b-who-critical { --c: #E0532A; }
+body.quarto-dark .b-who-high     { --c: #F28C28; }
+body.quarto-dark .b-who-medium   { --c: #E0B04A; }
+
+
+/* Custom icons (scripts: make_icons.py). Drawn with currentColor, like anv.life's .anv-i */
+.mb-badge > .mb-i,
+.mb-i {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  background-color: currentColor;
+  -webkit-mask: var(--i) center / contain no-repeat;
+  mask: var(--i) center / contain no-repeat;
+}
+.mb-i-yeast { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cellipse%20cx%3D%229.6%22%20cy%3D%229.8%22%20rx%3D%224.4%22%20ry%3D%224.8%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%224.7%22%20cy%3D%224.4%22%20r%3D%222.4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2210.2%22%20cy%3D%2210.4%22%20r%3D%221.3%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-mould { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M8%2015V8.6M4.6%207.6A3.6%203.6%200%200%201%2011.4%207.6%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20fill%3D%22%23000%22%3E%3Ccircle%20cx%3D%223.4%22%20cy%3D%225.6%22%20r%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%225.2%22%20cy%3D%223.2%22%20r%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%222.2%22%20r%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2210.8%22%20cy%3D%223.2%22%20r%3D%22.9%22%2F%3E%3Ccircle%20cx%3D%2212.6%22%20cy%3D%225.6%22%20r%3D%22.9%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); }
+.mb-i-dimorphic { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%224.2%22%20cy%3D%2210.6%22%20r%3D%222.9%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M8.8%2014H14.6M11.7%2014V7.4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2211.7%22%20cy%3D%225.2%22%20r%3D%222.1%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-dsdna { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.5%203.5H14.5M1.5%2012.5H14.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.2%2012.5V9M2.2%207V3.5M5.4%2012.5V10.3M5.4%208.3V3.5M8.6%2012.5V7.4M8.6%205.4V3.5M12.4%2012.5V9.6M12.4%207.6V3.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%22.75%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-dsrna { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.5%203.5H14.5M1.5%2012.5H14.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.2%2012.5V9M2.2%207V3.5M5.4%2012.5V10.3M5.4%208.3V3.5M8.6%2012.5V7.4M8.6%205.4V3.5M12.4%2012.5V11M12.4%205V3.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%22.75%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.0%206.3V8.299999999999999a1.4%201.4%200%200%200%202.8%200V6.3%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-ssdna { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.5%203.5H14.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.2%203.5V12.5M5.4%203.5V8M8.6%203.5V10.8M12.4%203.5V7.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%22.75%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-ssrna-pos { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.5%203.5H14.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.2%203.5V12.5M5.4%203.5V8M8.6%203.5V10.8M12.4%203.5V5.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%22.75%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.0%207.999999999999999V9.999999999999998a1.4%201.4%200%200%200%202.8%200V7.999999999999999%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-ssrna-neg { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.5%2012.5H14.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M13.8%2012.5V3.5M10.6%2012.5V8M7.4%2012.5V5.2M3.6%2012.5V10.8%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%22.75%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.2%204.6V6.6a1.4%201.4%200%200%200%202.8%200V4.6%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-archaea { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20x%3D%222.5%22%20y%3D%222.5%22%20width%3D%2211%22%20height%3D%2211%22%20rx%3D%223%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%221.3%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-protozoa { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M8%202.5C10.5%202.5%2011%204.6%2012.8%205.2S14.6%208.6%2013.4%2010.2%2012%2013.6%209.2%2013.4%205%2014.4%203.6%2012.4%201.4%209.6%202.4%207.4%205.4%202.5%208%202.5Z%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%227.6%22%20cy%3D%228.4%22%20r%3D%221.6%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-alga { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cellipse%20cx%3D%228%22%20cy%3D%2210%22%20rx%3D%224%22%20ry%3D%224.4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%205.8C6%203.8%204.6%202.6%202.8%202.2M9%205.8C10%203.8%2011.4%202.6%2013.2%202.2M5.4%2010.4A2.6%202.6%200%200%200%2010.6%2010.4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2210.4%22%20cy%3D%228%22%20r%3D%22.7%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-prion { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M2%204.2H11.6L4.4%208H12.6L5.4%2011.8H14%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-test-tube { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5.6%201.5H10.4M6.6%201.5V12.2a1.4%201.4%200%200%200%202.8%200V1.5M6.6%207.6H9.4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-haem-alpha { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%222.2%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%225.6%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%221.3%201.3%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-haem-beta { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%222.2%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%225.8%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-haem-gamma { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%222.6%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-spore { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20x%3D%222%22%20y%3D%225.4%22%20width%3D%2212%22%20height%3D%225.2%22%20rx%3D%222.6%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cellipse%20cx%3D%2211.2%22%20cy%3D%228%22%20rx%3D%221.5%22%20ry%3D%221.7%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-capsule { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20x%3D%223.6%22%20y%3D%225.8%22%20width%3D%228.8%22%20height%3D%224.4%22%20rx%3D%222.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Crect%20x%3D%221.6%22%20y%3D%223.8%22%20width%3D%2212.8%22%20height%3D%228.4%22%20rx%3D%224.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-dasharray%3D%221.3%201.3%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-motile { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20x%3D%226%22%20y%3D%225.8%22%20width%3D%228.6%22%20height%3D%224.4%22%20rx%3D%222.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M6%208C5.2%206.6%204.4%209.4%203.6%208S2%206.6%201.2%208%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-non-motile { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20x%3D%223%22%20y%3D%225.8%22%20width%3D%2210%22%20height%3D%224.4%22%20rx%3D%222.2%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-o2-aerobe { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5.5%201.5V12a2.5%202.5%200%200%200%205%200V1.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%223%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%223%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%224.3%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-o2-anaerobe { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5.5%201.5V12a2.5%202.5%200%200%200%205%200V1.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2211.4%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%2211.4%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2212.8%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-o2-facultative { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5.5%201.5V12a2.5%202.5%200%200%200%205%200V1.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%223%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%223%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%224.3%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%227.2%22%20cy%3D%227.4%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228.8%22%20cy%3D%229.8%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2212.6%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-o2-microaerophile { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5.5%201.5V12a2.5%202.5%200%200%200%205%200V1.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%226.9%22%20cy%3D%225.8%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%225.8%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%229.1%22%20cy%3D%225.8%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-o2-aerotolerant { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5.5%201.5V12a2.5%202.5%200%200%200%205%200V1.5%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%223.4%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%226.3%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%229.2%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2212.1%22%20r%3D%220.7%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E"); }
+
+/* Shape (cell morphology): persistent tag #1, next to the stain tag.
+   One hue per shape family, shaded within the family (two-tone icons: outline + soft fill).
+   Hues avoid the stain colours (purple, crimson, orange-red, magenta, grey).
+     cocci  = cerulean blue   rods = amber   spirals = teal   other forms = slate */
+.mb-g-shape { --c: #4A5568; }
+.b-coccus        { --c: #2398C6; }
+.b-diplococci    { --c: #0A7FAD; }
+.b-streptococci  { --c: #006A92; }
+.b-staphylococci { --c: #005577; }
+.b-rod           { --c: #A67C00; }
+.b-coccobacillus { --c: #C48F00; }
+.b-vibrio        { --c: #85620A; }
+.b-spirillum     { --c: #0F8C8C; }
+.b-spirochaete   { --c: #0A6B6B; }
+.b-pleomorphic   { --c: #5A6577; }
+.b-branching     { --c: #3E4A5C; }
+body.quarto-dark .b-coccus        { --c: #8AD8F4; }
+body.quarto-dark .b-diplococci    { --c: #5CC6EC; }
+body.quarto-dark .b-streptococci  { --c: #33AFDD; }
+body.quarto-dark .b-staphylococci { --c: #1A96C6; }
+body.quarto-dark .b-rod           { --c: #E8B931; }
+body.quarto-dark .b-coccobacillus { --c: #F5D26B; }
+body.quarto-dark .b-vibrio        { --c: #CF9C1C; }
+body.quarto-dark .b-spirillum     { --c: #4FD0D0; }
+body.quarto-dark .b-spirochaete   { --c: #2AAFAF; }
+body.quarto-dark .b-pleomorphic   { --c: #B4BECB; }
+body.quarto-dark .b-branching     { --c: #95A1B1; }
+
+/* Gram-variable stain (e.g. Gardnerella) */
+.b-gv { --c: #A23B8C; }
+body.quarto-dark .b-gv { --c: #E07CC8; }
+
+/* Shape icons */
+.mb-i-coccus { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%225.2%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-diplococci { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%224.9%22%20cy%3D%228%22%20r%3D%223.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2211.1%22%20cy%3D%228%22%20r%3D%223.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-streptococci { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%222.7%22%20cy%3D%2210.6%22%20r%3D%221.95%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%226.25%22%20cy%3D%228.8%22%20r%3D%221.95%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%229.8%22%20cy%3D%227.0%22%20r%3D%221.95%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2213.35%22%20cy%3D%225.2%22%20r%3D%221.95%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-staphylococci { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Ccircle%20cx%3D%225.2%22%20cy%3D%225.2%22%20r%3D%222.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%229.8%22%20cy%3D%224.9%22%20r%3D%222.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%223.2%22%20cy%3D%229.6%22%20r%3D%222.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%227.6%22%20cy%3D%229.2%22%20r%3D%222.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%229.2%22%20r%3D%222.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%225.6%22%20cy%3D%2213.4%22%20r%3D%222.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%2213.4%22%20r%3D%222.1%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-rod { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20x%3D%220.6%22%20y%3D%225.9%22%20width%3D%2214.8%22%20height%3D%224.2%22%20rx%3D%222.1%22%20transform%3D%22rotate%28-35%208%208%29%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-coccobacillus { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Crect%20x%3D%223.2%22%20y%3D%225.2%22%20width%3D%229.6%22%20height%3D%225.6%22%20rx%3D%222.8%22%20transform%3D%22rotate%28-35%208%208%29%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-vibrio { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.22%2010.95%20A7.8%207.8%200%200%201%209.22%206.24%20A2.2%202.2%200%200%201%208.76%2010.62%20A3.4%203.4%200%200%200%205.27%2012.67%20A2.2%202.2%200%200%201%201.22%2010.95%20Z%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.19%208.43%20c.7-1%201.2.6%201.8-.2.45-.6.7-1.1%201.1-.95%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%220.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-spirillum { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.4%209.6C2.6%204.2%205.4%204.2%206.2%208S9.8%2011.8%2010.8%208%2013.6%204.2%2014.6%207%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-spirochaete { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.20%208.44%20L1.43%209.33%20L1.65%209.70%20L1.88%209.31%20L2.11%208.29%20L2.33%207.11%20L2.56%206.32%20L2.79%206.27%20L3.01%206.91%20L3.24%207.87%20L3.47%208.60%20L3.69%208.66%20L3.92%207.97%20L4.15%206.83%20L4.37%205.77%20L4.60%205.28%20L4.83%205.58%20L5.05%206.44%20L5.28%207.39%20L5.51%207.90%20L5.73%207.65%20L5.96%206.74%20L6.19%205.60%20L6.41%204.77%20L6.64%204.66%20L6.87%205.28%20L7.09%206.29%20L7.32%207.15%20L7.55%207.39%20L7.77%206.87%20L8.00%205.84%20L8.23%204.82%20L8.45%204.32%20L8.68%204.59%20L8.91%205.49%20L9.13%206.55%20L9.36%207.24%20L9.59%207.20%20L9.81%206.46%20L10.04%205.42%20L10.27%204.62%20L10.49%204.49%20L10.72%205.12%20L10.95%206.21%20L11.17%207.22%20L11.40%207.67%20L11.63%207.35%20L11.85%206.46%20L12.08%205.50%20L12.31%204.99%20L12.53%205.24%20L12.76%206.17%20L12.99%207.33%20L13.21%208.19%20L13.44%208.34%20L13.67%207.77%20L13.89%206.81%20L14.12%206.02%20L14.35%205.85%20L14.57%206.45%20L14.80%207.56%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-pleomorphic { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M3.4%205.2C4.6%202.6%208.2%203.4%209%205.2S12.6%204%2013.6%206.6%2011.6%2010.8%2012.4%2012.4%208.6%2014%207.2%2012.6%202.6%2013.6%202.4%2010.8%202.4%207.4%203.4%205.2Z%22%20fill%3D%22%23000%22%20fill-opacity%3D%22.38%22%20stroke%3D%22%23000%22%20stroke-width%3D%221%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+.mb-i-branching { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M2%2013.5%207.5%208%2013.5%208M7.5%208%207.5%202.5M10.5%208%2013%204.5M4.8%2010.7%202%208.4%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); }
+
+
+/* Icon-only badges (shape and stain): the name is in the tooltip and aria-label */
+.mb-badge.mb-icon-only {
+  padding: .12em .32em;
+  margin-left: .2em;
+}
+.mb-badge.mb-icon-only + .mb-badge.mb-icon-only { margin-left: .15em; }
+.mb-badge.mb-icon-only > i,
+.mb-badge.mb-icon-only > .mb-i { margin-right: 0; font-size: 1.15em; }

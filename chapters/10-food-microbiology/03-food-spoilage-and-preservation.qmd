@@ -1,0 +1,24 @@
+# Food Spoilage and Preservation {#sec-food-spoilage-and-preservation}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VIII.4  Preservation and spoilage of fish, poultry and meat
+  VIII.5  Preservation and spoilage of milk and dairy products
+  VIII.6  Preservation and spoilage of fruits and vegetables
+  VIII.7  Preservation and spoilage of cereals and cereal products
+  VIII.8  Canning and packaging of foods
+Sections marked .beyond go past the syllabus.
+-->
+
+## Principles of food preservation {#sec-principles-of-food-preservation}
+
+## Fish, poultry and meat {#sec-fish-poultry-and-meat}
+
+## Milk and dairy products {#sec-milk-and-dairy-products}
+
+## Fruits and vegetables {#sec-fruits-and-vegetables}
+
+## Cereals and cereal products {#sec-cereals-and-cereal-products}
+
+## Canning and packaging {#sec-canning-and-packaging}
+

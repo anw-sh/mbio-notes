@@ -1,0 +1,13 @@
+# Staphylococci and Streptococci {#sec-staphylococci-and-streptococci}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.3  Staphylococci
+  III.4  Streptococci
+Sections marked .beyond go past the syllabus.
+-->
+
+## Staphylococcus {#sec-staphylococcus}
+
+## Streptococcus {#sec-streptococcus}
+

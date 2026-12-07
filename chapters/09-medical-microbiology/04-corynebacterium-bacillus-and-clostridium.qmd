@@ -1,0 +1,16 @@
+# Corynebacterium, Bacillus and Clostridium {#sec-corynebacterium-bacillus-and-clostridium}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.6  Corynebacterium
+  III.7  Bacillus
+  III.8  Clostridium
+Sections marked .beyond go past the syllabus.
+-->
+
+## Corynebacterium {#sec-corynebacterium}
+
+## Bacillus {#sec-bacillus}
+
+## Clostridium {#sec-clostridium}
+

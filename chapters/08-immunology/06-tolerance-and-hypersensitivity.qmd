@@ -1,0 +1,19 @@
+# Tolerance and Hypersensitivity {#sec-tolerance-and-hypersensitivity}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  II.16  Immunological tolerance and tolerance induction
+  II.15  Hypersensitivity: type I (anaphylactic), type II (cytotoxic), type III (immune complex), type IV (DTH)
+Sections marked .beyond go past the syllabus.
+-->
+
+## Immunological tolerance and its induction {#sec-immunological-tolerance-and-its}
+
+## Type I hypersensitivity {#sec-type-i-hypersensitivity}
+
+## Type II hypersensitivity {#sec-type-ii-hypersensitivity}
+
+## Type III hypersensitivity {#sec-type-iii-hypersensitivity}
+
+## Type IV hypersensitivity {#sec-type-iv-hypersensitivity}
+

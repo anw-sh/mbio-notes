@@ -1,0 +1,8 @@
+# Microbial Ecology and Biogeochemical Cycles {#sec-microbial-ecology-and-biogeochemical}
+
+<!-- Beyond the syllabus: background for the chapters that follow. -->
+
+## Microbial communities and habitats {#sec-microbial-communities-and-habitats .beyond}
+
+## Carbon, nitrogen, sulfur and phosphorus cycles {#sec-carbon-nitrogen-sulfur-and-phosphorus .beyond}
+

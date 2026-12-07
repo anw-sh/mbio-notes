@@ -1,0 +1,13 @@
+# Fermentation Technology {#sec-fermentation-technology}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VII.1  Types of fermentation: surface, solid-state, submerged, batch, fed-batch, continuous
+  VII.2  Scale-up of fermentation
+Sections marked .beyond go past the syllabus.
+-->
+
+## Types of fermentation processes {#sec-types-of-fermentation-processes}
+
+## Scale-up of fermentation {#sec-scale-up-of-fermentation}
+

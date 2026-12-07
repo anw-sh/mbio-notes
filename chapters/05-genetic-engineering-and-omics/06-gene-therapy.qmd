@@ -1,0 +1,14 @@
+# Gene Therapy {#sec-gene-therapy}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  X.7  Suicide gene therapy, gene replacement, gene targeting; gene therapy and its applications
+Sections marked .beyond go past the syllabus.
+-->
+
+## Gene replacement and gene targeting {#sec-gene-replacement-and-gene-targeting}
+
+## Suicide gene therapy {#sec-suicide-gene-therapy}
+
+## Applications and limitations of gene therapy {#sec-applications-and-limitations-of-gene}
+

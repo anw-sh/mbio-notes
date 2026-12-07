@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 10 124 124" width="124" height="124" role="img" aria-label="microBiology Notes">
+  <title>microBiology Notes</title>
+  <circle cx="65" cy="72" r="56" fill="none" stroke="#0090C1" stroke-width="4"/><circle cx="65" cy="72" r="49" fill="none" stroke="#0090C1" stroke-width="2" opacity=".45"/><g transform="translate(55 56) rotate(30) scale(0.5)">
+    
+    <g stroke="#7B2CBF" stroke-width="3" stroke-linecap="round"><line x1="-14" y1="-20" x2="-18" y2="-30"/><line x1="8" y1="-20" x2="10" y2="-31"/><line x1="-4" y1="20" x2="-6" y2="31"/><line x1="18" y1="20" x2="22" y2="30"/></g>
+    <rect x="-40" y="-22" width="80" height="44" rx="22" fill="#0090C1" opacity=".3"/>
+    <rect x="-34" y="-16" width="68" height="32" rx="16" fill="#1C209C"/>
+    <path d="M-18 0 c4 -8 8 8 12 0 s8 8 12 0 s8 8 12 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#fff" opacity=".7"><circle cx="-24" cy="-6" r="2"/><circle cx="22" cy="7" r="2"/><circle cx="-22" cy="8" r="1.8"/><circle cx="24" cy="-7" r="1.8"/></g>
+  </g><g transform="translate(79 92) rotate(-30)"><g fill="#A55DF0" opacity=".35"><circle cx="-7.8" cy="0.0" r="12.6"/><circle cx="7.8" cy="0.0" r="12.6"/></g><g fill="#7B2CBF"><circle cx="-7.8" cy="0.0" r="8.6"/><circle cx="7.8" cy="0.0" r="8.6"/></g><path d="M-11.7 0.0 q1.9 -3.4 3.9 0 t3.9 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="-4.8" cy="-4.3" r="1.5" fill="#fff" opacity=".7"/><circle cx="-11.3" cy="4.3" r="1.4" fill="#fff" opacity=".7"/><path d="M4.0 0.0 q1.9 -3.4 3.9 0 t3.9 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="10.9" cy="-4.3" r="1.5" fill="#fff" opacity=".7"/><circle cx="4.4" cy="4.3" r="1.4" fill="#fff" opacity=".7"/></g>
+</svg>

@@ -1,0 +1,19 @@
+# Proteomics {#sec-proteomics}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  XII.5  Proteome, functional proteomics and metaproteome
+  XII.1  Genomics, transcriptomics, proteomics, metabolomics and omic databases
+  XII.6  Proteomic tools: 2-DE, mass spectrometry (ESI-MS/MS), 2-DE/MS, ICAT, yeast two-hybrid, peptide fingerprinting
+  XII.7  Applications of omic technologies in bioprospecting
+Sections marked .beyond go past the syllabus.
+-->
+
+## Proteome, functional proteomics and metaproteome {#sec-proteome-functional-proteomics}
+
+## Two-dimensional electrophoresis and mass spectrometry {#sec-two-dimensional-electrophoresis}
+
+## ICAT, yeast two-hybrid and peptide mass fingerprinting {#sec-icat-yeast-two-hybrid-and-peptide-mass}
+
+## Omics in bioprospecting {#sec-omics-in-bioprospecting}
+

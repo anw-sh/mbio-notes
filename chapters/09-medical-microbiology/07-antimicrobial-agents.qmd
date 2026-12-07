@@ -1,0 +1,17 @@
+# Antimicrobial Agents {#sec-antimicrobial-agents}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.15  Antibacterial agents: inhibitors of cell wall, protein and nucleic acid synthesis
+  III.16  Antifungal, antiviral and antiparasitic agents
+Sections marked .beyond go past the syllabus.
+-->
+
+## Inhibitors of cell-wall synthesis {#sec-inhibitors-of-cell-wall-synthesis}
+
+## Inhibitors of protein synthesis {#sec-inhibitors-of-protein-synthesis-2}
+
+## Inhibitors of nucleic acid synthesis {#sec-inhibitors-of-nucleic-acid-synthesis}
+
+## Antifungal, antiviral and antiparasitic agents {#sec-antifungal-antiviral-and-antiparasitic}
+

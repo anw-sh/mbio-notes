@@ -1,0 +1,19 @@
+# Culture Media and Pure Cultures {#sec-culture-media-and-pure-cultures}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.16  Media for growth of bacteria, fungi and algae
+  I.15  Cultivation of aerobic and anaerobic microbes
+  I.14  Isolation of pure cultures
+  I.17  Preservation and maintenance of cultures
+Sections marked .beyond go past the syllabus.
+-->
+
+## Media for bacteria, fungi and algae {#sec-media-for-bacteria-fungi-and-algae}
+
+## Cultivation of aerobic and anaerobic microbes {#sec-cultivation-of-aerobic-and-anaerobic}
+
+## Isolation of pure cultures {#sec-isolation-of-pure-cultures}
+
+## Preservation and maintenance of cultures {#sec-preservation-and-maintenance-of-cultures}
+

@@ -1,0 +1,16 @@
+# Epidemiology and Infections in the Community and Hospital {#sec-epidemiology-and-infections}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.2  Nosocomial, water-borne and air-borne infections
+Sections marked .beyond go past the syllabus.
+-->
+
+## Principles of epidemiology {#sec-principles-of-epidemiology .beyond}
+
+## Nosocomial infections {#sec-nosocomial-infections}
+
+## Water-borne infections {#sec-water-borne-infections}
+
+## Air-borne infections {#sec-air-borne-infections}
+

@@ -1,0 +1,12 @@
+# Overview of the Immune System {#sec-overview-of-the-immune-system}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  II.3  Cell types in cell-mediated immunity; cell-mediated effector functions
+Sections marked .beyond go past the syllabus.
+-->
+
+## Innate and adaptive immunity {#sec-innate-and-adaptive-immunity .beyond}
+
+## Cells and organs of the immune system {#sec-cells-and-organs-of-the-immune-system}
+

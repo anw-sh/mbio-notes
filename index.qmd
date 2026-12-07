@@ -1,0 +1,17 @@
+# Preface {.unnumbered}
+
+These notes are a compilation of microbiology, written to explain the subject clearly and to point to the sources behind each idea. They began as a way of revising a broad field by writing it out, and grew into this book.
+
+The book follows the usual order of a microbiology course. It starts with the history of microbiology and basic techniques, moves through microbial growth, metabolism, genetics and diversity, then covers immunology and medical microbiology, and ends with food, industrial, environmental and agricultural microbiology. Genetic engineering and omics have a part of their own. Each chapter can be read on its own, with cross-references to related chapters and a list of the works it cites.
+
+Some sections go further than a standard course, adding background, recent findings or links between topics. These are marked with a `<span class="mb-badge mb-sec b-beyond" style="margin-left:0"><i class="bi bi-stars" aria-hidden="true"></i>Beyond syllabus</span>`{=html} badge, so you can skip them on a first reading.
+
+::: {.callout-note}
+### In progress
+These notes are a work in progress. If you spot an error or something unclear, please [open an issue](https://github.com/anw-sh/mbio-notes/issues). Corrections are always welcome.
+
+Notes were drafted using [Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview), and curated manually.
+:::
+
+
+[*- Anwesh*]{.text-muted}

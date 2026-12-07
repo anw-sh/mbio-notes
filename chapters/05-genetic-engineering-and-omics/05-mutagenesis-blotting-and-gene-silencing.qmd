@@ -1,0 +1,19 @@
+# Mutagenesis, Blotting and Gene Silencing {#sec-mutagenesis-blotting-and-gene-silencing}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  X.4  In vitro mutagenesis, deletion techniques and signature-tagged mutagenesis
+  X.5  Southern and Western blot diagnostics
+  VI.7  Antisense technology and gene silencing
+  X.6  RNA interference, siRNA and microRNA; gene silencing and its applications
+Sections marked .beyond go past the syllabus.
+-->
+
+## In vitro, deletion and signature-tagged mutagenesis {#sec-in-vitro-deletion-and-signature-tagged}
+
+## Southern and Western blots {#sec-southern-and-western-blots}
+
+## Antisense technology {#sec-antisense-technology}
+
+## RNA interference, siRNA and microRNA {#sec-rna-interference-sirna-and-microrna}
+

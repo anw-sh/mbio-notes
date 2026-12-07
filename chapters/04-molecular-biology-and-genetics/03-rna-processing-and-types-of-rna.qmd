@@ -1,0 +1,17 @@
+# RNA Processing and Types of RNA {#sec-rna-processing-and-types-of-rna}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IV.5  Post-transcriptional modifications: capping, splicing, polyadenylation, RNA processing and editing
+  IV.6  Structure and function of different types of RNA; RNA transport
+Sections marked .beyond go past the syllabus.
+-->
+
+## Capping, splicing and polyadenylation {#sec-capping-splicing-and-polyadenylation}
+
+## RNA processing and editing {#sec-rna-processing-and-editing}
+
+## Structure and function of RNA types {#sec-structure-and-function-of-rna-types}
+
+## RNA transport {#sec-rna-transport}
+

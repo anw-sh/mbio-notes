@@ -1,0 +1,26 @@
+# Immune Responses {#sec-immune-responses}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  II.7  Triggering of the immune response
+  II.9  Activation and differentiation of B and T cells
+  II.11  Humoral and cell-mediated immune responses; primary and secondary responses
+  II.4  Origin, biology and maturation of B and T lymphocytes (T-dependent and T-independent)
+  II.3  Cell types in cell-mediated immunity; cell-mediated effector functions
+  II.12  Clonal selection theory
+  II.13  Cytokines and their role in immune regulation
+Sections marked .beyond go past the syllabus.
+-->
+
+## Triggering the immune response {#sec-triggering-the-immune-response}
+
+## Activation and differentiation of B and T cells {#sec-activation-and-differentiation-of-b}
+
+## Humoral immunity, and T-dependent and T-independent antigens {#sec-humoral-immunity-and-t-dependent-and-t}
+
+## Cell-mediated immunity and effector functions {#sec-cell-mediated-immunity-and-effector}
+
+## Primary and secondary responses; clonal selection {#sec-primary-and-secondary-responses-clonal}
+
+## Cytokines and immune regulation {#sec-cytokines-and-immune-regulation}
+

@@ -1,0 +1,14 @@
+# Regulation of Gene Expression {#sec-regulation-of-gene-expression}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IV.7  Control of gene expression at transcription and translation level; regulation in prokaryotes
+Sections marked .beyond go past the syllabus.
+-->
+
+## Operons and gene regulation in prokaryotes {#sec-operons-and-gene-regulation}
+
+## Control at the level of transcription {#sec-control-at-the-level-of-transcription}
+
+## Control at the level of translation {#sec-control-at-the-level-of-translation}
+

@@ -1,0 +1,17 @@
+# Sequencing and Genomics {#sec-sequencing-and-genomics}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  XII.2  Sequencing: conventional, automated and next-generation; advantages and limitations
+  XII.1  Genomics, transcriptomics, proteomics, metabolomics and omic databases
+Sections marked .beyond go past the syllabus.
+-->
+
+## Sanger and automated sequencing {#sec-sanger-and-automated-sequencing}
+
+## Next-generation sequencing {#sec-next-generation-sequencing}
+
+## Genomics, transcriptomics and metabolomics {#sec-genomics-transcriptomics}
+
+## Omic databases {#sec-omic-databases}
+

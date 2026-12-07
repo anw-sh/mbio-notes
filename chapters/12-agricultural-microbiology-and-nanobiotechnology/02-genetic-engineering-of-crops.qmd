@@ -1,0 +1,19 @@
+# Genetic Engineering of Crops {#sec-genetic-engineering-of-crops}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  XI.1  Genetic engineering for crop productivity: photosynthesis, nitrogen fixation, nutrient uptake
+  XI.2  Genetic engineering for biotic stress tolerance: insects, fungi, bacteria, viruses, weeds
+  XI.3  Genetic engineering for abiotic stress tolerance: drought, flooding, salt, temperature
+  XI.4  Genetic engineering for quality: proteins, lipids, carbohydrates, vitamins and minerals
+Sections marked .beyond go past the syllabus.
+-->
+
+## Photosynthesis, nitrogen fixation and nutrient uptake {#sec-photosynthesis-nitrogen-fixation}
+
+## Tolerance to biotic stress {#sec-tolerance-to-biotic-stress}
+
+## Tolerance to abiotic stress {#sec-tolerance-to-abiotic-stress}
+
+## Improving nutritional quality {#sec-improving-nutritional-quality}
+

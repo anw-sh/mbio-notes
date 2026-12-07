@@ -1,0 +1,15 @@
+# Metabolism and Carbon Assimilation {#sec-metabolism-and-carbon-assimilation}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.21  Carbon assimilation in bacteria
+  I.20  Nutritional mutants (auxotrophs) and their applications in metabolic studies
+Sections marked .beyond go past the syllabus.
+-->
+
+## Energy metabolism: glycolysis, respiration and fermentation {#sec-energy-metabolism-glycolysis .beyond}
+
+## Autotrophic CO2 fixation and carbon assimilation {#sec-autotrophic-co2-fixation-and-carbon}
+
+## Studying pathways with auxotrophs {#sec-studying-pathways-with-auxotrophs}
+

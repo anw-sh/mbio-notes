@@ -1,0 +1,18 @@
+# Immunodiagnostics {#sec-immunodiagnostics}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  X.9  RIA, ELISA (principle, methodology, applications) and immunoblotting
+  X.10  Flow cytometry and FACS
+  X.11  Polyclonal and monoclonal antibodies: production and diagnostic applications
+Sections marked .beyond go past the syllabus.
+-->
+
+## RIA and ELISA {#sec-ria-and-elisa}
+
+## Immunoblotting {#sec-immunoblotting}
+
+## Flow cytometry and FACS {#sec-flow-cytometry-and-facs}
+
+## Polyclonal and monoclonal antibodies {#sec-polyclonal-and-monoclonal-antibodies}
+

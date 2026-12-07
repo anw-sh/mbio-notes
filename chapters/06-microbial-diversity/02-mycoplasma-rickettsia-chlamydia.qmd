@@ -1,0 +1,19 @@
+# Mycoplasma, Rickettsia, Chlamydia and Actinomycetes {#sec-mycoplasma-rickettsia-chlamydia}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.5  Mycoplasma (PPLO)
+  I.6  Rickettsia
+  I.7  Chlamydia
+  I.8  Actinomycetes
+Sections marked .beyond go past the syllabus.
+-->
+
+## Mycoplasma (PPLO) {#sec-mycoplasma-pplo}
+
+## Rickettsia {#sec-rickettsia}
+
+## Chlamydia {#sec-chlamydia}
+
+## Actinomycetes {#sec-actinomycetes}
+

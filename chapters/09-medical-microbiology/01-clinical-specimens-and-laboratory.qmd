@@ -1,0 +1,16 @@
+# Clinical Specimens and Laboratory Diagnosis {#sec-clinical-specimens-and-laboratory}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.1  Specimen collection, handling and processing; isolation and identification from urine, blood, CSF, sputum, faeces, wound/pus and genital swabs
+Sections marked .beyond go past the syllabus.
+-->
+
+## Collection, transport and processing of specimens {#sec-collection-transport-and-processing}
+
+## Urine and blood {#sec-urine-and-blood}
+
+## CSF and sputum {#sec-csf-and-sputum}
+
+## Faeces, pus and genital swabs {#sec-faeces-pus-and-genital-swabs}
+

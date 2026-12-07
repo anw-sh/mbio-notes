@@ -1,0 +1,21 @@
+# Nanobiotechnology in Agriculture {#sec-nanobiotechnology-in-agriculture}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  XI.5  Green synthesis and characterization of metallic nanoparticles; structural analysis and agricultural applications
+  XI.6  Nanofertilizers
+  XI.7  Nanobiosensors in agriculture
+  XI.8  Nanoformulations for crop improvement
+Sections marked .beyond go past the syllabus.
+-->
+
+## Green synthesis of metallic nanoparticles {#sec-green-synthesis-of-metallic}
+
+## Characterization and structural analysis {#sec-characterization-and-structural-analysis}
+
+## Nanofertilizers {#sec-nanofertilizers}
+
+## Nanobiosensors {#sec-nanobiosensors}
+
+## Nanoformulations for crop improvement {#sec-nanoformulations-for-crop-improvement}
+

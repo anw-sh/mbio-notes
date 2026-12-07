@@ -1,0 +1,18 @@
+# Viruses: Structure, Classification and Replication {#sec-viruses-structure-classification}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  V.1  Properties and classification of RNA and DNA viruses
+  V.2  Principles of virus structure
+  V.3  Replication of RNA and DNA viruses
+Sections marked .beyond go past the syllabus.
+-->
+
+## General properties of viruses {#sec-general-properties-of-viruses}
+
+## Principles of virus structure {#sec-principles-of-virus-structure}
+
+## Classification of DNA and RNA viruses {#sec-classification-of-dna-and-rna-viruses}
+
+## Replication of DNA and RNA viruses {#sec-replication-of-dna-and-rna-viruses}
+

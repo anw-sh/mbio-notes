@@ -1,0 +1,12 @@
+# Fungi {#sec-fungi}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.4  General properties of fungi
+Sections marked .beyond go past the syllabus.
+-->
+
+## General properties of fungi {#sec-general-properties-of-fungi}
+
+## Classification of fungi {#sec-classification-of-fungi .beyond}
+

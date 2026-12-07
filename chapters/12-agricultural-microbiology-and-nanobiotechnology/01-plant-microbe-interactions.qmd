@@ -1,0 +1,8 @@
+# Plant-Microbe Interactions and Biofertilizers {#sec-plant-microbe-interactions}
+
+<!-- Beyond the syllabus: background for the chapters that follow. -->
+
+## Rhizosphere and nitrogen-fixing symbioses {#sec-rhizosphere-and-nitrogen-fixing .beyond}
+
+## Biofertilizers and biopesticides {#sec-biofertilizers-and-biopesticides .beyond}
+

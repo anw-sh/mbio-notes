@@ -1,0 +1,18 @@
+# Control of Microorganisms {#sec-control-of-microorganisms}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.11  Sterilization and disinfection: physical and chemical methods
+  I.12  Mode of action of disinfectants
+  I.13  Methods of testing disinfectants
+Sections marked .beyond go past the syllabus.
+-->
+
+## Sterilization: physical methods {#sec-sterilization-physical-methods}
+
+## Disinfection: chemical agents {#sec-disinfection-chemical-agents}
+
+## Mode of action of disinfectants {#sec-mode-of-action-of-disinfectants}
+
+## Testing disinfectants {#sec-testing-disinfectants}
+

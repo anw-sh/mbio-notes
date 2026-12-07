@@ -1,0 +1,12 @@
+# Prokaryotic Cell Structure {#sec-prokaryotic-cell-structure}
+
+<!-- Beyond the syllabus: background for the chapters that follow. -->
+
+## Size, shape and arrangement {#sec-size-shape-and-arrangement .beyond}
+
+## Cell envelope of Gram-positive and Gram-negative bacteria {#sec-cell-envelope-of-gram-positive-and-gram .beyond}
+
+## Appendages: flagella, pili and capsules {#sec-appendages-flagella-pili-and-capsules .beyond}
+
+## Inclusions and endospores {#sec-inclusions-and-endospores .beyond}
+

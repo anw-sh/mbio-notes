@@ -1,0 +1,17 @@
+# Bacterial Gene Transfer and Mapping {#sec-bacterial-gene-transfer-and-mapping}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IV.1  Transformation, transduction and conjugation
+  IV.2  Mapping the bacterial chromosome by transformation, conjugation and transduction
+Sections marked .beyond go past the syllabus.
+-->
+
+## Transformation {#sec-transformation}
+
+## Transduction {#sec-transduction}
+
+## Conjugation {#sec-conjugation}
+
+## Mapping the bacterial chromosome {#sec-mapping-the-bacterial-chromosome}
+

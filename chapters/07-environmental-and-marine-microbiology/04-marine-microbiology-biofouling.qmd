@@ -1,0 +1,17 @@
+# Marine Microbiology, Biofouling and Corrosion {#sec-marine-microbiology-biofouling}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IX.7  Marine microbiology: biofilms; marine polysaccharides and their applications
+  IX.8  Biofouling and corrosion: organisms, problems, antifouling paints, biotechnological control, aerobic and anaerobic corrosion
+Sections marked .beyond go past the syllabus.
+-->
+
+## Marine biofilms {#sec-marine-biofilms}
+
+## Marine polysaccharides and their applications {#sec-marine-polysaccharides-and-their}
+
+## Biofouling and antifouling {#sec-biofouling-and-antifouling}
+
+## Microbially induced corrosion {#sec-microbially-induced-corrosion}
+

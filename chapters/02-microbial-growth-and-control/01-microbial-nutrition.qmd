@@ -1,0 +1,15 @@
+# Microbial Nutrition {#sec-microbial-nutrition}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.19  Nutritional groups of bacteria (autotrophy and heterotrophy)
+  I.20  Nutritional mutants (auxotrophs) and their applications in metabolic studies
+Sections marked .beyond go past the syllabus.
+-->
+
+## Nutritional groups: autotrophs and heterotrophs {#sec-nutritional-groups-autotrophs}
+
+## Nutritional mutants (auxotrophs) and their uses {#sec-nutritional-mutants-auxotrophs}
+
+## Nutrient uptake {#sec-nutrient-uptake .beyond}
+

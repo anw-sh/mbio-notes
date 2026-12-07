@@ -1,0 +1,25 @@
+# Gram-negative Bacteria and Spirochaetes {#sec-gram-negative-bacteria-and-spirochaetes}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.5  Neisseriae
+  III.12  Escherichia
+  III.10  Salmonella
+  III.11  Shigella
+  III.13  Pseudomonas
+  III.14  Treponema pallidum
+Sections marked .beyond go past the syllabus.
+-->
+
+## Neisseria {#sec-neisseria}
+
+## Escherichia {#sec-escherichia}
+
+## Salmonella {#sec-salmonella}
+
+## Shigella {#sec-shigella}
+
+## Pseudomonas {#sec-pseudomonas}
+
+## Treponema pallidum {#sec-treponema-pallidum}
+

@@ -1,0 +1,272 @@
+# History and Scope {#sec-history-and-scope-of-microbiology}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.1  History of microbiology
+Sections marked .beyond go past the syllabus.
+-->
+
+**[M]{.lead .fw-bold .text-info}icrobiology** is the study of organisms too small to be seen clearly with the naked eye: bacteria, archaea, fungi, protists and microalgae, along with viruses and other acellular agents. Its history is short compared with that of botany or zoology. The first microorganisms were described only in the 1660s and 1670s, and most of the ideas that define the subject today (that microbes cause disease; that they do not arise spontaneously; that each species can be grown in pure culture) were settled in the half-century after 1860.
+
+This chapter follows that history in four stages: the discovery of microorganisms, the overthrow of spontaneous generation and the rise of the germ theory, the "golden age" built on Koch's methods, and the antibiotic and molecular eras that followed. It ends with the scope of modern microbiology.
+
+## Discovery of microorganisms {#sec-discovery-of-microorganisms}
+
+### Robert Hooke
+
+The English scientist [Robert Hooke](https://en.wikipedia.org/wiki/Robert_Hooke) published [*Micrographia*](https://collections.nlm.nih.gov/catalog/nlm:nlmuid-2366075R-bk) in [1665]{.hl}, a book of drawings made with a compound microscope [@hooke1665]. Among them was a mould growing on leather, recognisable today as a microfungus of the *Mucor* type, and Hooke also coined the word "[cell]{.hl}" for the compartments he saw in cork. On this basis, the microbiologist [Howard Gest](https://biology.indiana.edu/about/history/faculty-emeriti/memorials/gest-howard.html) has argued that Hooke, not Leeuwenhoek, was the first to describe a microorganism [@gest2004].
+
+::: {.tidbit label="Trivia"}
+Hooke worked in Oxford as assistant to [Robert Boyle](https://en.wikipedia.org/wiki/Robert_Boyle), the chemist and physicist.
+:::
+
+### Antonie van Leeuwenhoek
+
+[Antonie van Leeuwenhoek](https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek), a cloth merchant of Delft with no scientific training, made his own [single-lens microscopes]{.hl}: a tiny, carefully ground lens mounted in a metal plate, held close to the eye. These simple instruments magnified far more than the compound microscopes of the time. In a letter to the Royal Society dated 9 October [1676]{.hl}, published the following year, he described "[little animals]{.hl}" in rainwater, well water, seawater, and pepper infusions, many of which were far smaller than anything previously seen [@leeuwenhoek1677]. His drawings include forms now recognised as bacteria and protozoa.
+
+Leeuwenhoek's reports were initially met with scepticism, and the Royal Society sought witnesses to confirm them. He is remembered as the "[father of microbiology]{.hl}" for the sheer range and accuracy of his observations, although he did not connect his "[animalcules]{.hl}" with fermentation or disease [@lane2015].
+
+::: {.related label="Leeuwenhoek's discoveries"}
+- **1674**: Re-described red blood cells (first observed by [Jan Swammerdam](https://en.wikipedia.org/wiki/Jan_Swammerdam) in 1658)
+- **1674**: Infusoria (now classed as protists)
+- **1676**: Bacteria, in water and infusions
+- **1676**: Cell vacuole
+- **1677**: Spermatozoa
+- **1682**: Banded patterns in muscle fibers
+- **1683**: Bacteria from dental plaque, drawn in detail (including large selenomonads)
+:::
+
+::: {.callout-note}
+Hooke (1665) described a microfungus and coined "cell". Leeuwenhoek (1676 letter, published 1677) was the first to observe and describe bacteria and protozoa, using single-lens microscopes he made himself.
+:::
+
+## Spontaneous generation and the germ theory {#sec-spontaneous-generation-and-the-germ}
+
+### The spontaneous generation debate
+
+Once microorganisms had been seen, a natural question was where they came from. The doctrine of [spontaneous generation](https://en.wikipedia.org/wiki/Spontaneous_generation) (also called [abiogenesis]{.hl}, a term now used mainly for the [origin of life](https://en.wikipedia.org/wiki/Abiogenesis)) held that living things could arise from non-living matter. **Francesco Redi** had already shown in 1668 that maggots appear in meat only when flies can reach it, but microorganisms seemed different: boiled broths still teemed with them a few days later.
+
+Experiments over the following century gave conflicting results. **John Needham** boiled broths, sealed them and still found microbes, which he took as support for spontaneous generation. **Lazzaro Spallanzani** boiled broths for longer in flasks sealed by melting the glass and found that they remained clear, but his critics argued that prolonged heating destroyed a "vital force" in the air or broth.
+
+::: {.related label="Spontaneous generation: major works for and against"}
+[Supporting]{.key .for} [Dismissive]{.key .against}
+
+- [c. 350 BCE]{.for} Aristotle, *History of Animals* and *Generation of Animals*. Many insects, shellfish and eels are described as arising from mud, dew or decaying matter rather than from parents.
+- [1648]{.for} Jan Baptist van Helmont, *Ortus Medicinae* (published posthumously). Gives recipes for producing mice from soiled linen and wheat, and scorpions from basil.
+- [1651]{.against} William Harvey, *Exercitationes de Generatione Animalium*. Argues that all animals arise from eggs, summarised as *omne vivum ex ovo*.
+- [1668]{.against} Francesco Redi, *Esperienze intorno alla generazione degl'insetti*. Meat protected from flies by gauze or a sealed jar does not produce maggots.
+- [1729]{.against} Pier Antonio Micheli, *Nova Plantarum Genera*. Spores sown on melon slices give rise to the same fungi from which they were taken.
+- [1745]{.for} John Needham, experiments on broths. Boiled and sealed broths become cloudy with microorganisms, which he attributes to a vital force in the matter.
+- [1768]{.against} Lazzaro Spallanzani, experiments on broths. Broths boiled for longer in hermetically sealed flasks remain free of growth.
+- [1837]{.against} Theodor Schwann, and independently Charles Cagniard de la Tour. Yeast is a living organism responsible for fermentation, and heated air does not start putrefaction.
+- [1858]{.against} Rudolf Virchow, *Die Cellularpathologie*. Every cell arises from a pre-existing cell (*omnis cellula e cellula*).
+- [1859]{.for} Félix Pouchet, *Hétérogénie*. A full defence of spontaneous generation, which led the French Academy of Sciences to offer a prize for experiments on the question.
+- [1861]{.against} Louis Pasteur, *Mémoire sur les corpuscules organisés qui existent dans l'atmosphère*. Swan-necked flasks admit air but not dust, and their broths remain sterile.
+- [1877]{.against} John Tyndall. Heat-resistant stages in hay infusions survive a single boiling but are destroyed by intermittent heating, removing the last experimental support for the doctrine.
+:::
+
+::: {.tidbit collapse="true" label="Trivia"}
+Animals once thought to arise without parents:
+
+- **Clams and scallops** from sand, **oysters** from slime, and **barnacles and limpets** from hollows in rocks (Aristotle).
+- **Eels** from earthworms (Aristotle), or budding from fragments of skin rubbed off against rocks (Pliny the Elder).
+- **Bookworms** from damp winds; Vitruvius advised that libraries should face away from them.
+- **Barnacle geese** from goose barnacles, a belief Gerald of Wales used in 1188 as an argument for the virgin birth.
+- **Frogs** from mud, and **mice** from moist earth.
+- **Snakes** from the marrow of the human spine.
+- **Cicadas** from cuckoo spit.
+- **Mice** from soiled linen and wheat, and **scorpions** from basil between two bricks (van Helmont's recipes).
+
+[Source: [Wikipedia](https://en.wikipedia.org/wiki/Spontaneous_generation)]{.small}
+:::
+
+### Pasteur's swan-necked flasks
+
+[Louis Pasteur](https://en.wikipedia.org/wiki/Louis_Pasteur) settled the question in [1861]{.hl} [@pasteur1861]. He first showed, by filtering air through cotton plugs, that air carries microscopic bodies resembling the microbes found in spoiled broths. He then boiled broths in flasks whose necks he drew out into long S-shaped curves ([swan-necked flasks](https://en.wikipedia.org/wiki/Swan_neck_flask)). Air could enter freely, but dust and microbes were trapped in the bend of the neck. The broths stayed sterile indefinitely. When the neck was broken off, or the flask tilted so that broth touched the trapped dust, microbial growth appeared within days (@fig-pasteur-flask). This answered the "vital force" objection, since air reached the broth throughout.
+
+![Pasteur's swan-neck flask experiment. (1) Broth is boiled in a flask whose neck has been drawn out into an S-shaped bend. (2) Air enters freely, but dust and microbes settle in the bend, and the broth stays sterile. (3) If the neck is broken off, dust falls straight into the broth, and it becomes cloudy with growth. (4) If the flask is tilted so that broth runs over the trapped dust and back, growth also follows.](figures/pasteur-swan-neck-flask.svg){#fig-pasteur-flask fig-alt="Four panels showing a round flask with a long S-shaped glass neck. In panel 1, the broth boils over a burner. In panel 2, the broth is clear and dust sits in the low point of the neck. In panel 3, the neck is broken off, dust falls in, and the broth is cloudy with bacteria. In panel 4, broth has run into the bend and the broth in the flask is cloudy."}
+
+A remaining puzzle, that some infusions (especially hay infusions) could not be sterilized by boiling, was explained in the 1870s. **John Tyndall** showed that such infusions contained heat-resistant forms that survived boiling but could be killed by repeated cycles of heating and cooling (now called [tyndallization](https://en.wikipedia.org/wiki/Tyndallization)), and **Ferdinand Cohn** showed that these forms were bacterial [endospores]{.hl} (@sec-prokaryotic-cell-structure). Sterilization methods are covered in @sec-control-of-microorganisms.
+
+::: {.related label="Pasteur and his laboratory: other contributions"}
+- **1848** Pasteur separates the mirror-image crystals of sodium ammonium tartrate and shows that optical activity reflects molecular asymmetry (chirality). Living systems were later found to make and use only one form of such molecules.
+- **1857** A memoir on lactic acid fermentation is the first to attribute a particular fermentation to a particular microorganism.
+- **1858** The memoir on alcoholic fermentation presents yeast as the living cause of fermentation, against the purely chemical view held by Justus von Liebig.
+- **1861** The organism of butyric fermentation is shown to live without free oxygen; Pasteur later introduces the terms *aérobie* and *anaérobie*. In the same year, he describes the [Pasteur effect]{.hl}, in which yeast ferments less sugar in the presence of air.
+- **1865** A patent is granted for heating wine to prevent spoilage, the procedure now called [pasteurization]{.hl}.
+- **1870** *Études sur la maladie des vers à soie*. [Pébrine]{.hl} and [flacherie]{.hl} are recognised as separate silkworm diseases, and pébrine is controlled by examining moths microscopically and rearing eggs only from healthy ones.
+- **1876** *Études sur la bière* extends the work on spoilage to beer and brewing.
+- **1879** **Charles Chamberland**, Pasteur's assistant, introduces the [steam autoclave]{.hl} for sterilizing media and equipment.
+- **1881** Anthrax vaccine trial at Pouilly-le-Fort (5 May). Pasteur attributed the vaccine to cultures attenuated by growth at 42–43 °C, but his notebooks show that the strain used had been treated with potassium dichromate, a method close to that of **Henri Toussaint**, who reported an anthrax vaccine in 1880.
+- **1883** **Louis Thuillier** identifies the bacillus of swine erysipelas, and the laboratory develops a vaccine against it.
+- **1884** **Chamberland** describes the unglazed [porcelain filter]{.hl} that retains bacteria. The same type of filter later allowed Ivanovsky to detect the first virus.
+- **1885** Joseph Meister (6 July) becomes the first person treated with the [rabies vaccine]{.hl}, prepared from dried spinal cords of infected rabbits.
+- **1888** The Pasteur Institute opens in Paris (14 November). In the same year, **Émile Roux** and **Alexandre Yersin** show that the [diphtheria]{.hl} bacillus acts through a secreted [toxin]{.hl}.
+:::
+
+### Germ theory of disease
+
+Alongside this debate, evidence was building that microorganisms cause disease:
+
+- **Agostino Bassi** showed in 1835 that a [fungus caused muscardine]{.hl}, a disease of silkworms, one of the first demonstrations that a microbe causes an infectious disease.
+- **Ignaz Semmelweis** observed in Vienna in 1847 that puerperal (childbed) fever was far commoner in a ward attended by medical students coming from autopsies than in one attended by midwives. Making staff [wash their hands]{.hl} in chlorinated lime solution sharply reduced deaths [@semmelweis1861]. His conclusions were widely rejected during his lifetime.
+- **John Snow**, a London physician, argued in 1849 that [cholera spreads through water contaminated]{.hl} with the excreta of patients, not through foul air. During the 1854 Soho outbreak he mapped the deaths and traced them to the Broad Street pump, whose handle was removed at his request. He then compared households supplied by two water companies, one drawing from a sewage-polluted stretch of the Thames, and found far higher cholera mortality among its customers. This work is regarded as a [founding study of epidemiology]{.hl} (see @sec-epidemiology-and-infections).
+- **Louis-Daniel Beauperthuy**, a French physician working in Cumaná, Venezuela, proposed in the *Gaceta Oficial de Cumaná* of 23 May 1854 that yellow fever and malarial fevers are caused by [microscopic agents carried by mosquitoes]{.hl}, and pointed to a striped-legged domestic mosquito, probably *Aedes aegypti*. His theory was rejected in favour of miasma, and mosquito transmission was proved only at the end of the century by Ross (malaria) and by Walter Reed's commission (yellow fever, 1900).
+- **Pasteur** showed that fermentation is the work of living microorganisms and that "diseases" of wine and beer are caused by contaminating microbes. Gentle heating to prevent spoilage became known as [pasteurization]{.hl}. He also traced pébrine, another silkworm disease, to a microbial cause.
+- **Joseph Lister**, influenced by Pasteur's work, treated surgical wounds and instruments with carbolic acid (phenol) and reported dramatic falls in post-operative infection [@lister1867]. This was the beginning of [antiseptic surgery]{.hl}.
+
+These lines of evidence made the germ theory plausible, but the decisive proof that a specific microorganism causes a specific disease came from Robert Koch.
+
+## Koch's postulates and the golden age {#sec-koch-s-postulates-and-the-golden-age}
+
+### Koch and anthrax
+
+Robert Koch, a German country doctor, studied anthrax, a disease of cattle and sheep that also affects humans. He found rod-shaped bacteria, [Bacillus anthracis]{.org tags="gp,rod,spore"}, in the blood of every animal that died of the disease, followed their full life cycle including spore formation, grew them outside the body, and showed that the cultured bacteria caused anthrax when injected into healthy mice [@koch1876]. This was the first proof that a particular bacterium causes a particular disease. In 1882 he went on to identify [Mycobacterium tuberculosis]{.org tags="acid-fast,rod"} as the cause of tuberculosis [@koch1882].
+
+
+### Koch's postulates
+
+The criteria Koch used, later formalised (with **Friedrich Loeffler**) as **Koch's postulates** (@fig-koch-postulates), are:
+
+1. The microorganism must be present in every case of the disease but absent from healthy individuals.
+2. It must be isolated from the diseased host and grown in pure culture.
+3. The same disease must result when the pure culture is introduced into a healthy, susceptible host.
+4. The same microorganism must be re-isolated from the experimentally infected host.
+
+![Koch's postulates. (1) The microorganism is present in every diseased host and absent from healthy ones. (2) It is isolated from the diseased host and grown in pure culture. (3) The pure culture causes the same disease when introduced into a healthy, susceptible host. (4) The same organism is isolated again from the experimentally infected host.](figures/koch-postulates.svg){#fig-koch-postulates fig-alt="Four panels with mice and Petri dishes. In panel 1 a magnified blood drop from a sick mouse contains rod-shaped bacteria and one from a healthy mouse does not. In panel 2 a sample from the sick mouse gives a plate with a single kind of colony. In panel 3 a syringe of pure culture is injected into a healthy mouse, which becomes sick. In panel 4 the same colonies grow again from the infected mouse."}
+
+The postulates remain the logical basis for linking a microbe to a disease, but they have well-known **limitations** [@fredricks1996]:
+
+- **Organisms that cannot be cultured.** [Mycobacterium leprae]{.org tags="acid-fast,rod"} and [Treponema pallidum]{.org tags="gn,spirochaete"} still cannot be grown on laboratory media, so postulate 2 cannot be met.
+- **Asymptomatic carriers.** Healthy people can carry pathogens such as [Vibrio cholerae]{.org tags="gn,vibrio"} or [Neisseria meningitidis]{.org tags="gn,diplococci"}, which breaks postulate 1.
+- **No animal model.** Some human pathogens cause no comparable disease in any laboratory animal, so postulate 3 cannot be tested ethically in humans.
+- **Polymicrobial and host-dependent disease.** Some diseases need more than one organism, or depend on host factors such as immune status.
+
+Molecular versions of the postulates address some of these problems, by linking a disease to a gene or to a nucleic acid sequence of the pathogen rather than to a cultured organism [@fredricks1996].
+
+::: {.tidbit label="Molecular Koch's postulates"}
+**Stanley Falkow** restated the postulates in 1988 for [virulence genes]{.hl} rather than whole organisms. A gene is linked to disease if it is found in pathogenic strains but not in harmless ones, if inactivating it reduces virulence, and if restoring it restores virulence. In 1996 **David Fredricks** and **David Relman** proposed sequence-based criteria for organisms that cannot be cultured, in which a pathogen's [nucleic acid sequence]{.hl} takes the place of the isolated organism [@fredricks1996].
+:::
+
+### Techniques that made the golden age possible
+
+Koch's laboratory developed most of the basic methods still used to isolate and identify bacteria:
+
+- **Solid media.** Koch first used [potato slices]{.hl} and then [nutrient gelatin]{.hl}. Gelatin melts at body temperature and is digested by many bacteria, so it was replaced by [agar]{.hl}, a seaweed polysaccharide suggested by **Fanny Hesse**, the wife of one of Koch's assistants. Agar stays solid at incubation temperatures and few bacteria degrade it.
+- **The Petri dish.** Another assistant, **Julius Petri**, described the shallow covered glass dish in 1887 [@petri1887].
+- **Pure-culture technique.** Isolated colonies on solid media, each arising from a single cell, made pure cultures routine (see @sec-culture-media-and-pure-cultures).
+- **Staining.** **Hans Christian Gram** introduced his differential stain in 1884 [@gram1884]. It divides bacteria into Gram-positive and Gram-negative groups and is still the first test applied to most bacterial isolates (see @sec-microscopy-and-staining).
+
+::: {.related label="Koch and his laboratory: other contributions"}
+- **1877** Koch dries and [fixes bacterial films]{.hl} on slides, stains them with aniline dyes and publishes the first photomicrographs of bacteria.
+- **1878** A study of wound infections in animals shows that distinct infections are [caused by distinct bacteria]{.hl}.
+- **1881** *Zur Untersuchung von pathogenen Organismen* describes isolation on solid media, and Koch demonstrates the [plate method]{.hl} at the International Medical Congress in London. In the same year Koch, Georg Gaffky and Friedrich Loeffler show that flowing [steam sterilizes]{.hl} far more effectively than hot dry air.
+- **1882** Loeffler and Wilhelm Schütz isolate the [bacillus of glanders]{.hl}.
+- **1884** Koch, working in Egypt and then Calcutta, grows the comma bacillus of [cholera]{.hl} in pure culture (7 January) and links outbreaks to contaminated water tanks. Filippo Pacini had described the organism in 1854. Also in 1884, Loeffler grows the [diphtheria bacillus]{.hl} and Gaffky the [typhoid bacillus]{.hl} in pure culture.
+- **1890** Tuberculin, a glycerol extract of tubercle bacilli, is announced as a cure for tuberculosis. It failed in clinical use, but the reaction it provokes in infected animals (the Koch phenomenon) became the basis of the [tuberculin skin test]{.hl}.
+- **1891** The Institute for Infectious Diseases opens in Berlin with Koch as director. It is now the Robert Koch Institute.
+- **1901** Koch argues that bovine tuberculosis poses little risk to humans, a view later shown to be wrong.
+- **1905** Nobel Prize in Physiology or Medicine for his work on tuberculosis.
+- **1906** Koch studies sleeping sickness ([trypanosomiasis]{.hl}) in East Africa and treats patients with the arsenical atoxyl, at doses that caused blindness in some of them.
+:::
+
+### The golden age of microbiology
+
+Between roughly 1857 and 1914, the causative agents of most major bacterial diseases were identified, many of them by Koch and Pasteur and their students. During the same period, the foundations of immunology and virology were laid.
+
+**Immunization** 
+
+- **Edward Jenner** had shown in 1796 that inoculation with cowpox material protected against smallpox [@jenner1798]; the word [vaccine]{.hl} comes from the Latin *vacca*, cow. 
+- **Pasteur** generalised the idea of attenuation: he produced weakened cultures that protected against chicken cholera, anthrax (1881) and rabies (1885), and named them vaccines in Jenner's honour. 
+- **Élie Metchnikoff** described phagocytosis. 
+- **Emil von Behring** and **Shibasaburo Kitasato** showed that serum from immunised animals contained antitoxins against diphtheria and tetanus. 
+
+These discoveries opened the fields of cellular and humoral immunity (see @sec-overview-of-the-immune-system).
+
+**Viruses** 
+
+- In 1892 **Dmitri Ivanovsky** showed that sap from tobacco plants with mosaic disease remained infectious after passing through porcelain filters that retained bacteria [@ivanovsky1892]. 
+- **Martinus Beijerinck** repeated the work independently and concluded in 1898 that the agent was a *contagium vivum fluidum*, a living infectious fluid, rather than a bacterium [@beijerinck1898]. This agent, tobacco mosaic virus ([TMV]{.hl}), was the [first virus]{.hl} to be recognised. 
+- In the same year **Friedrich Loeffler** and **Paul Frosch** showed that [foot-and-mouth disease]{.hl} of cattle was also caused by a filterable agent, the first known animal virus. 
+- Viruses that infect bacteria, [bacteriophages]{.hl}, were described by **Frederick Twort** in 1915 [@twort1915] and independently by **Félix d'Hérelle** in 1917 [@dherelle1917]. 
+ 
+Viruses are covered in @sec-viruses-structure-classification.
+
+**Microbial ecology**
+
+- **Sergei Winogradsky** and **Martinus Beijerinck** showed that soil and water microbes carry out chemical transformations essential to life on Earth.
+- **Winogradsky** discovered chemolithotrophy (bacteria that obtain energy by oxidising inorganic compounds such as ammonia or hydrogen sulfide).
+- **Beijerinck** developed the **enrichment culture** technique and isolated free-living nitrogen-fixing bacteria.
+
+Their work founded environmental microbiology (see @sec-microbial-ecology-and-biogeochemical).
+
+::: {.callout-tip}
+## Microbiology in India
+
+- **Malaria transmission (1897).** **Ronald Ross**, working in Secunderabad, found pigmented malaria parasites in the stomach wall of mosquitoes fed on the blood of a malaria patient [@ross1897]. This established that [mosquitoes transmit malaria]{.hl}, and Ross received the Nobel Prize in 1902.
+- **Cholera and plague vaccines (1890s).** **Waldemar Haffkine** tested his cholera vaccine on a large scale in India from 1893, and in 1896–97, working in Bombay (Mumbai), produced a vaccine against bubonic plague. His Bombay laboratory became today's Haffkine Institute [@hawgood2007].
+- **Cholera toxin (1959).** **Sambhu Nath De**, in Kolkata, showed that bacteria-free culture filtrates of [Vibrio cholerae]{.org tags="gn,vibrio"} caused fluid accumulation in rabbit intestinal loops [@de1959]. This was the discovery of cholera enterotoxin, the cause of the watery diarrhoea of cholera.
+:::
+
+## From antibiotics to the molecular era {#sec-from-antibiotics-to-the-molecular-era}
+
+### Chemotherapy and antibiotics
+
+**Paul Ehrlich** searched systematically for a "magic bullet", a chemical that would kill a pathogen without harming the host. In 1910 he introduced [Salvarsan]{.hl}, an arsenic compound active against syphilis, the first modern synthetic chemotherapeutic agent. In the 1930s **Gerhard Domagk** showed that the dye [Prontosil]{.hl} protected mice against streptococcal infection, which led to the [sulfonamides]{.hl}.
+
+In 1928, **Alexander Fleming** noticed that a contaminating mould on a plate of staphylococci had cleared the bacteria around it. He showed that broth filtrates of the [Penicillium]{.org tags="mould"} mould killed many Gram-positive bacteria and named the active substance [penicillin]{.hl} [@fleming1929]. Fleming could not purify it in useful amounts. A decade later, **Howard Florey**, **Ernst Chain** and their colleagues in Oxford purified penicillin and showed that it cured streptococcal infections in mice [@chain1940], and it went into mass production during the Second World War.
+
+**Selman Waksman** and his students screened soil actinomycetes systematically for antibacterial compounds. In 1944 they reported [streptomycin]{.hl}, which, unlike penicillin, was active against many Gram-negative bacteria [@schatz1944]; it was soon shown to act against [M. tuberculosis]{.org name="Mycobacterium tuberculosis"} as well, giving the first effective drug for tuberculosis. Waksman also coined the term "[antibiotic]{.hl}". Within a few years, resistance to each new drug was reported, and antimicrobial resistance remains one of the central problems of medical microbiology (see @sec-antimicrobial-agents and @sec-antimicrobial-susceptibility).
+
+### Microbes and the birth of molecular biology
+
+Bacteria and their viruses grow quickly, have small genomes and can be studied in very large numbers, which made them the main experimental organisms of early molecular biology (@tbl-molecular-landmarks).
+
+| Year | Scientists | Discovery |
+|:---|:---|:---|
+| 1928 | Griffith | A heat-killed virulent strain of [Streptococcus pneumoniae]{.org tags="gp,diplococci,capsule"} could "transform" a live non-virulent strain into a virulent one [@griffith1928] |
+| 1944 | Avery, MacLeod and McCarty | The transforming principle is DNA [@avery1944] |
+| 1946 | Lederberg and Tatum | Genetic recombination between strains of [Escherichia coli]{.org tags="gn,rod"}, later shown to be conjugation [@lederberg1946] |
+| 1952 | Zinder and Lederberg | Transduction: gene transfer by bacteriophage in [Salmonella]{.org tags="gn,rod"} [@zinder1952] |
+| 1952 | Hershey and Chase | Phage DNA, not protein, enters the host cell and carries the genetic information [@hershey1952] |
+| 1953 | Watson and Crick | The double-helix structure of DNA [@watson1953] |
+| 1961 | Jacob and Monod | The operon model of gene regulation, from the *lac* genes of *E. coli* [@jacob1961] |
+| 1973 | Cohen, Chang, Boyer and Helling | Recombinant plasmids constructed in vitro and propagated in *E. coli*, the start of genetic engineering [@cohen1973] |
+| 1977 | Sanger, Nicklen and Coulson | Chain-termination DNA sequencing [@sanger1977] |
+| 1985 | Saiki, Mullis and colleagues | Polymerase chain reaction (PCR) [@saiki1985] |
+| 1995 | Fleischmann and colleagues | First complete genome of a free-living organism, [Haemophilus influenzae]{.org tags="gn,coccobacillus"} [@fleischmann1995] |
+| 2012 | Jinek, Doudna, Charpentier and colleagues | CRISPR–Cas9, a bacterial immune system, reprogrammed as a genome-editing tool [@jinek2012] |
+
+: Microbial discoveries that built molecular biology {#tbl-molecular-landmarks tbl-colwidths="[10,26,64]"}
+
+These topics are developed in Parts IV and V, starting with @sec-bacterial-gene-transfer-and-mapping.
+
+### Rethinking the tree of life
+
+Until the 1970s, living things were divided into prokaryotes and eukaryotes, with all prokaryotes regarded as bacteria. By comparing 16S ribosomal RNA sequences, **Carl Woese** and **George Fox** showed that methane-producing "bacteria" were as distinct from other bacteria as both were from eukaryotes [@woese1977]. Woese, Kandler and Wheelis later proposed three domains of life: [Bacteria]{.hl}, [Archaea]{.hl} and [Eucarya]{.hl} (Eukarya) [@woese1990]. Ribosomal RNA sequencing also became the basis of modern bacterial classification and of culture-independent studies of microbial communities (see @sec-bacterial-taxonomy-and-identification and @sec-archaea-and-extremophiles).
+
+A further example of how microbiology keeps overturning accepted ideas came in 1984, when **Barry Marshall** and **Robin Warren** reported curved bacilli, later named [Helicobacter pylori]{.org tags="gn,spirillum,microaerophile"}, in the stomachs of patients with gastritis and peptic ulcers [@marshall1984]. Ulcers had been attributed to stress and acid; they are now treated with antibiotics.
+
+## Branches and scope of microbiology {#sec-branches-and-scope-of-microbiology .beyond}
+
+Microorganisms are the most abundant and diverse living things on Earth. The planet is estimated to hold about 4–6 × 10^30^ prokaryotic cells [@whitman1998], and scaling laws suggest there may be around a trillion microbial species, nearly all of them still undescribed [@locey2016]. Microbiology therefore reaches into almost every other area of biology, and it is usually divided by organism group or by application.
+
+**By organism group**
+
+- **Bacteriology:** bacteria (Part VI).
+- **Mycology:** fungi.
+- **Phycology:** algae, including microalgae.
+- **Protozoology:** protozoa (protistology more broadly).
+- **Virology:** viruses, viroids and prions.
+
+**By application or approach**
+
+- **Medical microbiology and immunology:** infectious diseases, their diagnosis, treatment and prevention, and the host's defences (Parts VIII and IX).
+- **Microbial physiology, genetics and molecular biology:** how microbes grow, obtain energy and regulate their genes (Parts II–IV).
+- **Environmental and marine microbiology:** microbes in soil, water and the oceans, nutrient cycles, bioremediation and bioleaching (Part VII).
+- **Agricultural microbiology:** plant–microbe interactions, biofertilizers and crop protection (Part XII).
+- **Food and dairy microbiology:** fermentation, spoilage, preservation and food safety (Part X).
+- **Industrial microbiology and biotechnology:** production of antibiotics, enzymes, organic acids and other products, and genetic engineering (Parts V and XI).
+- **Microbial genomics and bioinformatics:** sequencing and analysing genomes and whole communities (metagenomics), now central to almost every branch (Part V).
+
+These branches overlap heavily. A study of antibiotic resistance in a river, for example, draws on environmental microbiology, medical microbiology and genomics at the same time.

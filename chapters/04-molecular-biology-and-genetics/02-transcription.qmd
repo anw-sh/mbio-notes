@@ -1,0 +1,14 @@
+# Transcription {#sec-transcription}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IV.4  Transcription: factors and machinery, RNA polymerases, mechanism, inhibitors
+Sections marked .beyond go past the syllabus.
+-->
+
+## RNA polymerases and transcription factors {#sec-rna-polymerases-and-transcription}
+
+## Initiation, elongation and termination {#sec-initiation-elongation-and-termination}
+
+## Inhibitors of transcription {#sec-inhibitors-of-transcription}
+

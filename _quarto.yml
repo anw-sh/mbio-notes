@@ -1,0 +1,145 @@
+project:
+  type: book
+  output-dir: _book
+  pre-render: scripts/collect_organisms.py
+
+book:
+  title: "Microbiology"
+  subtitle: "Notes"
+  favicon: assets/logo/favicon.ico
+  repo-url: https://github.com/anw-sh/mbio-notes
+  repo-actions: [edit, issue]
+  sidebar:
+    logo-alt: "microBiology Notes"
+  chapters:
+    - index.qmd
+    - part: "Foundations"
+      chapters:
+        - chapters/01-foundations/01-history-and-scope-of-microbiology.qmd
+        - chapters/01-foundations/02-microscopy-and-staining.qmd
+        - chapters/01-foundations/03-prokaryotic-cell-structure.qmd
+    - part: "Microbial Growth and Control"
+      chapters:
+        - chapters/02-microbial-growth-and-control/01-microbial-nutrition.qmd
+        - chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.qmd
+        - chapters/02-microbial-growth-and-control/03-microbial-growth.qmd
+        - chapters/02-microbial-growth-and-control/04-control-of-microorganisms.qmd
+    - part: "Microbial Metabolism"
+      chapters:
+        - chapters/03-microbial-metabolism/01-metabolism-and-carbon-assimilation.qmd
+    - part: "Molecular Biology and Genetics"
+      chapters:
+        - chapters/04-molecular-biology-and-genetics/01-dna-replication.qmd
+        - chapters/04-molecular-biology-and-genetics/02-transcription.qmd
+        - chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.qmd
+        - chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.qmd
+        - chapters/04-molecular-biology-and-genetics/05-regulation-of-gene-expression.qmd
+        - chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.qmd
+    - part: "Genetic Engineering and Omics"
+      chapters:
+        - chapters/05-genetic-engineering-and-omics/01-tools-of-gene-manipulation.qmd
+        - chapters/05-genetic-engineering-and-omics/02-gene-cloning-and-libraries.qmd
+        - chapters/05-genetic-engineering-and-omics/03-expression-of-cloned-genes.qmd
+        - chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.qmd
+        - chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.qmd
+        - chapters/05-genetic-engineering-and-omics/06-gene-therapy.qmd
+        - chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.qmd
+        - chapters/05-genetic-engineering-and-omics/08-proteomics.qmd
+    - part: "Microbial Diversity"
+      chapters:
+        - chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.qmd
+        - chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.qmd
+        - chapters/06-microbial-diversity/03-archaea-and-extremophiles.qmd
+        - chapters/06-microbial-diversity/04-fungi.qmd
+        - chapters/06-microbial-diversity/05-microalgae-and-protozoa.qmd
+        - chapters/06-microbial-diversity/06-viruses-structure-classification.qmd
+        - chapters/06-microbial-diversity/07-plant-viruses.qmd
+        - chapters/06-microbial-diversity/08-animal-viruses.qmd
+    - part: "Environmental and Marine Microbiology"
+      chapters:
+        - chapters/07-environmental-and-marine-microbiology/01-microbial-ecology-and-biogeochemical.qmd
+        - chapters/07-environmental-and-marine-microbiology/02-bioleaching.qmd
+        - chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.qmd
+        - chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.qmd
+    - part: "Immunology"
+      chapters:
+        - chapters/08-immunology/01-overview-of-the-immune-system.qmd
+        - chapters/08-immunology/02-antibodies.qmd
+        - chapters/08-immunology/03-lymphocytes-and-their-receptors.qmd
+        - chapters/08-immunology/04-mhc-and-antigen-presentation.qmd
+        - chapters/08-immunology/05-immune-responses.qmd
+        - chapters/08-immunology/06-tolerance-and-hypersensitivity.qmd
+        - chapters/08-immunology/07-antigen-antibody-reactions.qmd
+        - chapters/08-immunology/08-immunodiagnostics.qmd
+    - part: "Medical Microbiology"
+      chapters:
+        - chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.qmd
+        - chapters/09-medical-microbiology/02-epidemiology-and-infections.qmd
+        - chapters/09-medical-microbiology/03-staphylococci-and-streptococci.qmd
+        - chapters/09-medical-microbiology/04-corynebacterium-bacillus-and-clostridium.qmd
+        - chapters/09-medical-microbiology/05-mycobacterium.qmd
+        - chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.qmd
+        - chapters/09-medical-microbiology/07-antimicrobial-agents.qmd
+        - chapters/09-medical-microbiology/08-antimicrobial-susceptibility.qmd
+        - chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.qmd
+    - part: "Food Microbiology"
+      chapters:
+        - chapters/10-food-microbiology/01-microbiology-of-foods.qmd
+        - chapters/10-food-microbiology/02-food-safety.qmd
+        - chapters/10-food-microbiology/03-food-spoilage-and-preservation.qmd
+    - part: "Industrial Microbiology"
+      chapters:
+        - chapters/11-industrial-microbiology/01-fermentation-technology.qmd
+        - chapters/11-industrial-microbiology/02-downstream-processing.qmd
+        - chapters/11-industrial-microbiology/03-microbial-products.qmd
+    - part: "Agricultural Microbiology and Nanobiotechnology"
+      chapters:
+        - chapters/12-agricultural-microbiology-and-nanobiotechnology/01-plant-microbe-interactions.qmd
+        - chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.qmd
+        - chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.qmd
+  appendices:
+    - chapters/appendices/01-laboratory-techniques-and-biosafety.qmd
+    - chapters/appendices/02-glossary.qmd
+    - organisms.qmd
+  page-footer: 
+    left: |
+       © 2026 | <a href="https://anv.life" class="anv-brand"><span class="fw-medium">an</span><span class="fw-light">V</span></a>
+    center:
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=X885VYAAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/anw-sh
+        aria-label: GitHub
+      - icon: youtube
+        href: https://www.youtube.com/%40analysisVenue
+        aria-label: YouTube
+      - icon: linkedin
+        href: https://www.linkedin.com/in/anwesh-maile-85346a27/
+        aria-label: LinkedIn
+    right: Built with <a href="https://quarto.org/" target="_blank">Quarto</a>
+    background: light
+    border: true
+
+bibliography: references.bib
+csl: csl/american-society-for-microbiology.csl
+
+filters: 
+  - filters/badges.lua
+  - filters/related.lua
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/theme/mbio.scss]
+      dark: [cosmo, assets/theme/mbio-dark.scss]
+    css: 
+      - assets/theme/badges.css
+      - assets/theme/book.css
+    toc: true
+    toc-title: Contents
+    number-sections: true
+    fontsize: 0.9em
+    link-external-icon: true
+    link-external-newwindow: true
+    lightbox: true

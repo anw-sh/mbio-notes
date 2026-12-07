@@ -1,0 +1,25 @@
+# Microbial Products {#sec-microbial-products}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VII.6  Antibiotics (beta-lactams, tetracycline)
+  VII.7  Organic acids (citric, lactic)
+  VII.8  Amino acids (lysine, glutamic acid)
+  VII.9  Enzymes (amylases, proteases)
+  VII.10  Vitamins (B12, riboflavin)
+  VII.11  Alcohol, acetone and butanol
+Sections marked .beyond go past the syllabus.
+-->
+
+## Antibiotics: beta-lactams and tetracycline {#sec-antibiotics-beta-lactams}
+
+## Organic acids: citric and lactic acid {#sec-organic-acids-citric-and-lactic-acid}
+
+## Amino acids: lysine and glutamic acid {#sec-amino-acids-lysine-and-glutamic-acid}
+
+## Enzymes: amylases and proteases {#sec-enzymes-amylases-and-proteases}
+
+## Vitamins: B12 and riboflavin {#sec-vitamins-b12-and-riboflavin}
+
+## Alcohol, acetone and butanol {#sec-alcohol-acetone-and-butanol}
+

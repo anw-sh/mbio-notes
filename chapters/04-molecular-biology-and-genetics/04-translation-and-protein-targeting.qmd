@@ -1,0 +1,24 @@
+# Translation and Protein Targeting {#sec-translation-and-protein-targeting}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IV.8  Genetic code
+  IV.9  Ribosome structure; aminoacyl-tRNA synthetases
+  IV.10  Mechanism of protein synthesis; translational proofreading; inhibitors of protein synthesis
+  IV.11  Post-translational modifications
+  IV.12  Protein localization and translocation: signal peptide, signal hypothesis, protein trafficking
+Sections marked .beyond go past the syllabus.
+-->
+
+## The genetic code {#sec-the-genetic-code}
+
+## Ribosomes and aminoacyl-tRNA synthetases {#sec-ribosomes-and-aminoacyl-trna-synthetases}
+
+## Mechanism of protein synthesis and proofreading {#sec-mechanism-of-protein-synthesis}
+
+## Inhibitors of protein synthesis {#sec-inhibitors-of-protein-synthesis}
+
+## Post-translational modifications {#sec-post-translational-modifications}
+
+## Signal peptides, the signal hypothesis and protein trafficking {#sec-signal-peptides-the-signal-hypothesis}
+

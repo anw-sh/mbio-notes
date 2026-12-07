@@ -1,0 +1,19 @@
+# Animal Viruses {#sec-animal-viruses}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  V.5  Animal virus-cell interactions
+  V.6  Ultrastructure of influenza, SV40 and vaccinia viruses
+  V.7  Growth cycles of adenovirus, influenza, hepatitis B and vaccinia
+  V.8  Retroviral multiplication; cancer viruses (RSV) and adeno-associated virus
+Sections marked .beyond go past the syllabus.
+-->
+
+## Animal virus-cell interactions {#sec-animal-virus-cell-interactions}
+
+## Influenza, SV40 and vaccinia: structure {#sec-influenza-sv40-and-vaccinia-structure}
+
+## Growth cycles: adenovirus, influenza, hepatitis B and vaccinia {#sec-growth-cycles-adenovirus-influenza}
+
+## Retroviruses, RSV and adeno-associated virus {#sec-retroviruses-rsv-and-adeno-associated}
+

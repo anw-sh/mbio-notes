@@ -1,0 +1,16 @@
+# MHC and Antigen Presentation {#sec-mhc-and-antigen-presentation}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  II.5  Immune response genes; structure and function of MHC antigens
+  II.8  Antigen processing and presentation
+  II.6  Role of MHC in controlling the T-cell response; MHC restriction
+Sections marked .beyond go past the syllabus.
+-->
+
+## Immune response genes and MHC structure {#sec-immune-response-genes-and-mhc-structure}
+
+## Antigen processing and presentation {#sec-antigen-processing-and-presentation}
+
+## MHC restriction and control of T-cell responses {#sec-mhc-restriction-and-control-of-t-cell}
+

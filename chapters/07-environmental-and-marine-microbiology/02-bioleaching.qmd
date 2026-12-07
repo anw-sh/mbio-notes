@@ -1,0 +1,14 @@
+# Bioleaching {#sec-bioleaching}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  IX.1  Bioleaching: organisms, chemistry, factors; copper, uranium and gold
+Sections marked .beyond go past the syllabus.
+-->
+
+## Microorganisms and chemistry of bioleaching {#sec-microorganisms-and-chemistry}
+
+## Factors affecting bioleaching {#sec-factors-affecting-bioleaching}
+
+## Leaching of copper, uranium and gold {#sec-leaching-of-copper-uranium-and-gold}
+

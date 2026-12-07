@@ -1,0 +1,13 @@
+# Microbiology of Foods {#sec-microbiology-of-foods}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VIII.1  Microbiology of foods; factors affecting microbial growth in food
+  VIII.2  Microorganisms in fermented foods and the food industry; economically important fermentation products
+Sections marked .beyond go past the syllabus.
+-->
+
+## Factors affecting microbial growth in food {#sec-factors-affecting-microbial-growth}
+
+## Fermented foods and the food industry {#sec-fermented-foods-and-the-food-industry}
+

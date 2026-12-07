@@ -1,0 +1,19 @@
+# Microbial Growth {#sec-microbial-growth}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  I.24  Bacterial growth curve
+  I.23  Batch, synchronous and continuous culture methods
+  I.25  Methods for estimation of bacterial growth
+  I.22  Physical and chemical factors influencing growth
+Sections marked .beyond go past the syllabus.
+-->
+
+## The bacterial growth curve {#sec-the-bacterial-growth-curve}
+
+## Batch, synchronous and continuous culture {#sec-batch-synchronous-and-continuous-culture}
+
+## Measuring microbial growth {#sec-measuring-microbial-growth}
+
+## Physical and chemical factors affecting growth {#sec-physical-and-chemical-factors-affecting}
+

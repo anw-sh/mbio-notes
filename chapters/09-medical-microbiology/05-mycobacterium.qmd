@@ -1,0 +1,12 @@
+# Mycobacterium {#sec-mycobacterium}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  III.9  Mycobacterium
+Sections marked .beyond go past the syllabus.
+-->
+
+## Mycobacterium tuberculosis {#sec-mycobacterium-tuberculosis}
+
+## Mycobacterium leprae and other mycobacteria {#sec-mycobacterium-leprae-and-other}
+

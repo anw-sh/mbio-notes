@@ -1,0 +1,18 @@
+# Viral Diagnosis, Vaccines and Antivirals {#sec-viral-diagnosis-vaccines-and-antivirals}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  V.9  Methods of viral diagnosis; development of viral diagnostic kits
+  V.10  Viral vaccines and antiviral chemotherapeutic agents
+  V.11  Interferons: induction, types, functions and therapeutic use
+Sections marked .beyond go past the syllabus.
+-->
+
+## Methods of viral diagnosis and diagnostic kits {#sec-methods-of-viral-diagnosis}
+
+## Viral vaccines {#sec-viral-vaccines}
+
+## Antiviral chemotherapy {#sec-antiviral-chemotherapy}
+
+## Interferons {#sec-interferons}
+

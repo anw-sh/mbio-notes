@@ -1,0 +1,15 @@
+# Antibodies {#sec-antibodies}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  II.1  Types, structure and properties of antibodies
+  II.2  Affinity and avidity of antibodies
+Sections marked .beyond go past the syllabus.
+-->
+
+## Structure of antibodies {#sec-structure-of-antibodies}
+
+## Classes and properties of antibodies {#sec-classes-and-properties-of-antibodies}
+
+## Affinity and avidity {#sec-affinity-and-avidity}
+

@@ -1,0 +1,10 @@
+# Microscopy and Staining {#sec-microscopy-and-staining}
+
+<!-- Beyond the syllabus: background for the chapters that follow. -->
+
+## Light microscopy {#sec-light-microscopy .beyond}
+
+## Electron microscopy {#sec-electron-microscopy .beyond}
+
+## Simple, differential and special stains {#sec-simple-differential-and-special-stains .beyond}
+

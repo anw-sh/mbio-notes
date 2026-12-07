@@ -1,0 +1,14 @@
+# Food Safety {#sec-food-safety}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VIII.3  Food safety: importance; physical, chemical and biological factors; recent concerns
+Sections marked .beyond go past the syllabus.
+-->
+
+## Importance of safe food {#sec-importance-of-safe-food}
+
+## Physical, chemical and biological hazards {#sec-physical-chemical-and-biological-hazards}
+
+## Recent concerns in food safety {#sec-recent-concerns-in-food-safety}
+

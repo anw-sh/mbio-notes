@@ -1,0 +1,15 @@
+# Expression of Cloned Genes {#sec-expression-of-cloned-genes}
+
+<!--
+Syllabus topics covered here (AP Assistant Professor, Microbiology):
+  VI.6  Expression of cloned genes in prokaryotes; factors; problems of heterologous expression
+  VI.8  Applications of recombinant DNA technology in biology, agriculture and medicine
+Sections marked .beyond go past the syllabus.
+-->
+
+## Expression in prokaryotes and factors affecting it {#sec-expression-in-prokaryotes-and-factors}
+
+## Problems with heterologous expression {#sec-problems-with-heterologous-expression}
+
+## Applications in biology, agriculture and medicine {#sec-applications-in-biology-agriculture}
+
