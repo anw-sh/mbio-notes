@@ -1,0 +1,2509 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Microbiology",
+    "section": "",
+    "text": "Preface\nThese notes are a compilation of microbiology, written to explain the subject clearly and to point to the sources behind each idea. They began as a way of revising a broad field by writing it out, and grew into this book.\nThe book follows the usual order of a microbiology course. It starts with the history of microbiology and basic techniques, moves through microbial growth, metabolism, genetics and diversity, then covers immunology and medical microbiology, and ends with food, industrial, environmental and agricultural microbiology. Genetic engineering and omics have a part of their own. Each chapter can be read on its own, with cross-references to related chapters and a list of the works it cites.\nSome sections go further than a standard course, adding background, recent findings or links between topics. These are marked with a Beyond syllabus badge, so you can skip them on a first reading.\n\n\n\n\n\n\nNoteIn progress\n\n\n\nThese notes are a work in progress. If you spot an error or something unclear, please open an issue. Corrections are always welcome.\nNotes were drafted using Opus 5.5, and curated manually.\n\n\n- Anwesh",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/01-history-and-scope-of-microbiology.html",
+    "href": "chapters/01-foundations/01-history-and-scope-of-microbiology.html",
+    "title": "1  History and Scope",
+    "section": "",
+    "text": "1.1 Discovery of microorganisms\nMicrobiology is the study of organisms too small to be seen clearly with the naked eye: bacteria, archaea, fungi, protists and microalgae, along with viruses and other acellular agents. Its history is short compared with that of botany or zoology. The first microorganisms were described only in the 1660s and 1670s, and most of the ideas that define the subject today (that microbes cause disease; that they do not arise spontaneously; that each species can be grown in pure culture) were settled in the half-century after 1860.\nThis chapter follows that history in four stages: the discovery of microorganisms, the overthrow of spontaneous generation and the rise of the germ theory, the “golden age” built on Koch’s methods, and the antibiotic and molecular eras that followed. It ends with the scope of modern microbiology.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>History and Scope</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-discovery-of-microorganisms",
+    "href": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-discovery-of-microorganisms",
+    "title": "1  History and Scope",
+    "section": "",
+    "text": "1.1.1 Robert Hooke\nThe English scientist Robert Hooke published Micrographia in 1665, a book of drawings made with a compound microscope (1). Among them was a mould growing on leather, recognisable today as a microfungus of the Mucor type, and Hooke also coined the word “cell” for the compartments he saw in cork. On this basis, the microbiologist Howard Gest has argued that Hooke, not Leeuwenhoek, was the first to describe a microorganism (2).\n\nHooke worked in Oxford as assistant to Robert Boyle, the chemist and physicist.\n\n\n\n1.1.2 Antonie van Leeuwenhoek\nAntonie van Leeuwenhoek, a cloth merchant of Delft with no scientific training, made his own single-lens microscopes: a tiny, carefully ground lens mounted in a metal plate, held close to the eye. These simple instruments magnified far more than the compound microscopes of the time. In a letter to the Royal Society dated 9 October 1676, published the following year, he described “little animals” in rainwater, well water, seawater, and pepper infusions, many of which were far smaller than anything previously seen (3). His drawings include forms now recognised as bacteria and protozoa.\nLeeuwenhoek’s reports were initially met with scepticism, and the Royal Society sought witnesses to confirm them. He is remembered as the “father of microbiology” for the sheer range and accuracy of his observations, although he did not connect his “animalcules” with fermentation or disease (4).\nLeeuwenhoek's discoveries\n\n1674: Re-described red blood cells (first observed by Jan Swammerdam in 1658)\n1674: Infusoria (now classed as protists)\n1676: Bacteria, in water and infusions\n1676: Cell vacuole\n1677: Spermatozoa\n1682: Banded patterns in muscle fibers\n1683: Bacteria from dental plaque, drawn in detail (including large selenomonads)\n\n\n\n\n\n\n\n\nNote\n\n\n\nHooke (1665) described a microfungus and coined “cell”. Leeuwenhoek (1676 letter, published 1677) was the first to observe and describe bacteria and protozoa, using single-lens microscopes he made himself.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>History and Scope</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-spontaneous-generation-and-the-germ",
+    "href": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-spontaneous-generation-and-the-germ",
+    "title": "1  History and Scope",
+    "section": "1.2 Spontaneous generation and the germ theory",
+    "text": "1.2 Spontaneous generation and the germ theory\n\n1.2.1 The spontaneous generation debate\nOnce microorganisms had been seen, a natural question was where they came from. The doctrine of spontaneous generation (also called abiogenesis, a term now used mainly for the origin of life) held that living things could arise from non-living matter. Francesco Redi had already shown in 1668 that maggots appear in meat only when flies can reach it, but microorganisms seemed different: boiled broths still teemed with them a few days later.\nExperiments over the following century gave conflicting results. John Needham boiled broths, sealed them and still found microbes, which he took as support for spontaneous generation. Lazzaro Spallanzani boiled broths for longer in flasks sealed by melting the glass and found that they remained clear, but his critics argued that prolonged heating destroyed a “vital force” in the air or broth.\nSpontaneous generation: major works for and against\nSupporting Dismissive\n\nc. 350 BCE Aristotle, History of Animals and Generation of Animals. Many insects, shellfish and eels are described as arising from mud, dew or decaying matter rather than from parents.\n1648 Jan Baptist van Helmont, Ortus Medicinae (published posthumously). Gives recipes for producing mice from soiled linen and wheat, and scorpions from basil.\n1651 William Harvey, Exercitationes de Generatione Animalium. Argues that all animals arise from eggs, summarised as omne vivum ex ovo.\n1668 Francesco Redi, Esperienze intorno alla generazione degl’insetti. Meat protected from flies by gauze or a sealed jar does not produce maggots.\n1729 Pier Antonio Micheli, Nova Plantarum Genera. Spores sown on melon slices give rise to the same fungi from which they were taken.\n1745 John Needham, experiments on broths. Boiled and sealed broths become cloudy with microorganisms, which he attributes to a vital force in the matter.\n1768 Lazzaro Spallanzani, experiments on broths. Broths boiled for longer in hermetically sealed flasks remain free of growth.\n1837 Theodor Schwann, and independently Charles Cagniard de la Tour. Yeast is a living organism responsible for fermentation, and heated air does not start putrefaction.\n1858 Rudolf Virchow, Die Cellularpathologie. Every cell arises from a pre-existing cell (omnis cellula e cellula).\n1859 Félix Pouchet, Hétérogénie. A full defence of spontaneous generation, which led the French Academy of Sciences to offer a prize for experiments on the question.\n1861 Louis Pasteur, Mémoire sur les corpuscules organisés qui existent dans l’atmosphère. Swan-necked flasks admit air but not dust, and their broths remain sterile.\n1877 John Tyndall. Heat-resistant stages in hay infusions survive a single boiling but are destroyed by intermittent heating, removing the last experimental support for the doctrine.\n\n\nTrivia\nAnimals once thought to arise without parents:\n\nClams and scallops from sand, oysters from slime, and barnacles and limpets from hollows in rocks (Aristotle).\nEels from earthworms (Aristotle), or budding from fragments of skin rubbed off against rocks (Pliny the Elder).\nBookworms from damp winds; Vitruvius advised that libraries should face away from them.\nBarnacle geese from goose barnacles, a belief Gerald of Wales used in 1188 as an argument for the virgin birth.\nFrogs from mud, and mice from moist earth.\nSnakes from the marrow of the human spine.\nCicadas from cuckoo spit.\nMice from soiled linen and wheat, and scorpions from basil between two bricks (van Helmont’s recipes).\n\nSource: Wikipedia\n\n\n\n1.2.2 Pasteur’s swan-necked flasks\nLouis Pasteur settled the question in 1861 (5). He first showed, by filtering air through cotton plugs, that air carries microscopic bodies resembling the microbes found in spoiled broths. He then boiled broths in flasks whose necks he drew out into long S-shaped curves (swan-necked flasks). Air could enter freely, but dust and microbes were trapped in the bend of the neck. The broths stayed sterile indefinitely. When the neck was broken off, or the flask tilted so that broth touched the trapped dust, microbial growth appeared within days (Figure 1.1). This answered the “vital force” objection, since air reached the broth throughout.\n\n\n\n\n\n\nFigure 1.1: Pasteur’s swan-neck flask experiment. (1) Broth is boiled in a flask whose neck has been drawn out into an S-shaped bend. (2) Air enters freely, but dust and microbes settle in the bend, and the broth stays sterile. (3) If the neck is broken off, dust falls straight into the broth, and it becomes cloudy with growth. (4) If the flask is tilted so that broth runs over the trapped dust and back, growth also follows.\n\n\n\nA remaining puzzle, that some infusions (especially hay infusions) could not be sterilized by boiling, was explained in the 1870s. John Tyndall showed that such infusions contained heat-resistant forms that survived boiling but could be killed by repeated cycles of heating and cooling (now called tyndallization), and Ferdinand Cohn showed that these forms were bacterial endospores (Chapter 3). Sterilization methods are covered in Chapter 7.\nPasteur and his laboratory: other contributions\n\n1848 Pasteur separates the mirror-image crystals of sodium ammonium tartrate and shows that optical activity reflects molecular asymmetry (chirality). Living systems were later found to make and use only one form of such molecules.\n1857 A memoir on lactic acid fermentation is the first to attribute a particular fermentation to a particular microorganism.\n1858 The memoir on alcoholic fermentation presents yeast as the living cause of fermentation, against the purely chemical view held by Justus von Liebig.\n1861 The organism of butyric fermentation is shown to live without free oxygen; Pasteur later introduces the terms aérobie and anaérobie. In the same year, he describes the Pasteur effect, in which yeast ferments less sugar in the presence of air.\n1865 A patent is granted for heating wine to prevent spoilage, the procedure now called pasteurization.\n1870 Études sur la maladie des vers à soie. Pébrine and flacherie are recognised as separate silkworm diseases, and pébrine is controlled by examining moths microscopically and rearing eggs only from healthy ones.\n1876 Études sur la bière extends the work on spoilage to beer and brewing.\n1879 Charles Chamberland, Pasteur’s assistant, introduces the steam autoclave for sterilizing media and equipment.\n1881 Anthrax vaccine trial at Pouilly-le-Fort (5 May). Pasteur attributed the vaccine to cultures attenuated by growth at 42–43 °C, but his notebooks show that the strain used had been treated with potassium dichromate, a method close to that of Henri Toussaint, who reported an anthrax vaccine in 1880.\n1883 Louis Thuillier identifies the bacillus of swine erysipelas, and the laboratory develops a vaccine against it.\n1884 Chamberland describes the unglazed porcelain filter that retains bacteria. The same type of filter later allowed Ivanovsky to detect the first virus.\n1885 Joseph Meister (6 July) becomes the first person treated with the rabies vaccine, prepared from dried spinal cords of infected rabbits.\n1888 The Pasteur Institute opens in Paris (14 November). In the same year, Émile Roux and Alexandre Yersin show that the diphtheria bacillus acts through a secreted toxin.\n\n\n\n\n1.2.3 Germ theory of disease\nAlongside this debate, evidence was building that microorganisms cause disease:\n\nAgostino Bassi showed in 1835 that a fungus caused muscardine, a disease of silkworms, one of the first demonstrations that a microbe causes an infectious disease.\nIgnaz Semmelweis observed in Vienna in 1847 that puerperal (childbed) fever was far commoner in a ward attended by medical students coming from autopsies than in one attended by midwives. Making staff wash their hands in chlorinated lime solution sharply reduced deaths (6). His conclusions were widely rejected during his lifetime.\nJohn Snow, a London physician, argued in 1849 that cholera spreads through water contaminated with the excreta of patients, not through foul air. During the 1854 Soho outbreak he mapped the deaths and traced them to the Broad Street pump, whose handle was removed at his request. He then compared households supplied by two water companies, one drawing from a sewage-polluted stretch of the Thames, and found far higher cholera mortality among its customers. This work is regarded as a founding study of epidemiology (see Chapter 44).\nLouis-Daniel Beauperthuy, a French physician working in Cumaná, Venezuela, proposed in the Gaceta Oficial de Cumaná of 23 May 1854 that yellow fever and malarial fevers are caused by microscopic agents carried by mosquitoes, and pointed to a striped-legged domestic mosquito, probably Aedes aegypti. His theory was rejected in favour of miasma, and mosquito transmission was proved only at the end of the century by Ross (malaria) and by Walter Reed’s commission (yellow fever, 1900).\nPasteur showed that fermentation is the work of living microorganisms and that “diseases” of wine and beer are caused by contaminating microbes. Gentle heating to prevent spoilage became known as pasteurization. He also traced pébrine, another silkworm disease, to a microbial cause.\nJoseph Lister, influenced by Pasteur’s work, treated surgical wounds and instruments with carbolic acid (phenol) and reported dramatic falls in post-operative infection (7). This was the beginning of antiseptic surgery.\n\nThese lines of evidence made the germ theory plausible, but the decisive proof that a specific microorganism causes a specific disease came from Robert Koch.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>History and Scope</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-koch-s-postulates-and-the-golden-age",
+    "href": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-koch-s-postulates-and-the-golden-age",
+    "title": "1  History and Scope",
+    "section": "1.3 Koch’s postulates and the golden age",
+    "text": "1.3 Koch’s postulates and the golden age\n\n1.3.1 Koch and anthrax\nRobert Koch, a German country doctor, studied anthrax, a disease of cattle and sheep that also affects humans. He found rod-shaped bacteria, Bacillus anthracisspore-former, in the blood of every animal that died of the disease, followed their full life cycle including spore formation, grew them outside the body, and showed that the cultured bacteria caused anthrax when injected into healthy mice (8). This was the first proof that a particular bacterium causes a particular disease. In 1882 he went on to identify Mycobacterium tuberculosis as the cause of tuberculosis (9).\n\n\n1.3.2 Koch’s postulates\nThe criteria Koch used, later formalised (with Friedrich Loeffler) as Koch’s postulates (Figure 1.2), are:\n\nThe microorganism must be present in every case of the disease but absent from healthy individuals.\nIt must be isolated from the diseased host and grown in pure culture.\nThe same disease must result when the pure culture is introduced into a healthy, susceptible host.\nThe same microorganism must be re-isolated from the experimentally infected host.\n\n\n\n\n\n\n\nFigure 1.2: Koch’s postulates. (1) The microorganism is present in every diseased host and absent from healthy ones. (2) It is isolated from the diseased host and grown in pure culture. (3) The pure culture causes the same disease when introduced into a healthy, susceptible host. (4) The same organism is isolated again from the experimentally infected host.\n\n\n\nThe postulates remain the logical basis for linking a microbe to a disease, but they have well-known limitations (10):\n\nOrganisms that cannot be cultured. Mycobacterium leprae and Treponema pallidum still cannot be grown on laboratory media, so postulate 2 cannot be met.\nAsymptomatic carriers. Healthy people can carry pathogens such as Vibrio cholerae or Neisseria meningitidis, which breaks postulate 1.\nNo animal model. Some human pathogens cause no comparable disease in any laboratory animal, so postulate 3 cannot be tested ethically in humans.\nPolymicrobial and host-dependent disease. Some diseases need more than one organism, or depend on host factors such as immune status.\n\nMolecular versions of the postulates address some of these problems, by linking a disease to a gene or to a nucleic acid sequence of the pathogen rather than to a cultured organism (10).\n\nStanley Falkow restated the postulates in 1988 for virulence genes rather than whole organisms. A gene is linked to disease if it is found in pathogenic strains but not in harmless ones, if inactivating it reduces virulence, and if restoring it restores virulence. In 1996 David Fredricks and David Relman proposed sequence-based criteria for organisms that cannot be cultured, in which a pathogen’s nucleic acid sequence takes the place of the isolated organism (10).\n\n\n\n1.3.3 Techniques that made the golden age possible\nKoch’s laboratory developed most of the basic methods still used to isolate and identify bacteria:\n\nSolid media. Koch first used potato slices and then nutrient gelatin. Gelatin melts at body temperature and is digested by many bacteria, so it was replaced by agar, a seaweed polysaccharide suggested by Fanny Hesse, the wife of one of Koch’s assistants. Agar stays solid at incubation temperatures and few bacteria degrade it.\nThe Petri dish. Another assistant, Julius Petri, described the shallow covered glass dish in 1887 (11).\nPure-culture technique. Isolated colonies on solid media, each arising from a single cell, made pure cultures routine (see Chapter 5).\nStaining. Hans Christian Gram introduced his differential stain in 1884 (12). It divides bacteria into Gram-positive and Gram-negative groups and is still the first test applied to most bacterial isolates (see Chapter 2).\n\nKoch and his laboratory: other contributions\n\n1877 Koch dries and fixes bacterial films on slides, stains them with aniline dyes and publishes the first photomicrographs of bacteria.\n1878 A study of wound infections in animals shows that distinct infections are caused by distinct bacteria.\n1881 Zur Untersuchung von pathogenen Organismen describes isolation on solid media, and Koch demonstrates the plate method at the International Medical Congress in London. In the same year Koch, Georg Gaffky and Friedrich Loeffler show that flowing steam sterilizes far more effectively than hot dry air.\n1882 Loeffler and Wilhelm Schütz isolate the bacillus of glanders.\n1884 Koch, working in Egypt and then Calcutta, grows the comma bacillus of cholera in pure culture (7 January) and links outbreaks to contaminated water tanks. Filippo Pacini had described the organism in 1854. Also in 1884, Loeffler grows the diphtheria bacillus and Gaffky the typhoid bacillus in pure culture.\n1890 Tuberculin, a glycerol extract of tubercle bacilli, is announced as a cure for tuberculosis. It failed in clinical use, but the reaction it provokes in infected animals (the Koch phenomenon) became the basis of the tuberculin skin test.\n1891 The Institute for Infectious Diseases opens in Berlin with Koch as director. It is now the Robert Koch Institute.\n1901 Koch argues that bovine tuberculosis poses little risk to humans, a view later shown to be wrong.\n1905 Nobel Prize in Physiology or Medicine for his work on tuberculosis.\n1906 Koch studies sleeping sickness (trypanosomiasis) in East Africa and treats patients with the arsenical atoxyl, at doses that caused blindness in some of them.\n\n\n\n\n1.3.4 The golden age of microbiology\nBetween roughly 1857 and 1914, the causative agents of most major bacterial diseases were identified, many of them by Koch and Pasteur and their students. During the same period, the foundations of immunology and virology were laid.\nImmunization\n\nEdward Jenner had shown in 1796 that inoculation with cowpox material protected against smallpox (13); the word vaccine comes from the Latin vacca, cow.\nPasteur generalised the idea of attenuation: he produced weakened cultures that protected against chicken cholera, anthrax (1881) and rabies (1885), and named them vaccines in Jenner’s honour.\nÉlie Metchnikoff described phagocytosis.\nEmil von Behring and Shibasaburo Kitasato showed that serum from immunised animals contained antitoxins against diphtheria and tetanus.\n\nThese discoveries opened the fields of cellular and humoral immunity (see Chapter 35).\nViruses\n\nIn 1892 Dmitri Ivanovsky showed that sap from tobacco plants with mosaic disease remained infectious after passing through porcelain filters that retained bacteria (14).\nMartinus Beijerinck repeated the work independently and concluded in 1898 that the agent was a contagium vivum fluidum, a living infectious fluid, rather than a bacterium (15). This agent, tobacco mosaic virus (TMV), was the first virus to be recognised.\nIn the same year Friedrich Loeffler and Paul Frosch showed that foot-and-mouth disease of cattle was also caused by a filterable agent, the first known animal virus.\nViruses that infect bacteria, bacteriophages, were described by Frederick Twort in 1915 (16) and independently by Félix d’Hérelle in 1917 (17).\n\nViruses are covered in Chapter 28.\nMicrobial ecology\n\nSergei Winogradsky and Martinus Beijerinck showed that soil and water microbes carry out chemical transformations essential to life on Earth.\nWinogradsky discovered chemolithotrophy (bacteria that obtain energy by oxidising inorganic compounds such as ammonia or hydrogen sulfide).\nBeijerinck developed the enrichment culture technique and isolated free-living nitrogen-fixing bacteria.\n\nTheir work founded environmental microbiology (see Chapter 31).\n\n\n\n\n\n\nTipMicrobiology in India\n\n\n\n\nMalaria transmission (1897). Ronald Ross, working in Secunderabad, found pigmented malaria parasites in the stomach wall of mosquitoes fed on the blood of a malaria patient (18). This established that mosquitoes transmit malaria, and Ross received the Nobel Prize in 1902.\nCholera and plague vaccines (1890s). Waldemar Haffkine tested his cholera vaccine on a large scale in India from 1893, and in 1896–97, working in Bombay (Mumbai), produced a vaccine against bubonic plague. His Bombay laboratory became today’s Haffkine Institute (19).\nCholera toxin (1959). Sambhu Nath De, in Kolkata, showed that bacteria-free culture filtrates of Vibrio cholerae caused fluid accumulation in rabbit intestinal loops (20). This was the discovery of cholera enterotoxin, the cause of the watery diarrhoea of cholera.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>History and Scope</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-from-antibiotics-to-the-molecular-era",
+    "href": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-from-antibiotics-to-the-molecular-era",
+    "title": "1  History and Scope",
+    "section": "1.4 From antibiotics to the molecular era",
+    "text": "1.4 From antibiotics to the molecular era\n\n1.4.1 Chemotherapy and antibiotics\nPaul Ehrlich searched systematically for a “magic bullet”, a chemical that would kill a pathogen without harming the host. In 1910 he introduced Salvarsan, an arsenic compound active against syphilis, the first modern synthetic chemotherapeutic agent. In the 1930s Gerhard Domagk showed that the dye Prontosil protected mice against streptococcal infection, which led to the sulfonamides.\nIn 1928, Alexander Fleming noticed that a contaminating mould on a plate of staphylococci had cleared the bacteria around it. He showed that broth filtrates of the Penicilliummould mould killed many Gram-positive bacteria and named the active substance penicillin (21). Fleming could not purify it in useful amounts. A decade later, Howard Florey, Ernst Chain and their colleagues in Oxford purified penicillin and showed that it cured streptococcal infections in mice (22), and it went into mass production during the Second World War.\nSelman Waksman and his students screened soil actinomycetes systematically for antibacterial compounds. In 1944 they reported streptomycin, which, unlike penicillin, was active against many Gram-negative bacteria (23); it was soon shown to act against M. tuberculosis as well, giving the first effective drug for tuberculosis. Waksman also coined the term “antibiotic”. Within a few years, resistance to each new drug was reported, and antimicrobial resistance remains one of the central problems of medical microbiology (see Chapter 49 and Chapter 50).\n\n\n1.4.2 Microbes and the birth of molecular biology\nBacteria and their viruses grow quickly, have small genomes and can be studied in very large numbers, which made them the main experimental organisms of early molecular biology (Table 1.1).\n\n\n\nTable 1.1: Microbial discoveries that built molecular biology\n\n\n\n\n\n\n\n\n\n\nYear\nScientists\nDiscovery\n\n\n\n\n1928\nGriffith\nA heat-killed virulent strain of Streptococcus pneumoniaecapsulated could “transform” a live non-virulent strain into a virulent one (24)\n\n\n1944\nAvery, MacLeod and McCarty\nThe transforming principle is DNA (25)\n\n\n1946\nLederberg and Tatum\nGenetic recombination between strains of Escherichia coli, later shown to be conjugation (26)\n\n\n1952\nZinder and Lederberg\nTransduction: gene transfer by bacteriophage in Salmonella (27)\n\n\n1952\nHershey and Chase\nPhage DNA, not protein, enters the host cell and carries the genetic information (28)\n\n\n1953\nWatson and Crick\nThe double-helix structure of DNA (29)\n\n\n1961\nJacob and Monod\nThe operon model of gene regulation, from the lac genes of E. coli (30)\n\n\n1973\nCohen, Chang, Boyer and Helling\nRecombinant plasmids constructed in vitro and propagated in E. coli, the start of genetic engineering (31)\n\n\n1977\nSanger, Nicklen and Coulson\nChain-termination DNA sequencing (32)\n\n\n1985\nSaiki, Mullis and colleagues\nPolymerase chain reaction (PCR) (33)\n\n\n1995\nFleischmann and colleagues\nFirst complete genome of a free-living organism, Haemophilus influenzae (34)\n\n\n2012\nJinek, Doudna, Charpentier and colleagues\nCRISPR–Cas9, a bacterial immune system, reprogrammed as a genome-editing tool (35)\n\n\n\n\n\n\nThese topics are developed in Parts IV and V, starting with Chapter 14.\n\n\n1.4.3 Rethinking the tree of life\nUntil the 1970s, living things were divided into prokaryotes and eukaryotes, with all prokaryotes regarded as bacteria. By comparing 16S ribosomal RNA sequences, Carl Woese and George Fox showed that methane-producing “bacteria” were as distinct from other bacteria as both were from eukaryotes (36). Woese, Kandler and Wheelis later proposed three domains of life: Bacteria, Archaea and Eucarya (Eukarya) (37). Ribosomal RNA sequencing also became the basis of modern bacterial classification and of culture-independent studies of microbial communities (see Chapter 23 and Chapter 25).\nA further example of how microbiology keeps overturning accepted ideas came in 1984, when Barry Marshall and Robin Warren reported curved bacilli, later named Helicobacter pylorimicroaerophile, in the stomachs of patients with gastritis and peptic ulcers (38). Ulcers had been attributed to stress and acid; they are now treated with antibiotics.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>History and Scope</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-branches-and-scope-of-microbiology",
+    "href": "chapters/01-foundations/01-history-and-scope-of-microbiology.html#sec-branches-and-scope-of-microbiology",
+    "title": "1  History and Scope",
+    "section": "1.5 Branches and scope of microbiology Beyond syllabus",
+    "text": "1.5 Branches and scope of microbiology Beyond syllabus\nMicroorganisms are the most abundant and diverse living things on Earth. The planet is estimated to hold about 4–6 × 1030 prokaryotic cells (39), and scaling laws suggest there may be around a trillion microbial species, nearly all of them still undescribed (40). Microbiology therefore reaches into almost every other area of biology, and it is usually divided by organism group or by application.\nBy organism group\n\nBacteriology: bacteria (Part VI).\nMycology: fungi.\nPhycology: algae, including microalgae.\nProtozoology: protozoa (protistology more broadly).\nVirology: viruses, viroids and prions.\n\nBy application or approach\n\nMedical microbiology and immunology: infectious diseases, their diagnosis, treatment and prevention, and the host’s defences (Parts VIII and IX).\nMicrobial physiology, genetics and molecular biology: how microbes grow, obtain energy and regulate their genes (Parts II–IV).\nEnvironmental and marine microbiology: microbes in soil, water and the oceans, nutrient cycles, bioremediation and bioleaching (Part VII).\nAgricultural microbiology: plant–microbe interactions, biofertilizers and crop protection (Part XII).\nFood and dairy microbiology: fermentation, spoilage, preservation and food safety (Part X).\nIndustrial microbiology and biotechnology: production of antibiotics, enzymes, organic acids and other products, and genetic engineering (Parts V and XI).\nMicrobial genomics and bioinformatics: sequencing and analysing genomes and whole communities (metagenomics), now central to almost every branch (Part V).\n\nThese branches overlap heavily. A study of antibiotic resistance in a river, for example, draws on environmental microbiology, medical microbiology and genomics at the same time.\n\n\n\n\n1. Hooke R. 1665. Micrographia: Or some physiological descriptions of minute bodies made by magnifying glasses. John Martyn; James Allestry, London. https://collections.nlm.nih.gov/catalog/nlm:nlmuid-2366075R-bk.\n\n\n2. Gest H. 2004. The discovery of microorganisms by Robert Hooke and Antoni van Leeuwenhoek, fellows of the Royal Society. Notes and Records of the Royal Society of London 58:187–201.\n\n\n3. Leeuwenhoek A van. 1677. Observations, communicated to the publisher by Mr. Antony van Leewenhoeck, in a Dutch letter of the 9th Octob. 1676 here English’d: Concerning little animals by him observed in rain-well-sea- and snow water; as also in water wherein pepper had lain infused. Philosophical Transactions of the Royal Society of London 12:821–831.\n\n\n4. Lane N. 2015. The unseen world: Reflections on Leeuwenhoek (1677) “Concerning little animals”. Philosophical Transactions of the Royal Society B: Biological Sciences 370:20140344.\n\n\n5. Pasteur L. 1861. Mémoire sur les corpuscules organisés qui existent dans l’atmosphère. Examen de la doctrine des générations spontanées. Annales des Sciences Naturelles (Zoologie), 4e série 16:5–98.\n\n\n6. Semmelweis IP. 1861. Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers. C. A. Hartleben, Pest, Wien und Leipzig.\n\n\n7. Lister J. 1867. On the antiseptic principle in the practice of surgery. British Medical Journal 2:246–248.\n\n\n8. Koch R. 1876. Die Ätiologie der Milzbrand-Krankheit, begründet auf die Entwicklungsgeschichte des Bacillus Anthracis. Beiträge zur Biologie der Pflanzen 2:277–310.\n\n\n9. Koch R. 1882. Die Ätiologie der Tuberculose. Berliner Klinische Wochenschrift 19:221–230.\n\n\n10. Fredricks DN, Relman DA. 1996. Sequence-based identification of microbial pathogens: A reconsideration of Koch’s postulates. Clinical Microbiology Reviews 9:18–33.\n\n\n11. Petri JR. 1887. Eine kleine Modification des Koch’schen Plattenverfahrens. Centralblatt für Bakteriologie und Parasitenkunde 1:279–280.\n\n\n12. Gram HC. 1884. Über die isolirte Färbung der Schizomyceten in Schnitt- und Trockenpräparaten. Fortschritte der Medicin 2:185–189.\n\n\n13. Jenner E. 1798. An inquiry into the causes and effects of the variolae vaccinae. Sampson Low, London.\n\n\n14. Iwanowski D. 1892. Über die Mosaikkrankheit der Tabakspflanze. Bulletin de l’Académie Impériale des Sciences de St-Pétersbourg 35:67–70.\n\n\n15. Beijerinck MW. 1898. Ueber ein Contagium vivum fluidum als Ursache der Fleckenkrankheit der Tabaksblätter. Verhandelingen der Koninklijke Akademie van Wetenschappen te Amsterdam 6:3–21.\n\n\n16. Twort FW. 1915. An investigation on the nature of ultra-microscopic viruses. The Lancet 186:1241–1243.\n\n\n17. d’Hérelle F. 1917. Sur un microbe invisible antagoniste des bacilles dysentériques. Comptes Rendus de l’Académie des Sciences 165:373–375.\n\n\n18. Ross R. 1897. On some peculiar pigmented cells found in two mosquitos fed on malarial blood. British Medical Journal 2:1786–1788.\n\n\n19. Hawgood BJ. 2007. Waldemar Mordecai Haffkine, CIE (1860–1930): Prophylactic vaccination against cholera and bubonic plague in British India. Journal of Medical Biography 15:9–19.\n\n\n20. De SN. 1959. Enterotoxicity of bacteria-free culture-filtrate of Vibrio cholerae. Nature 183:1533–1534.\n\n\n21. Fleming A. 1929. On the antibacterial action of cultures of a penicillium, with special reference to their use in the isolation of B. influenzæ. British Journal of Experimental Pathology 10:226–236.\n\n\n22. Chain E, Florey HW, Gardner AD, Heatley NG, Jennings MA, Orr-Ewing J, Sanders AG. 1940. Penicillin as a chemotherapeutic agent. The Lancet 236:226–228.\n\n\n23. Schatz A, Bugie E, Waksman SA. 1944. Streptomycin, a substance exhibiting antibiotic activity against Gram-positive and Gram-negative bacteria. Proceedings of the Society for Experimental Biology and Medicine 55:66–69.\n\n\n24. Griffith F. 1928. The significance of pneumococcal types. Journal of Hygiene 27:113–159.\n\n\n25. Avery OT, MacLeod CM, McCarty M. 1944. Studies on the chemical nature of the substance inducing transformation of pneumococcal types. Journal of Experimental Medicine 79:137–158.\n\n\n26. Lederberg J, Tatum EL. 1946. Gene recombination in Escherichia coli. Nature 158:558.\n\n\n27. Zinder ND, Lederberg J. 1952. Genetic exchange in salmonella. Journal of Bacteriology 64:679–699.\n\n\n28. Hershey AD, Chase M. 1952. Independent functions of viral protein and nucleic acid in growth of bacteriophage. Journal of General Physiology 36:39–56.\n\n\n29. Watson JD, Crick FHC. 1953. Molecular structure of nucleic acids: A structure for deoxyribose nucleic acid. Nature 171:737–738.\n\n\n30. Jacob F, Monod J. 1961. Genetic regulatory mechanisms in the synthesis of proteins. Journal of Molecular Biology 3:318–356.\n\n\n31. Cohen SN, Chang ACY, Boyer HW, Helling RB. 1973. Construction of biologically functional bacterial plasmids in vitro. Proceedings of the National Academy of Sciences 70:3240–3244.\n\n\n32. Sanger F, Nicklen S, Coulson AR. 1977. DNA sequencing with chain-terminating inhibitors. Proceedings of the National Academy of Sciences 74:5463–5467.\n\n\n33. Saiki RK, Scharf S, Faloona F, Mullis KB, Horn GT, Erlich HA, Arnheim N. 1985. Enzymatic amplification of β-globin genomic sequences and restriction site analysis for diagnosis of sickle cell anemia. Science 230:1350–1354.\n\n\n34. Fleischmann RD, Adams MD, White O, Clayton RA, others. 1995. Whole-genome random sequencing and assembly of Haemophilus influenzae Rd. Science 269:496–512.\n\n\n35. Jinek M, Chylinski K, Fonfara I, Hauer M, Doudna JA, Charpentier E. 2012. A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity. Science 337:816–821.\n\n\n36. Woese CR, Fox GE. 1977. Phylogenetic structure of the prokaryotic domain: The primary kingdoms. Proceedings of the National Academy of Sciences 74:5088–5090.\n\n\n37. Woese CR, Kandler O, Wheelis ML. 1990. Towards a natural system of organisms: Proposal for the domains Archaea, Bacteria, and Eucarya. Proceedings of the National Academy of Sciences 87:4576–4579.\n\n\n38. Marshall BJ, Warren JR. 1984. Unidentified curved bacilli in the stomach of patients with gastritis and peptic ulceration. The Lancet 323:1311–1315.\n\n\n39. Whitman WB, Coleman DC, Wiebe WJ. 1998. Prokaryotes: The unseen majority. Proceedings of the National Academy of Sciences 95:6578–6583.\n\n\n40. Locey KJ, Lennon JT. 2016. Scaling laws predict global microbial diversity. Proceedings of the National Academy of Sciences 113:5970–5975.",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>History and Scope</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/02-microscopy-and-staining.html",
+    "href": "chapters/01-foundations/02-microscopy-and-staining.html",
+    "title": "2  Microscopy and Staining",
+    "section": "",
+    "text": "2.1 Light microscopy Beyond syllabus",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Microscopy and Staining</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/02-microscopy-and-staining.html#sec-electron-microscopy",
+    "href": "chapters/01-foundations/02-microscopy-and-staining.html#sec-electron-microscopy",
+    "title": "2  Microscopy and Staining",
+    "section": "2.2 Electron microscopy Beyond syllabus",
+    "text": "2.2 Electron microscopy Beyond syllabus",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Microscopy and Staining</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/02-microscopy-and-staining.html#sec-simple-differential-and-special-stains",
+    "href": "chapters/01-foundations/02-microscopy-and-staining.html#sec-simple-differential-and-special-stains",
+    "title": "2  Microscopy and Staining",
+    "section": "2.3 Simple, differential and special stains Beyond syllabus",
+    "text": "2.3 Simple, differential and special stains Beyond syllabus",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Microscopy and Staining</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/03-prokaryotic-cell-structure.html",
+    "href": "chapters/01-foundations/03-prokaryotic-cell-structure.html",
+    "title": "3  Prokaryotic Cell Structure",
+    "section": "",
+    "text": "3.1 Size, shape and arrangement Beyond syllabus",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Prokaryotic Cell Structure</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/03-prokaryotic-cell-structure.html#sec-cell-envelope-of-gram-positive-and-gram",
+    "href": "chapters/01-foundations/03-prokaryotic-cell-structure.html#sec-cell-envelope-of-gram-positive-and-gram",
+    "title": "3  Prokaryotic Cell Structure",
+    "section": "3.2 Cell envelope of Gram-positive and Gram-negative bacteria Beyond syllabus",
+    "text": "3.2 Cell envelope of Gram-positive and Gram-negative bacteria Beyond syllabus",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Prokaryotic Cell Structure</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/03-prokaryotic-cell-structure.html#sec-appendages-flagella-pili-and-capsules",
+    "href": "chapters/01-foundations/03-prokaryotic-cell-structure.html#sec-appendages-flagella-pili-and-capsules",
+    "title": "3  Prokaryotic Cell Structure",
+    "section": "3.3 Appendages: flagella, pili and capsules Beyond syllabus",
+    "text": "3.3 Appendages: flagella, pili and capsules Beyond syllabus",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Prokaryotic Cell Structure</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-foundations/03-prokaryotic-cell-structure.html#sec-inclusions-and-endospores",
+    "href": "chapters/01-foundations/03-prokaryotic-cell-structure.html#sec-inclusions-and-endospores",
+    "title": "3  Prokaryotic Cell Structure",
+    "section": "3.4 Inclusions and endospores Beyond syllabus",
+    "text": "3.4 Inclusions and endospores Beyond syllabus",
+    "crumbs": [
+      "Foundations",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Prokaryotic Cell Structure</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/01-microbial-nutrition.html",
+    "href": "chapters/02-microbial-growth-and-control/01-microbial-nutrition.html",
+    "title": "4  Microbial Nutrition",
+    "section": "",
+    "text": "4.1 Nutritional groups: autotrophs and heterotrophs",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Microbial Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/01-microbial-nutrition.html#sec-nutritional-mutants-auxotrophs",
+    "href": "chapters/02-microbial-growth-and-control/01-microbial-nutrition.html#sec-nutritional-mutants-auxotrophs",
+    "title": "4  Microbial Nutrition",
+    "section": "4.2 Nutritional mutants (auxotrophs) and their uses",
+    "text": "4.2 Nutritional mutants (auxotrophs) and their uses",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Microbial Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/01-microbial-nutrition.html#sec-nutrient-uptake",
+    "href": "chapters/02-microbial-growth-and-control/01-microbial-nutrition.html#sec-nutrient-uptake",
+    "title": "4  Microbial Nutrition",
+    "section": "4.3 Nutrient uptake Beyond syllabus",
+    "text": "4.3 Nutrient uptake Beyond syllabus",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Microbial Nutrition</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html",
+    "href": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html",
+    "title": "5  Culture Media and Pure Cultures",
+    "section": "",
+    "text": "5.1 Media for bacteria, fungi and algae",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Culture Media and Pure Cultures</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html#sec-cultivation-of-aerobic-and-anaerobic",
+    "href": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html#sec-cultivation-of-aerobic-and-anaerobic",
+    "title": "5  Culture Media and Pure Cultures",
+    "section": "5.2 Cultivation of aerobic and anaerobic microbes",
+    "text": "5.2 Cultivation of aerobic and anaerobic microbes",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Culture Media and Pure Cultures</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html#sec-isolation-of-pure-cultures",
+    "href": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html#sec-isolation-of-pure-cultures",
+    "title": "5  Culture Media and Pure Cultures",
+    "section": "5.3 Isolation of pure cultures",
+    "text": "5.3 Isolation of pure cultures",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Culture Media and Pure Cultures</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html#sec-preservation-and-maintenance-of-cultures",
+    "href": "chapters/02-microbial-growth-and-control/02-culture-media-and-pure-cultures.html#sec-preservation-and-maintenance-of-cultures",
+    "title": "5  Culture Media and Pure Cultures",
+    "section": "5.4 Preservation and maintenance of cultures",
+    "text": "5.4 Preservation and maintenance of cultures",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Culture Media and Pure Cultures</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/03-microbial-growth.html",
+    "href": "chapters/02-microbial-growth-and-control/03-microbial-growth.html",
+    "title": "6  Microbial Growth",
+    "section": "",
+    "text": "6.1 The bacterial growth curve",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Microbial Growth</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/03-microbial-growth.html#sec-batch-synchronous-and-continuous-culture",
+    "href": "chapters/02-microbial-growth-and-control/03-microbial-growth.html#sec-batch-synchronous-and-continuous-culture",
+    "title": "6  Microbial Growth",
+    "section": "6.2 Batch, synchronous and continuous culture",
+    "text": "6.2 Batch, synchronous and continuous culture",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Microbial Growth</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/03-microbial-growth.html#sec-measuring-microbial-growth",
+    "href": "chapters/02-microbial-growth-and-control/03-microbial-growth.html#sec-measuring-microbial-growth",
+    "title": "6  Microbial Growth",
+    "section": "6.3 Measuring microbial growth",
+    "text": "6.3 Measuring microbial growth",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Microbial Growth</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/03-microbial-growth.html#sec-physical-and-chemical-factors-affecting",
+    "href": "chapters/02-microbial-growth-and-control/03-microbial-growth.html#sec-physical-and-chemical-factors-affecting",
+    "title": "6  Microbial Growth",
+    "section": "6.4 Physical and chemical factors affecting growth",
+    "text": "6.4 Physical and chemical factors affecting growth",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Microbial Growth</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html",
+    "href": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html",
+    "title": "7  Control of Microorganisms",
+    "section": "",
+    "text": "7.1 Sterilization: physical methods",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Control of Microorganisms</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html#sec-disinfection-chemical-agents",
+    "href": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html#sec-disinfection-chemical-agents",
+    "title": "7  Control of Microorganisms",
+    "section": "7.2 Disinfection: chemical agents",
+    "text": "7.2 Disinfection: chemical agents",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Control of Microorganisms</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html#sec-mode-of-action-of-disinfectants",
+    "href": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html#sec-mode-of-action-of-disinfectants",
+    "title": "7  Control of Microorganisms",
+    "section": "7.3 Mode of action of disinfectants",
+    "text": "7.3 Mode of action of disinfectants",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Control of Microorganisms</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html#sec-testing-disinfectants",
+    "href": "chapters/02-microbial-growth-and-control/04-control-of-microorganisms.html#sec-testing-disinfectants",
+    "title": "7  Control of Microorganisms",
+    "section": "7.4 Testing disinfectants",
+    "text": "7.4 Testing disinfectants",
+    "crumbs": [
+      "Microbial Growth and Control",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Control of Microorganisms</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-microbial-metabolism/01-metabolism-and-carbon-assimilation.html",
+    "href": "chapters/03-microbial-metabolism/01-metabolism-and-carbon-assimilation.html",
+    "title": "8  Metabolism and Carbon Assimilation",
+    "section": "",
+    "text": "8.1 Energy metabolism: glycolysis, respiration and fermentation Beyond syllabus",
+    "crumbs": [
+      "Microbial Metabolism",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Metabolism and Carbon Assimilation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-microbial-metabolism/01-metabolism-and-carbon-assimilation.html#sec-autotrophic-co2-fixation-and-carbon",
+    "href": "chapters/03-microbial-metabolism/01-metabolism-and-carbon-assimilation.html#sec-autotrophic-co2-fixation-and-carbon",
+    "title": "8  Metabolism and Carbon Assimilation",
+    "section": "8.2 Autotrophic CO2 fixation and carbon assimilation",
+    "text": "8.2 Autotrophic CO2 fixation and carbon assimilation",
+    "crumbs": [
+      "Microbial Metabolism",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Metabolism and Carbon Assimilation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/03-microbial-metabolism/01-metabolism-and-carbon-assimilation.html#sec-studying-pathways-with-auxotrophs",
+    "href": "chapters/03-microbial-metabolism/01-metabolism-and-carbon-assimilation.html#sec-studying-pathways-with-auxotrophs",
+    "title": "8  Metabolism and Carbon Assimilation",
+    "section": "8.3 Studying pathways with auxotrophs",
+    "text": "8.3 Studying pathways with auxotrophs",
+    "crumbs": [
+      "Microbial Metabolism",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Metabolism and Carbon Assimilation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/01-dna-replication.html",
+    "href": "chapters/04-molecular-biology-and-genetics/01-dna-replication.html",
+    "title": "9  DNA Replication",
+    "section": "",
+    "text": "9.1 Mechanism of replication",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>DNA Replication</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/01-dna-replication.html#sec-enzymology-of-replication",
+    "href": "chapters/04-molecular-biology-and-genetics/01-dna-replication.html#sec-enzymology-of-replication",
+    "title": "9  DNA Replication",
+    "section": "9.2 Enzymology of replication",
+    "text": "9.2 Enzymology of replication",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>DNA Replication</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/02-transcription.html",
+    "href": "chapters/04-molecular-biology-and-genetics/02-transcription.html",
+    "title": "10  Transcription",
+    "section": "",
+    "text": "10.1 RNA polymerases and transcription factors",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Transcription</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/02-transcription.html#sec-initiation-elongation-and-termination",
+    "href": "chapters/04-molecular-biology-and-genetics/02-transcription.html#sec-initiation-elongation-and-termination",
+    "title": "10  Transcription",
+    "section": "10.2 Initiation, elongation and termination",
+    "text": "10.2 Initiation, elongation and termination",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Transcription</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/02-transcription.html#sec-inhibitors-of-transcription",
+    "href": "chapters/04-molecular-biology-and-genetics/02-transcription.html#sec-inhibitors-of-transcription",
+    "title": "10  Transcription",
+    "section": "10.3 Inhibitors of transcription",
+    "text": "10.3 Inhibitors of transcription",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Transcription</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html",
+    "href": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html",
+    "title": "11  RNA Processing and Types of RNA",
+    "section": "",
+    "text": "11.1 Capping, splicing and polyadenylation",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>RNA Processing and Types of RNA</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html#sec-rna-processing-and-editing",
+    "href": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html#sec-rna-processing-and-editing",
+    "title": "11  RNA Processing and Types of RNA",
+    "section": "11.2 RNA processing and editing",
+    "text": "11.2 RNA processing and editing",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>RNA Processing and Types of RNA</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html#sec-structure-and-function-of-rna-types",
+    "href": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html#sec-structure-and-function-of-rna-types",
+    "title": "11  RNA Processing and Types of RNA",
+    "section": "11.3 Structure and function of RNA types",
+    "text": "11.3 Structure and function of RNA types",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>RNA Processing and Types of RNA</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html#sec-rna-transport",
+    "href": "chapters/04-molecular-biology-and-genetics/03-rna-processing-and-types-of-rna.html#sec-rna-transport",
+    "title": "11  RNA Processing and Types of RNA",
+    "section": "11.4 RNA transport",
+    "text": "11.4 RNA transport",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>RNA Processing and Types of RNA</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html",
+    "href": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html",
+    "title": "12  Translation and Protein Targeting",
+    "section": "",
+    "text": "12.1 The genetic code",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Translation and Protein Targeting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-ribosomes-and-aminoacyl-trna-synthetases",
+    "href": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-ribosomes-and-aminoacyl-trna-synthetases",
+    "title": "12  Translation and Protein Targeting",
+    "section": "12.2 Ribosomes and aminoacyl-tRNA synthetases",
+    "text": "12.2 Ribosomes and aminoacyl-tRNA synthetases",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Translation and Protein Targeting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-mechanism-of-protein-synthesis",
+    "href": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-mechanism-of-protein-synthesis",
+    "title": "12  Translation and Protein Targeting",
+    "section": "12.3 Mechanism of protein synthesis and proofreading",
+    "text": "12.3 Mechanism of protein synthesis and proofreading",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Translation and Protein Targeting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-inhibitors-of-protein-synthesis",
+    "href": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-inhibitors-of-protein-synthesis",
+    "title": "12  Translation and Protein Targeting",
+    "section": "12.4 Inhibitors of protein synthesis",
+    "text": "12.4 Inhibitors of protein synthesis",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Translation and Protein Targeting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-post-translational-modifications",
+    "href": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-post-translational-modifications",
+    "title": "12  Translation and Protein Targeting",
+    "section": "12.5 Post-translational modifications",
+    "text": "12.5 Post-translational modifications",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Translation and Protein Targeting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-signal-peptides-the-signal-hypothesis",
+    "href": "chapters/04-molecular-biology-and-genetics/04-translation-and-protein-targeting.html#sec-signal-peptides-the-signal-hypothesis",
+    "title": "12  Translation and Protein Targeting",
+    "section": "12.6 Signal peptides, the signal hypothesis and protein trafficking",
+    "text": "12.6 Signal peptides, the signal hypothesis and protein trafficking",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Translation and Protein Targeting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/05-regulation-of-gene-expression.html",
+    "href": "chapters/04-molecular-biology-and-genetics/05-regulation-of-gene-expression.html",
+    "title": "13  Regulation of Gene Expression",
+    "section": "",
+    "text": "13.1 Operons and gene regulation in prokaryotes",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Regulation of Gene Expression</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/05-regulation-of-gene-expression.html#sec-control-at-the-level-of-transcription",
+    "href": "chapters/04-molecular-biology-and-genetics/05-regulation-of-gene-expression.html#sec-control-at-the-level-of-transcription",
+    "title": "13  Regulation of Gene Expression",
+    "section": "13.2 Control at the level of transcription",
+    "text": "13.2 Control at the level of transcription",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Regulation of Gene Expression</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/05-regulation-of-gene-expression.html#sec-control-at-the-level-of-translation",
+    "href": "chapters/04-molecular-biology-and-genetics/05-regulation-of-gene-expression.html#sec-control-at-the-level-of-translation",
+    "title": "13  Regulation of Gene Expression",
+    "section": "13.3 Control at the level of translation",
+    "text": "13.3 Control at the level of translation",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Regulation of Gene Expression</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html",
+    "href": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html",
+    "title": "14  Bacterial Gene Transfer and Mapping",
+    "section": "",
+    "text": "14.1 Transformation",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bacterial Gene Transfer and Mapping</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html#sec-transduction",
+    "href": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html#sec-transduction",
+    "title": "14  Bacterial Gene Transfer and Mapping",
+    "section": "14.2 Transduction",
+    "text": "14.2 Transduction",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bacterial Gene Transfer and Mapping</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html#sec-conjugation",
+    "href": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html#sec-conjugation",
+    "title": "14  Bacterial Gene Transfer and Mapping",
+    "section": "14.3 Conjugation",
+    "text": "14.3 Conjugation",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bacterial Gene Transfer and Mapping</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html#sec-mapping-the-bacterial-chromosome",
+    "href": "chapters/04-molecular-biology-and-genetics/06-bacterial-gene-transfer-and-mapping.html#sec-mapping-the-bacterial-chromosome",
+    "title": "14  Bacterial Gene Transfer and Mapping",
+    "section": "14.4 Mapping the bacterial chromosome",
+    "text": "14.4 Mapping the bacterial chromosome",
+    "crumbs": [
+      "Molecular Biology and Genetics",
+      "<span class='chapter-number'>14</span>  <span class='chapter-title'>Bacterial Gene Transfer and Mapping</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/01-tools-of-gene-manipulation.html",
+    "href": "chapters/05-genetic-engineering-and-omics/01-tools-of-gene-manipulation.html",
+    "title": "15  Tools of Gene Manipulation",
+    "section": "",
+    "text": "15.1 Isolation and purification of DNA and RNA",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Tools of Gene Manipulation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/01-tools-of-gene-manipulation.html#sec-restriction-enzymes-and-generating-dna",
+    "href": "chapters/05-genetic-engineering-and-omics/01-tools-of-gene-manipulation.html#sec-restriction-enzymes-and-generating-dna",
+    "title": "15  Tools of Gene Manipulation",
+    "section": "15.2 Restriction enzymes and generating DNA fragments",
+    "text": "15.2 Restriction enzymes and generating DNA fragments",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Tools of Gene Manipulation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/01-tools-of-gene-manipulation.html#sec-cloning-vectors-and-core-techniques",
+    "href": "chapters/05-genetic-engineering-and-omics/01-tools-of-gene-manipulation.html#sec-cloning-vectors-and-core-techniques",
+    "title": "15  Tools of Gene Manipulation",
+    "section": "15.3 Cloning vectors and core techniques",
+    "text": "15.3 Cloning vectors and core techniques",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>15</span>  <span class='chapter-title'>Tools of Gene Manipulation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/02-gene-cloning-and-libraries.html",
+    "href": "chapters/05-genetic-engineering-and-omics/02-gene-cloning-and-libraries.html",
+    "title": "16  Gene Cloning and Libraries",
+    "section": "",
+    "text": "16.1 Genomic and cDNA libraries",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Gene Cloning and Libraries</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/02-gene-cloning-and-libraries.html#sec-introducing-cloned-genes-into-hosts",
+    "href": "chapters/05-genetic-engineering-and-omics/02-gene-cloning-and-libraries.html#sec-introducing-cloned-genes-into-hosts",
+    "title": "16  Gene Cloning and Libraries",
+    "section": "16.2 Introducing cloned genes into hosts",
+    "text": "16.2 Introducing cloned genes into hosts",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Gene Cloning and Libraries</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/02-gene-cloning-and-libraries.html#sec-screening-recombinant-clones",
+    "href": "chapters/05-genetic-engineering-and-omics/02-gene-cloning-and-libraries.html#sec-screening-recombinant-clones",
+    "title": "16  Gene Cloning and Libraries",
+    "section": "16.3 Screening recombinant clones",
+    "text": "16.3 Screening recombinant clones",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>16</span>  <span class='chapter-title'>Gene Cloning and Libraries</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/03-expression-of-cloned-genes.html",
+    "href": "chapters/05-genetic-engineering-and-omics/03-expression-of-cloned-genes.html",
+    "title": "17  Expression of Cloned Genes",
+    "section": "",
+    "text": "17.1 Expression in prokaryotes and factors affecting it",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Expression of Cloned Genes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/03-expression-of-cloned-genes.html#sec-problems-with-heterologous-expression",
+    "href": "chapters/05-genetic-engineering-and-omics/03-expression-of-cloned-genes.html#sec-problems-with-heterologous-expression",
+    "title": "17  Expression of Cloned Genes",
+    "section": "17.2 Problems with heterologous expression",
+    "text": "17.2 Problems with heterologous expression",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Expression of Cloned Genes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/03-expression-of-cloned-genes.html#sec-applications-in-biology-agriculture",
+    "href": "chapters/05-genetic-engineering-and-omics/03-expression-of-cloned-genes.html#sec-applications-in-biology-agriculture",
+    "title": "17  Expression of Cloned Genes",
+    "section": "17.3 Applications in biology, agriculture and medicine",
+    "text": "17.3 Applications in biology, agriculture and medicine",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>17</span>  <span class='chapter-title'>Expression of Cloned Genes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html",
+    "href": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html",
+    "title": "18  PCR and Molecular Fingerprinting",
+    "section": "",
+    "text": "18.1 PCR and real-time PCR",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>PCR and Molecular Fingerprinting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-dna-fingerprinting-vntrs-and-snps",
+    "href": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-dna-fingerprinting-vntrs-and-snps",
+    "title": "18  PCR and Molecular Fingerprinting",
+    "section": "18.2 DNA fingerprinting, VNTRs and SNPs",
+    "text": "18.2 DNA fingerprinting, VNTRs and SNPs",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>PCR and Molecular Fingerprinting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-rflp-rapd-and-aflp",
+    "href": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-rflp-rapd-and-aflp",
+    "title": "18  PCR and Molecular Fingerprinting",
+    "section": "18.3 RFLP, RAPD and AFLP",
+    "text": "18.3 RFLP, RAPD and AFLP",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>PCR and Molecular Fingerprinting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-community-profiling-t-rflp-ardra-risa",
+    "href": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-community-profiling-t-rflp-ardra-risa",
+    "title": "18  PCR and Molecular Fingerprinting",
+    "section": "18.4 Community profiling: T-RFLP, ARDRA, RISA and DGGE/TGGE",
+    "text": "18.4 Community profiling: T-RFLP, ARDRA, RISA and DGGE/TGGE",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>PCR and Molecular Fingerprinting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-pcr-independent-amplification-mda",
+    "href": "chapters/05-genetic-engineering-and-omics/04-pcr-and-molecular-fingerprinting.html#sec-pcr-independent-amplification-mda",
+    "title": "18  PCR and Molecular Fingerprinting",
+    "section": "18.5 PCR-independent amplification (MDA)",
+    "text": "18.5 PCR-independent amplification (MDA)",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>18</span>  <span class='chapter-title'>PCR and Molecular Fingerprinting</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html",
+    "href": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html",
+    "title": "19  Mutagenesis, Blotting and Gene Silencing",
+    "section": "",
+    "text": "19.1 In vitro, deletion and signature-tagged mutagenesis",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Mutagenesis, Blotting and Gene Silencing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html#sec-southern-and-western-blots",
+    "href": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html#sec-southern-and-western-blots",
+    "title": "19  Mutagenesis, Blotting and Gene Silencing",
+    "section": "19.2 Southern and Western blots",
+    "text": "19.2 Southern and Western blots",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Mutagenesis, Blotting and Gene Silencing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html#sec-antisense-technology",
+    "href": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html#sec-antisense-technology",
+    "title": "19  Mutagenesis, Blotting and Gene Silencing",
+    "section": "19.3 Antisense technology",
+    "text": "19.3 Antisense technology",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Mutagenesis, Blotting and Gene Silencing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html#sec-rna-interference-sirna-and-microrna",
+    "href": "chapters/05-genetic-engineering-and-omics/05-mutagenesis-blotting-and-gene-silencing.html#sec-rna-interference-sirna-and-microrna",
+    "title": "19  Mutagenesis, Blotting and Gene Silencing",
+    "section": "19.4 RNA interference, siRNA and microRNA",
+    "text": "19.4 RNA interference, siRNA and microRNA",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>19</span>  <span class='chapter-title'>Mutagenesis, Blotting and Gene Silencing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/06-gene-therapy.html",
+    "href": "chapters/05-genetic-engineering-and-omics/06-gene-therapy.html",
+    "title": "20  Gene Therapy",
+    "section": "",
+    "text": "20.1 Gene replacement and gene targeting",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Gene Therapy</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/06-gene-therapy.html#sec-suicide-gene-therapy",
+    "href": "chapters/05-genetic-engineering-and-omics/06-gene-therapy.html#sec-suicide-gene-therapy",
+    "title": "20  Gene Therapy",
+    "section": "20.2 Suicide gene therapy",
+    "text": "20.2 Suicide gene therapy",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Gene Therapy</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/06-gene-therapy.html#sec-applications-and-limitations-of-gene",
+    "href": "chapters/05-genetic-engineering-and-omics/06-gene-therapy.html#sec-applications-and-limitations-of-gene",
+    "title": "20  Gene Therapy",
+    "section": "20.3 Applications and limitations of gene therapy",
+    "text": "20.3 Applications and limitations of gene therapy",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>20</span>  <span class='chapter-title'>Gene Therapy</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html",
+    "href": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html",
+    "title": "21  Sequencing and Genomics",
+    "section": "",
+    "text": "21.1 Sanger and automated sequencing",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Sequencing and Genomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html#sec-next-generation-sequencing",
+    "href": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html#sec-next-generation-sequencing",
+    "title": "21  Sequencing and Genomics",
+    "section": "21.2 Next-generation sequencing",
+    "text": "21.2 Next-generation sequencing",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Sequencing and Genomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html#sec-genomics-transcriptomics",
+    "href": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html#sec-genomics-transcriptomics",
+    "title": "21  Sequencing and Genomics",
+    "section": "21.3 Genomics, transcriptomics and metabolomics",
+    "text": "21.3 Genomics, transcriptomics and metabolomics",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Sequencing and Genomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html#sec-omic-databases",
+    "href": "chapters/05-genetic-engineering-and-omics/07-sequencing-and-genomics.html#sec-omic-databases",
+    "title": "21  Sequencing and Genomics",
+    "section": "21.4 Omic databases",
+    "text": "21.4 Omic databases",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>21</span>  <span class='chapter-title'>Sequencing and Genomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/08-proteomics.html",
+    "href": "chapters/05-genetic-engineering-and-omics/08-proteomics.html",
+    "title": "22  Proteomics",
+    "section": "",
+    "text": "22.1 Proteome, functional proteomics and metaproteome",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Proteomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/08-proteomics.html#sec-two-dimensional-electrophoresis",
+    "href": "chapters/05-genetic-engineering-and-omics/08-proteomics.html#sec-two-dimensional-electrophoresis",
+    "title": "22  Proteomics",
+    "section": "22.2 Two-dimensional electrophoresis and mass spectrometry",
+    "text": "22.2 Two-dimensional electrophoresis and mass spectrometry",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Proteomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/08-proteomics.html#sec-icat-yeast-two-hybrid-and-peptide-mass",
+    "href": "chapters/05-genetic-engineering-and-omics/08-proteomics.html#sec-icat-yeast-two-hybrid-and-peptide-mass",
+    "title": "22  Proteomics",
+    "section": "22.3 ICAT, yeast two-hybrid and peptide mass fingerprinting",
+    "text": "22.3 ICAT, yeast two-hybrid and peptide mass fingerprinting",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Proteomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/05-genetic-engineering-and-omics/08-proteomics.html#sec-omics-in-bioprospecting",
+    "href": "chapters/05-genetic-engineering-and-omics/08-proteomics.html#sec-omics-in-bioprospecting",
+    "title": "22  Proteomics",
+    "section": "22.4 Omics in bioprospecting",
+    "text": "22.4 Omics in bioprospecting",
+    "crumbs": [
+      "Genetic Engineering and Omics",
+      "<span class='chapter-number'>22</span>  <span class='chapter-title'>Proteomics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html",
+    "href": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html",
+    "title": "23  Bacterial Taxonomy and Identification",
+    "section": "",
+    "text": "23.1 Basis of classification",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Bacterial Taxonomy and Identification</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html#sec-major-taxonomic-groups-of-bacteria",
+    "href": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html#sec-major-taxonomic-groups-of-bacteria",
+    "title": "23  Bacterial Taxonomy and Identification",
+    "section": "23.2 Major taxonomic groups of bacteria",
+    "text": "23.2 Major taxonomic groups of bacteria",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Bacterial Taxonomy and Identification</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html#sec-biochemical-identification",
+    "href": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html#sec-biochemical-identification",
+    "title": "23  Bacterial Taxonomy and Identification",
+    "section": "23.3 Biochemical identification",
+    "text": "23.3 Biochemical identification",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Bacterial Taxonomy and Identification</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html#sec-serological-and-molecular-identification",
+    "href": "chapters/06-microbial-diversity/01-bacterial-taxonomy-and-identification.html#sec-serological-and-molecular-identification",
+    "title": "23  Bacterial Taxonomy and Identification",
+    "section": "23.4 Serological and molecular identification",
+    "text": "23.4 Serological and molecular identification",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>23</span>  <span class='chapter-title'>Bacterial Taxonomy and Identification</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html",
+    "href": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html",
+    "title": "24  Mycoplasma, Rickettsia, Chlamydia and Actinomycetes",
+    "section": "",
+    "text": "24.1 Mycoplasma (PPLO)",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Mycoplasma, Rickettsia, Chlamydia and Actinomycetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html#sec-rickettsia",
+    "href": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html#sec-rickettsia",
+    "title": "24  Mycoplasma, Rickettsia, Chlamydia and Actinomycetes",
+    "section": "24.2 Rickettsia",
+    "text": "24.2 Rickettsia",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Mycoplasma, Rickettsia, Chlamydia and Actinomycetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html#sec-chlamydia",
+    "href": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html#sec-chlamydia",
+    "title": "24  Mycoplasma, Rickettsia, Chlamydia and Actinomycetes",
+    "section": "24.3 Chlamydia",
+    "text": "24.3 Chlamydia",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Mycoplasma, Rickettsia, Chlamydia and Actinomycetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html#sec-actinomycetes",
+    "href": "chapters/06-microbial-diversity/02-mycoplasma-rickettsia-chlamydia.html#sec-actinomycetes",
+    "title": "24  Mycoplasma, Rickettsia, Chlamydia and Actinomycetes",
+    "section": "24.4 Actinomycetes",
+    "text": "24.4 Actinomycetes",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>24</span>  <span class='chapter-title'>Mycoplasma, Rickettsia, Chlamydia and Actinomycetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/03-archaea-and-extremophiles.html",
+    "href": "chapters/06-microbial-diversity/03-archaea-and-extremophiles.html",
+    "title": "25  Archaea and Extremophiles",
+    "section": "",
+    "text": "25.1 How archaea differ from bacteria",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Archaea and Extremophiles</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/03-archaea-and-extremophiles.html#sec-extremophiles",
+    "href": "chapters/06-microbial-diversity/03-archaea-and-extremophiles.html#sec-extremophiles",
+    "title": "25  Archaea and Extremophiles",
+    "section": "25.2 Extremophiles",
+    "text": "25.2 Extremophiles",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>25</span>  <span class='chapter-title'>Archaea and Extremophiles</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/04-fungi.html",
+    "href": "chapters/06-microbial-diversity/04-fungi.html",
+    "title": "26  Fungi",
+    "section": "",
+    "text": "26.1 General properties of fungi",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>Fungi</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/04-fungi.html#sec-classification-of-fungi",
+    "href": "chapters/06-microbial-diversity/04-fungi.html#sec-classification-of-fungi",
+    "title": "26  Fungi",
+    "section": "26.2 Classification of fungi Beyond syllabus",
+    "text": "26.2 Classification of fungi Beyond syllabus",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>26</span>  <span class='chapter-title'>Fungi</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/05-microalgae-and-protozoa.html",
+    "href": "chapters/06-microbial-diversity/05-microalgae-and-protozoa.html",
+    "title": "27  Microalgae and Protozoa",
+    "section": "",
+    "text": "27.1 Microalgae",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Microalgae and Protozoa</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/05-microalgae-and-protozoa.html#sec-protozoa",
+    "href": "chapters/06-microbial-diversity/05-microalgae-and-protozoa.html#sec-protozoa",
+    "title": "27  Microalgae and Protozoa",
+    "section": "27.2 Protozoa Beyond syllabus",
+    "text": "27.2 Protozoa Beyond syllabus",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>27</span>  <span class='chapter-title'>Microalgae and Protozoa</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/06-viruses-structure-classification.html",
+    "href": "chapters/06-microbial-diversity/06-viruses-structure-classification.html",
+    "title": "28  Viruses: Structure, Classification and Replication",
+    "section": "",
+    "text": "28.1 General properties of viruses",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Viruses: Structure, Classification and Replication</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/06-viruses-structure-classification.html#sec-principles-of-virus-structure",
+    "href": "chapters/06-microbial-diversity/06-viruses-structure-classification.html#sec-principles-of-virus-structure",
+    "title": "28  Viruses: Structure, Classification and Replication",
+    "section": "28.2 Principles of virus structure",
+    "text": "28.2 Principles of virus structure",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Viruses: Structure, Classification and Replication</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/06-viruses-structure-classification.html#sec-classification-of-dna-and-rna-viruses",
+    "href": "chapters/06-microbial-diversity/06-viruses-structure-classification.html#sec-classification-of-dna-and-rna-viruses",
+    "title": "28  Viruses: Structure, Classification and Replication",
+    "section": "28.3 Classification of DNA and RNA viruses",
+    "text": "28.3 Classification of DNA and RNA viruses",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Viruses: Structure, Classification and Replication</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/06-viruses-structure-classification.html#sec-replication-of-dna-and-rna-viruses",
+    "href": "chapters/06-microbial-diversity/06-viruses-structure-classification.html#sec-replication-of-dna-and-rna-viruses",
+    "title": "28  Viruses: Structure, Classification and Replication",
+    "section": "28.4 Replication of DNA and RNA viruses",
+    "text": "28.4 Replication of DNA and RNA viruses",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>28</span>  <span class='chapter-title'>Viruses: Structure, Classification and Replication</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/07-plant-viruses.html",
+    "href": "chapters/06-microbial-diversity/07-plant-viruses.html",
+    "title": "29  Plant Viruses",
+    "section": "",
+    "text": "29.1 Tobacco mosaic virus",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Plant Viruses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/07-plant-viruses.html#sec-cucumber-mosaic-virus",
+    "href": "chapters/06-microbial-diversity/07-plant-viruses.html#sec-cucumber-mosaic-virus",
+    "title": "29  Plant Viruses",
+    "section": "29.2 Cucumber mosaic virus",
+    "text": "29.2 Cucumber mosaic virus",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Plant Viruses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/07-plant-viruses.html#sec-tmv-cell-interaction-and-growth-cycle",
+    "href": "chapters/06-microbial-diversity/07-plant-viruses.html#sec-tmv-cell-interaction-and-growth-cycle",
+    "title": "29  Plant Viruses",
+    "section": "29.3 TMV-cell interaction and growth cycle",
+    "text": "29.3 TMV-cell interaction and growth cycle",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>29</span>  <span class='chapter-title'>Plant Viruses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/08-animal-viruses.html",
+    "href": "chapters/06-microbial-diversity/08-animal-viruses.html",
+    "title": "30  Animal Viruses",
+    "section": "",
+    "text": "30.1 Animal virus-cell interactions",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>Animal Viruses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/08-animal-viruses.html#sec-influenza-sv40-and-vaccinia-structure",
+    "href": "chapters/06-microbial-diversity/08-animal-viruses.html#sec-influenza-sv40-and-vaccinia-structure",
+    "title": "30  Animal Viruses",
+    "section": "30.2 Influenza, SV40 and vaccinia: structure",
+    "text": "30.2 Influenza, SV40 and vaccinia: structure",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>Animal Viruses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/08-animal-viruses.html#sec-growth-cycles-adenovirus-influenza",
+    "href": "chapters/06-microbial-diversity/08-animal-viruses.html#sec-growth-cycles-adenovirus-influenza",
+    "title": "30  Animal Viruses",
+    "section": "30.3 Growth cycles: adenovirus, influenza, hepatitis B and vaccinia",
+    "text": "30.3 Growth cycles: adenovirus, influenza, hepatitis B and vaccinia",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>Animal Viruses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/06-microbial-diversity/08-animal-viruses.html#sec-retroviruses-rsv-and-adeno-associated",
+    "href": "chapters/06-microbial-diversity/08-animal-viruses.html#sec-retroviruses-rsv-and-adeno-associated",
+    "title": "30  Animal Viruses",
+    "section": "30.4 Retroviruses, RSV and adeno-associated virus",
+    "text": "30.4 Retroviruses, RSV and adeno-associated virus",
+    "crumbs": [
+      "Microbial Diversity",
+      "<span class='chapter-number'>30</span>  <span class='chapter-title'>Animal Viruses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/01-microbial-ecology-and-biogeochemical.html",
+    "href": "chapters/07-environmental-and-marine-microbiology/01-microbial-ecology-and-biogeochemical.html",
+    "title": "31  Microbial Ecology and Biogeochemical Cycles",
+    "section": "",
+    "text": "31.1 Microbial communities and habitats Beyond syllabus",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Microbial Ecology and Biogeochemical Cycles</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/01-microbial-ecology-and-biogeochemical.html#sec-carbon-nitrogen-sulfur-and-phosphorus",
+    "href": "chapters/07-environmental-and-marine-microbiology/01-microbial-ecology-and-biogeochemical.html#sec-carbon-nitrogen-sulfur-and-phosphorus",
+    "title": "31  Microbial Ecology and Biogeochemical Cycles",
+    "section": "31.2 Carbon, nitrogen, sulfur and phosphorus cycles Beyond syllabus",
+    "text": "31.2 Carbon, nitrogen, sulfur and phosphorus cycles Beyond syllabus",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>31</span>  <span class='chapter-title'>Microbial Ecology and Biogeochemical Cycles</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/02-bioleaching.html",
+    "href": "chapters/07-environmental-and-marine-microbiology/02-bioleaching.html",
+    "title": "32  Bioleaching",
+    "section": "",
+    "text": "32.1 Microorganisms and chemistry of bioleaching",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Bioleaching</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/02-bioleaching.html#sec-factors-affecting-bioleaching",
+    "href": "chapters/07-environmental-and-marine-microbiology/02-bioleaching.html#sec-factors-affecting-bioleaching",
+    "title": "32  Bioleaching",
+    "section": "32.2 Factors affecting bioleaching",
+    "text": "32.2 Factors affecting bioleaching",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Bioleaching</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/02-bioleaching.html#sec-leaching-of-copper-uranium-and-gold",
+    "href": "chapters/07-environmental-and-marine-microbiology/02-bioleaching.html#sec-leaching-of-copper-uranium-and-gold",
+    "title": "32  Bioleaching",
+    "section": "32.3 Leaching of copper, uranium and gold",
+    "text": "32.3 Leaching of copper, uranium and gold",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>32</span>  <span class='chapter-title'>Bioleaching</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html",
+    "href": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html",
+    "title": "33  Bioremediation and Xenobiotics",
+    "section": "",
+    "text": "33.1 In situ and ex situ bioremediation",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Bioremediation and Xenobiotics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-hazardous-waste-and-heavy-metal-sites",
+    "href": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-hazardous-waste-and-heavy-metal-sites",
+    "title": "33  Bioremediation and Xenobiotics",
+    "section": "33.2 Hazardous waste and heavy-metal sites",
+    "text": "33.2 Hazardous waste and heavy-metal sites",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Bioremediation and Xenobiotics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-degradation-of-oil-detergents-plastics",
+    "href": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-degradation-of-oil-detergents-plastics",
+    "title": "33  Bioremediation and Xenobiotics",
+    "section": "33.3 Degradation of oil, detergents, plastics and pesticides",
+    "text": "33.3 Degradation of oil, detergents, plastics and pesticides",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Bioremediation and Xenobiotics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-biopolymers-and-the-superbug",
+    "href": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-biopolymers-and-the-superbug",
+    "title": "33  Bioremediation and Xenobiotics",
+    "section": "33.4 Biopolymers and the superbug",
+    "text": "33.4 Biopolymers and the superbug",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Bioremediation and Xenobiotics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-replacing-petrochemicals-and-reversing",
+    "href": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-replacing-petrochemicals-and-reversing",
+    "title": "33  Bioremediation and Xenobiotics",
+    "section": "33.5 Replacing petrochemicals and reversing global warming",
+    "text": "33.5 Replacing petrochemicals and reversing global warming",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Bioremediation and Xenobiotics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-fate-of-engineered-microorganisms",
+    "href": "chapters/07-environmental-and-marine-microbiology/03-bioremediation-and-xenobiotics.html#sec-fate-of-engineered-microorganisms",
+    "title": "33  Bioremediation and Xenobiotics",
+    "section": "33.6 Fate of engineered microorganisms",
+    "text": "33.6 Fate of engineered microorganisms",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>33</span>  <span class='chapter-title'>Bioremediation and Xenobiotics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html",
+    "href": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html",
+    "title": "34  Marine Microbiology, Biofouling and Corrosion",
+    "section": "",
+    "text": "34.1 Marine biofilms",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>Marine Microbiology, Biofouling and Corrosion</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html#sec-marine-polysaccharides-and-their",
+    "href": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html#sec-marine-polysaccharides-and-their",
+    "title": "34  Marine Microbiology, Biofouling and Corrosion",
+    "section": "34.2 Marine polysaccharides and their applications",
+    "text": "34.2 Marine polysaccharides and their applications",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>Marine Microbiology, Biofouling and Corrosion</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html#sec-biofouling-and-antifouling",
+    "href": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html#sec-biofouling-and-antifouling",
+    "title": "34  Marine Microbiology, Biofouling and Corrosion",
+    "section": "34.3 Biofouling and antifouling",
+    "text": "34.3 Biofouling and antifouling",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>Marine Microbiology, Biofouling and Corrosion</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html#sec-microbially-induced-corrosion",
+    "href": "chapters/07-environmental-and-marine-microbiology/04-marine-microbiology-biofouling.html#sec-microbially-induced-corrosion",
+    "title": "34  Marine Microbiology, Biofouling and Corrosion",
+    "section": "34.4 Microbially induced corrosion",
+    "text": "34.4 Microbially induced corrosion",
+    "crumbs": [
+      "Environmental and Marine Microbiology",
+      "<span class='chapter-number'>34</span>  <span class='chapter-title'>Marine Microbiology, Biofouling and Corrosion</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/01-overview-of-the-immune-system.html",
+    "href": "chapters/08-immunology/01-overview-of-the-immune-system.html",
+    "title": "35  Overview of the Immune System",
+    "section": "",
+    "text": "35.1 Innate and adaptive immunity Beyond syllabus",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Overview of the Immune System</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/01-overview-of-the-immune-system.html#sec-cells-and-organs-of-the-immune-system",
+    "href": "chapters/08-immunology/01-overview-of-the-immune-system.html#sec-cells-and-organs-of-the-immune-system",
+    "title": "35  Overview of the Immune System",
+    "section": "35.2 Cells and organs of the immune system",
+    "text": "35.2 Cells and organs of the immune system",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>35</span>  <span class='chapter-title'>Overview of the Immune System</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/02-antibodies.html",
+    "href": "chapters/08-immunology/02-antibodies.html",
+    "title": "36  Antibodies",
+    "section": "",
+    "text": "36.1 Structure of antibodies",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/02-antibodies.html#sec-classes-and-properties-of-antibodies",
+    "href": "chapters/08-immunology/02-antibodies.html#sec-classes-and-properties-of-antibodies",
+    "title": "36  Antibodies",
+    "section": "36.2 Classes and properties of antibodies",
+    "text": "36.2 Classes and properties of antibodies",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/02-antibodies.html#sec-affinity-and-avidity",
+    "href": "chapters/08-immunology/02-antibodies.html#sec-affinity-and-avidity",
+    "title": "36  Antibodies",
+    "section": "36.3 Affinity and avidity",
+    "text": "36.3 Affinity and avidity",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>36</span>  <span class='chapter-title'>Antibodies</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/03-lymphocytes-and-their-receptors.html",
+    "href": "chapters/08-immunology/03-lymphocytes-and-their-receptors.html",
+    "title": "37  Lymphocytes and Their Receptors",
+    "section": "",
+    "text": "37.1 Origin and maturation of B cells",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lymphocytes and Their Receptors</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/03-lymphocytes-and-their-receptors.html#sec-origin-and-maturation-of-t-cells",
+    "href": "chapters/08-immunology/03-lymphocytes-and-their-receptors.html#sec-origin-and-maturation-of-t-cells",
+    "title": "37  Lymphocytes and Their Receptors",
+    "section": "37.2 Origin and maturation of T cells",
+    "text": "37.2 Origin and maturation of T cells",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lymphocytes and Their Receptors</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/03-lymphocytes-and-their-receptors.html#sec-b-cell-and-t-cell-receptors",
+    "href": "chapters/08-immunology/03-lymphocytes-and-their-receptors.html#sec-b-cell-and-t-cell-receptors",
+    "title": "37  Lymphocytes and Their Receptors",
+    "section": "37.3 B-cell and T-cell receptors",
+    "text": "37.3 B-cell and T-cell receptors",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>37</span>  <span class='chapter-title'>Lymphocytes and Their Receptors</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/04-mhc-and-antigen-presentation.html",
+    "href": "chapters/08-immunology/04-mhc-and-antigen-presentation.html",
+    "title": "38  MHC and Antigen Presentation",
+    "section": "",
+    "text": "38.1 Immune response genes and MHC structure",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>MHC and Antigen Presentation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/04-mhc-and-antigen-presentation.html#sec-antigen-processing-and-presentation",
+    "href": "chapters/08-immunology/04-mhc-and-antigen-presentation.html#sec-antigen-processing-and-presentation",
+    "title": "38  MHC and Antigen Presentation",
+    "section": "38.2 Antigen processing and presentation",
+    "text": "38.2 Antigen processing and presentation",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>MHC and Antigen Presentation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/04-mhc-and-antigen-presentation.html#sec-mhc-restriction-and-control-of-t-cell",
+    "href": "chapters/08-immunology/04-mhc-and-antigen-presentation.html#sec-mhc-restriction-and-control-of-t-cell",
+    "title": "38  MHC and Antigen Presentation",
+    "section": "38.3 MHC restriction and control of T-cell responses",
+    "text": "38.3 MHC restriction and control of T-cell responses",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>38</span>  <span class='chapter-title'>MHC and Antigen Presentation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/05-immune-responses.html",
+    "href": "chapters/08-immunology/05-immune-responses.html",
+    "title": "39  Immune Responses",
+    "section": "",
+    "text": "39.1 Triggering the immune response",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Immune Responses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/05-immune-responses.html#sec-activation-and-differentiation-of-b",
+    "href": "chapters/08-immunology/05-immune-responses.html#sec-activation-and-differentiation-of-b",
+    "title": "39  Immune Responses",
+    "section": "39.2 Activation and differentiation of B and T cells",
+    "text": "39.2 Activation and differentiation of B and T cells",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Immune Responses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/05-immune-responses.html#sec-humoral-immunity-and-t-dependent-and-t",
+    "href": "chapters/08-immunology/05-immune-responses.html#sec-humoral-immunity-and-t-dependent-and-t",
+    "title": "39  Immune Responses",
+    "section": "39.3 Humoral immunity, and T-dependent and T-independent antigens",
+    "text": "39.3 Humoral immunity, and T-dependent and T-independent antigens",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Immune Responses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/05-immune-responses.html#sec-cell-mediated-immunity-and-effector",
+    "href": "chapters/08-immunology/05-immune-responses.html#sec-cell-mediated-immunity-and-effector",
+    "title": "39  Immune Responses",
+    "section": "39.4 Cell-mediated immunity and effector functions",
+    "text": "39.4 Cell-mediated immunity and effector functions",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Immune Responses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/05-immune-responses.html#sec-primary-and-secondary-responses-clonal",
+    "href": "chapters/08-immunology/05-immune-responses.html#sec-primary-and-secondary-responses-clonal",
+    "title": "39  Immune Responses",
+    "section": "39.5 Primary and secondary responses; clonal selection",
+    "text": "39.5 Primary and secondary responses; clonal selection",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Immune Responses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/05-immune-responses.html#sec-cytokines-and-immune-regulation",
+    "href": "chapters/08-immunology/05-immune-responses.html#sec-cytokines-and-immune-regulation",
+    "title": "39  Immune Responses",
+    "section": "39.6 Cytokines and immune regulation",
+    "text": "39.6 Cytokines and immune regulation",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>39</span>  <span class='chapter-title'>Immune Responses</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html",
+    "href": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html",
+    "title": "40  Tolerance and Hypersensitivity",
+    "section": "",
+    "text": "40.1 Immunological tolerance and its induction",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Tolerance and Hypersensitivity</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-i-hypersensitivity",
+    "href": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-i-hypersensitivity",
+    "title": "40  Tolerance and Hypersensitivity",
+    "section": "40.2 Type I hypersensitivity",
+    "text": "40.2 Type I hypersensitivity",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Tolerance and Hypersensitivity</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-ii-hypersensitivity",
+    "href": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-ii-hypersensitivity",
+    "title": "40  Tolerance and Hypersensitivity",
+    "section": "40.3 Type II hypersensitivity",
+    "text": "40.3 Type II hypersensitivity",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Tolerance and Hypersensitivity</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-iii-hypersensitivity",
+    "href": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-iii-hypersensitivity",
+    "title": "40  Tolerance and Hypersensitivity",
+    "section": "40.4 Type III hypersensitivity",
+    "text": "40.4 Type III hypersensitivity",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Tolerance and Hypersensitivity</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-iv-hypersensitivity",
+    "href": "chapters/08-immunology/06-tolerance-and-hypersensitivity.html#sec-type-iv-hypersensitivity",
+    "title": "40  Tolerance and Hypersensitivity",
+    "section": "40.5 Type IV hypersensitivity",
+    "text": "40.5 Type IV hypersensitivity",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>40</span>  <span class='chapter-title'>Tolerance and Hypersensitivity</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/07-antigen-antibody-reactions.html",
+    "href": "chapters/08-immunology/07-antigen-antibody-reactions.html",
+    "title": "41  Antigen-Antibody Reactions",
+    "section": "",
+    "text": "41.1 Agglutination",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Antigen-Antibody Reactions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/07-antigen-antibody-reactions.html#sec-precipitation-and-immunoelectrophoresis",
+    "href": "chapters/08-immunology/07-antigen-antibody-reactions.html#sec-precipitation-and-immunoelectrophoresis",
+    "title": "41  Antigen-Antibody Reactions",
+    "section": "41.2 Precipitation and immunoelectrophoresis",
+    "text": "41.2 Precipitation and immunoelectrophoresis",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Antigen-Antibody Reactions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/07-antigen-antibody-reactions.html#sec-complement-fixation",
+    "href": "chapters/08-immunology/07-antigen-antibody-reactions.html#sec-complement-fixation",
+    "title": "41  Antigen-Antibody Reactions",
+    "section": "41.3 Complement fixation",
+    "text": "41.3 Complement fixation",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Antigen-Antibody Reactions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/07-antigen-antibody-reactions.html#sec-neutralization",
+    "href": "chapters/08-immunology/07-antigen-antibody-reactions.html#sec-neutralization",
+    "title": "41  Antigen-Antibody Reactions",
+    "section": "41.4 Neutralization",
+    "text": "41.4 Neutralization",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Antigen-Antibody Reactions</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/08-immunodiagnostics.html",
+    "href": "chapters/08-immunology/08-immunodiagnostics.html",
+    "title": "42  Immunodiagnostics",
+    "section": "",
+    "text": "42.1 RIA and ELISA",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Immunodiagnostics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/08-immunodiagnostics.html#sec-immunoblotting",
+    "href": "chapters/08-immunology/08-immunodiagnostics.html#sec-immunoblotting",
+    "title": "42  Immunodiagnostics",
+    "section": "42.2 Immunoblotting",
+    "text": "42.2 Immunoblotting",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Immunodiagnostics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/08-immunodiagnostics.html#sec-flow-cytometry-and-facs",
+    "href": "chapters/08-immunology/08-immunodiagnostics.html#sec-flow-cytometry-and-facs",
+    "title": "42  Immunodiagnostics",
+    "section": "42.3 Flow cytometry and FACS",
+    "text": "42.3 Flow cytometry and FACS",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Immunodiagnostics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/08-immunology/08-immunodiagnostics.html#sec-polyclonal-and-monoclonal-antibodies",
+    "href": "chapters/08-immunology/08-immunodiagnostics.html#sec-polyclonal-and-monoclonal-antibodies",
+    "title": "42  Immunodiagnostics",
+    "section": "42.4 Polyclonal and monoclonal antibodies",
+    "text": "42.4 Polyclonal and monoclonal antibodies",
+    "crumbs": [
+      "Immunology",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Immunodiagnostics</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html",
+    "href": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html",
+    "title": "43  Clinical Specimens and Laboratory Diagnosis",
+    "section": "",
+    "text": "43.1 Collection, transport and processing of specimens",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Clinical Specimens and Laboratory Diagnosis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html#sec-urine-and-blood",
+    "href": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html#sec-urine-and-blood",
+    "title": "43  Clinical Specimens and Laboratory Diagnosis",
+    "section": "43.2 Urine and blood",
+    "text": "43.2 Urine and blood",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Clinical Specimens and Laboratory Diagnosis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html#sec-csf-and-sputum",
+    "href": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html#sec-csf-and-sputum",
+    "title": "43  Clinical Specimens and Laboratory Diagnosis",
+    "section": "43.3 CSF and sputum",
+    "text": "43.3 CSF and sputum",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Clinical Specimens and Laboratory Diagnosis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html#sec-faeces-pus-and-genital-swabs",
+    "href": "chapters/09-medical-microbiology/01-clinical-specimens-and-laboratory.html#sec-faeces-pus-and-genital-swabs",
+    "title": "43  Clinical Specimens and Laboratory Diagnosis",
+    "section": "43.4 Faeces, pus and genital swabs",
+    "text": "43.4 Faeces, pus and genital swabs",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Clinical Specimens and Laboratory Diagnosis</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html",
+    "href": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html",
+    "title": "44  Epidemiology and Infections in the Community and Hospital",
+    "section": "",
+    "text": "44.1 Principles of epidemiology Beyond syllabus",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Epidemiology and Infections in the Community and Hospital</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html#sec-nosocomial-infections",
+    "href": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html#sec-nosocomial-infections",
+    "title": "44  Epidemiology and Infections in the Community and Hospital",
+    "section": "44.2 Nosocomial infections",
+    "text": "44.2 Nosocomial infections",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Epidemiology and Infections in the Community and Hospital</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html#sec-water-borne-infections",
+    "href": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html#sec-water-borne-infections",
+    "title": "44  Epidemiology and Infections in the Community and Hospital",
+    "section": "44.3 Water-borne infections",
+    "text": "44.3 Water-borne infections",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Epidemiology and Infections in the Community and Hospital</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html#sec-air-borne-infections",
+    "href": "chapters/09-medical-microbiology/02-epidemiology-and-infections.html#sec-air-borne-infections",
+    "title": "44  Epidemiology and Infections in the Community and Hospital",
+    "section": "44.4 Air-borne infections",
+    "text": "44.4 Air-borne infections",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Epidemiology and Infections in the Community and Hospital</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/03-staphylococci-and-streptococci.html",
+    "href": "chapters/09-medical-microbiology/03-staphylococci-and-streptococci.html",
+    "title": "45  Staphylococci and Streptococci",
+    "section": "",
+    "text": "45.1 Staphylococcus",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>Staphylococci and Streptococci</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/03-staphylococci-and-streptococci.html#sec-streptococcus",
+    "href": "chapters/09-medical-microbiology/03-staphylococci-and-streptococci.html#sec-streptococcus",
+    "title": "45  Staphylococci and Streptococci",
+    "section": "45.2 Streptococcus",
+    "text": "45.2 Streptococcus",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>Staphylococci and Streptococci</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/04-corynebacterium-bacillus-and-clostridium.html",
+    "href": "chapters/09-medical-microbiology/04-corynebacterium-bacillus-and-clostridium.html",
+    "title": "46  Corynebacterium, Bacillus and Clostridium",
+    "section": "",
+    "text": "46.1 Corynebacterium",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Corynebacterium, Bacillus and Clostridium</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/04-corynebacterium-bacillus-and-clostridium.html#sec-bacillus",
+    "href": "chapters/09-medical-microbiology/04-corynebacterium-bacillus-and-clostridium.html#sec-bacillus",
+    "title": "46  Corynebacterium, Bacillus and Clostridium",
+    "section": "46.2 Bacillus",
+    "text": "46.2 Bacillus",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Corynebacterium, Bacillus and Clostridium</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/04-corynebacterium-bacillus-and-clostridium.html#sec-clostridium",
+    "href": "chapters/09-medical-microbiology/04-corynebacterium-bacillus-and-clostridium.html#sec-clostridium",
+    "title": "46  Corynebacterium, Bacillus and Clostridium",
+    "section": "46.3 Clostridium",
+    "text": "46.3 Clostridium",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Corynebacterium, Bacillus and Clostridium</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/05-mycobacterium.html",
+    "href": "chapters/09-medical-microbiology/05-mycobacterium.html",
+    "title": "47  Mycobacterium",
+    "section": "",
+    "text": "47.1 Mycobacterium tuberculosis",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Mycobacterium</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/05-mycobacterium.html#sec-mycobacterium-leprae-and-other",
+    "href": "chapters/09-medical-microbiology/05-mycobacterium.html#sec-mycobacterium-leprae-and-other",
+    "title": "47  Mycobacterium",
+    "section": "47.2 Mycobacterium leprae and other mycobacteria",
+    "text": "47.2 Mycobacterium leprae and other mycobacteria",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Mycobacterium</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html",
+    "href": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html",
+    "title": "48  Gram-negative Bacteria and Spirochaetes",
+    "section": "",
+    "text": "48.1 Neisseria",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Gram-negative Bacteria and Spirochaetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-escherichia",
+    "href": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-escherichia",
+    "title": "48  Gram-negative Bacteria and Spirochaetes",
+    "section": "48.2 Escherichia",
+    "text": "48.2 Escherichia",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Gram-negative Bacteria and Spirochaetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-salmonella",
+    "href": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-salmonella",
+    "title": "48  Gram-negative Bacteria and Spirochaetes",
+    "section": "48.3 Salmonella",
+    "text": "48.3 Salmonella",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Gram-negative Bacteria and Spirochaetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-shigella",
+    "href": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-shigella",
+    "title": "48  Gram-negative Bacteria and Spirochaetes",
+    "section": "48.4 Shigella",
+    "text": "48.4 Shigella",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Gram-negative Bacteria and Spirochaetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-pseudomonas",
+    "href": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-pseudomonas",
+    "title": "48  Gram-negative Bacteria and Spirochaetes",
+    "section": "48.5 Pseudomonas",
+    "text": "48.5 Pseudomonas",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Gram-negative Bacteria and Spirochaetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-treponema-pallidum",
+    "href": "chapters/09-medical-microbiology/06-gram-negative-bacteria-and-spirochaetes.html#sec-treponema-pallidum",
+    "title": "48  Gram-negative Bacteria and Spirochaetes",
+    "section": "48.6 Treponema pallidum",
+    "text": "48.6 Treponema pallidum",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Gram-negative Bacteria and Spirochaetes</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/07-antimicrobial-agents.html",
+    "href": "chapters/09-medical-microbiology/07-antimicrobial-agents.html",
+    "title": "49  Antimicrobial Agents",
+    "section": "",
+    "text": "49.1 Inhibitors of cell-wall synthesis",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Antimicrobial Agents</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/07-antimicrobial-agents.html#sec-inhibitors-of-protein-synthesis-2",
+    "href": "chapters/09-medical-microbiology/07-antimicrobial-agents.html#sec-inhibitors-of-protein-synthesis-2",
+    "title": "49  Antimicrobial Agents",
+    "section": "49.2 Inhibitors of protein synthesis",
+    "text": "49.2 Inhibitors of protein synthesis",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Antimicrobial Agents</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/07-antimicrobial-agents.html#sec-inhibitors-of-nucleic-acid-synthesis",
+    "href": "chapters/09-medical-microbiology/07-antimicrobial-agents.html#sec-inhibitors-of-nucleic-acid-synthesis",
+    "title": "49  Antimicrobial Agents",
+    "section": "49.3 Inhibitors of nucleic acid synthesis",
+    "text": "49.3 Inhibitors of nucleic acid synthesis",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Antimicrobial Agents</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/07-antimicrobial-agents.html#sec-antifungal-antiviral-and-antiparasitic",
+    "href": "chapters/09-medical-microbiology/07-antimicrobial-agents.html#sec-antifungal-antiviral-and-antiparasitic",
+    "title": "49  Antimicrobial Agents",
+    "section": "49.4 Antifungal, antiviral and antiparasitic agents",
+    "text": "49.4 Antifungal, antiviral and antiparasitic agents",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Antimicrobial Agents</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/08-antimicrobial-susceptibility.html",
+    "href": "chapters/09-medical-microbiology/08-antimicrobial-susceptibility.html",
+    "title": "50  Antimicrobial Susceptibility and Resistance",
+    "section": "",
+    "text": "50.1 Antimicrobial susceptibility tests",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Antimicrobial Susceptibility and Resistance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/08-antimicrobial-susceptibility.html#sec-mechanisms-of-resistance",
+    "href": "chapters/09-medical-microbiology/08-antimicrobial-susceptibility.html#sec-mechanisms-of-resistance",
+    "title": "50  Antimicrobial Susceptibility and Resistance",
+    "section": "50.2 Mechanisms of resistance",
+    "text": "50.2 Mechanisms of resistance",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Antimicrobial Susceptibility and Resistance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/08-antimicrobial-susceptibility.html#sec-spread-and-surveillance-of-resistance",
+    "href": "chapters/09-medical-microbiology/08-antimicrobial-susceptibility.html#sec-spread-and-surveillance-of-resistance",
+    "title": "50  Antimicrobial Susceptibility and Resistance",
+    "section": "50.3 Spread and surveillance of resistance",
+    "text": "50.3 Spread and surveillance of resistance",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Antimicrobial Susceptibility and Resistance</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html",
+    "href": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html",
+    "title": "51  Viral Diagnosis, Vaccines and Antivirals",
+    "section": "",
+    "text": "51.1 Methods of viral diagnosis and diagnostic kits",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Viral Diagnosis, Vaccines and Antivirals</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html#sec-viral-vaccines",
+    "href": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html#sec-viral-vaccines",
+    "title": "51  Viral Diagnosis, Vaccines and Antivirals",
+    "section": "51.2 Viral vaccines",
+    "text": "51.2 Viral vaccines",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Viral Diagnosis, Vaccines and Antivirals</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html#sec-antiviral-chemotherapy",
+    "href": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html#sec-antiviral-chemotherapy",
+    "title": "51  Viral Diagnosis, Vaccines and Antivirals",
+    "section": "51.3 Antiviral chemotherapy",
+    "text": "51.3 Antiviral chemotherapy",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Viral Diagnosis, Vaccines and Antivirals</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html#sec-interferons",
+    "href": "chapters/09-medical-microbiology/09-viral-diagnosis-vaccines-and-antivirals.html#sec-interferons",
+    "title": "51  Viral Diagnosis, Vaccines and Antivirals",
+    "section": "51.4 Interferons",
+    "text": "51.4 Interferons",
+    "crumbs": [
+      "Medical Microbiology",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Viral Diagnosis, Vaccines and Antivirals</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/01-microbiology-of-foods.html",
+    "href": "chapters/10-food-microbiology/01-microbiology-of-foods.html",
+    "title": "52  Microbiology of Foods",
+    "section": "",
+    "text": "52.1 Factors affecting microbial growth in food",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Microbiology of Foods</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/01-microbiology-of-foods.html#sec-fermented-foods-and-the-food-industry",
+    "href": "chapters/10-food-microbiology/01-microbiology-of-foods.html#sec-fermented-foods-and-the-food-industry",
+    "title": "52  Microbiology of Foods",
+    "section": "52.2 Fermented foods and the food industry",
+    "text": "52.2 Fermented foods and the food industry",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>52</span>  <span class='chapter-title'>Microbiology of Foods</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/02-food-safety.html",
+    "href": "chapters/10-food-microbiology/02-food-safety.html",
+    "title": "53  Food Safety",
+    "section": "",
+    "text": "53.1 Importance of safe food",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Food Safety</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/02-food-safety.html#sec-physical-chemical-and-biological-hazards",
+    "href": "chapters/10-food-microbiology/02-food-safety.html#sec-physical-chemical-and-biological-hazards",
+    "title": "53  Food Safety",
+    "section": "53.2 Physical, chemical and biological hazards",
+    "text": "53.2 Physical, chemical and biological hazards",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Food Safety</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/02-food-safety.html#sec-recent-concerns-in-food-safety",
+    "href": "chapters/10-food-microbiology/02-food-safety.html#sec-recent-concerns-in-food-safety",
+    "title": "53  Food Safety",
+    "section": "53.3 Recent concerns in food safety",
+    "text": "53.3 Recent concerns in food safety",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>53</span>  <span class='chapter-title'>Food Safety</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html",
+    "href": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html",
+    "title": "54  Food Spoilage and Preservation",
+    "section": "",
+    "text": "54.1 Principles of food preservation",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>Food Spoilage and Preservation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-fish-poultry-and-meat",
+    "href": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-fish-poultry-and-meat",
+    "title": "54  Food Spoilage and Preservation",
+    "section": "54.2 Fish, poultry and meat",
+    "text": "54.2 Fish, poultry and meat",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>Food Spoilage and Preservation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-milk-and-dairy-products",
+    "href": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-milk-and-dairy-products",
+    "title": "54  Food Spoilage and Preservation",
+    "section": "54.3 Milk and dairy products",
+    "text": "54.3 Milk and dairy products",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>Food Spoilage and Preservation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-fruits-and-vegetables",
+    "href": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-fruits-and-vegetables",
+    "title": "54  Food Spoilage and Preservation",
+    "section": "54.4 Fruits and vegetables",
+    "text": "54.4 Fruits and vegetables",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>Food Spoilage and Preservation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-cereals-and-cereal-products",
+    "href": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-cereals-and-cereal-products",
+    "title": "54  Food Spoilage and Preservation",
+    "section": "54.5 Cereals and cereal products",
+    "text": "54.5 Cereals and cereal products",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>Food Spoilage and Preservation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-canning-and-packaging",
+    "href": "chapters/10-food-microbiology/03-food-spoilage-and-preservation.html#sec-canning-and-packaging",
+    "title": "54  Food Spoilage and Preservation",
+    "section": "54.6 Canning and packaging",
+    "text": "54.6 Canning and packaging",
+    "crumbs": [
+      "Food Microbiology",
+      "<span class='chapter-number'>54</span>  <span class='chapter-title'>Food Spoilage and Preservation</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/01-fermentation-technology.html",
+    "href": "chapters/11-industrial-microbiology/01-fermentation-technology.html",
+    "title": "55  Fermentation Technology",
+    "section": "",
+    "text": "55.1 Types of fermentation processes",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Fermentation Technology</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/01-fermentation-technology.html#sec-scale-up-of-fermentation",
+    "href": "chapters/11-industrial-microbiology/01-fermentation-technology.html#sec-scale-up-of-fermentation",
+    "title": "55  Fermentation Technology",
+    "section": "55.2 Scale-up of fermentation",
+    "text": "55.2 Scale-up of fermentation",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>55</span>  <span class='chapter-title'>Fermentation Technology</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/02-downstream-processing.html",
+    "href": "chapters/11-industrial-microbiology/02-downstream-processing.html",
+    "title": "56  Downstream Processing",
+    "section": "",
+    "text": "56.1 Intracellular and extracellular products",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>56</span>  <span class='chapter-title'>Downstream Processing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/02-downstream-processing.html#sec-cell-disruption",
+    "href": "chapters/11-industrial-microbiology/02-downstream-processing.html#sec-cell-disruption",
+    "title": "56  Downstream Processing",
+    "section": "56.2 Cell disruption",
+    "text": "56.2 Cell disruption",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>56</span>  <span class='chapter-title'>Downstream Processing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/02-downstream-processing.html#sec-precipitation",
+    "href": "chapters/11-industrial-microbiology/02-downstream-processing.html#sec-precipitation",
+    "title": "56  Downstream Processing",
+    "section": "56.3 Precipitation",
+    "text": "56.3 Precipitation",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>56</span>  <span class='chapter-title'>Downstream Processing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/02-downstream-processing.html#sec-extractive-separations",
+    "href": "chapters/11-industrial-microbiology/02-downstream-processing.html#sec-extractive-separations",
+    "title": "56  Downstream Processing",
+    "section": "56.4 Extractive separations",
+    "text": "56.4 Extractive separations",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>56</span>  <span class='chapter-title'>Downstream Processing</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/03-microbial-products.html",
+    "href": "chapters/11-industrial-microbiology/03-microbial-products.html",
+    "title": "57  Microbial Products",
+    "section": "",
+    "text": "57.1 Antibiotics: beta-lactams and tetracycline",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>57</span>  <span class='chapter-title'>Microbial Products</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-organic-acids-citric-and-lactic-acid",
+    "href": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-organic-acids-citric-and-lactic-acid",
+    "title": "57  Microbial Products",
+    "section": "57.2 Organic acids: citric and lactic acid",
+    "text": "57.2 Organic acids: citric and lactic acid",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>57</span>  <span class='chapter-title'>Microbial Products</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-amino-acids-lysine-and-glutamic-acid",
+    "href": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-amino-acids-lysine-and-glutamic-acid",
+    "title": "57  Microbial Products",
+    "section": "57.3 Amino acids: lysine and glutamic acid",
+    "text": "57.3 Amino acids: lysine and glutamic acid",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>57</span>  <span class='chapter-title'>Microbial Products</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-enzymes-amylases-and-proteases",
+    "href": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-enzymes-amylases-and-proteases",
+    "title": "57  Microbial Products",
+    "section": "57.4 Enzymes: amylases and proteases",
+    "text": "57.4 Enzymes: amylases and proteases",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>57</span>  <span class='chapter-title'>Microbial Products</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-vitamins-b12-and-riboflavin",
+    "href": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-vitamins-b12-and-riboflavin",
+    "title": "57  Microbial Products",
+    "section": "57.5 Vitamins: B12 and riboflavin",
+    "text": "57.5 Vitamins: B12 and riboflavin",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>57</span>  <span class='chapter-title'>Microbial Products</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-alcohol-acetone-and-butanol",
+    "href": "chapters/11-industrial-microbiology/03-microbial-products.html#sec-alcohol-acetone-and-butanol",
+    "title": "57  Microbial Products",
+    "section": "57.6 Alcohol, acetone and butanol",
+    "text": "57.6 Alcohol, acetone and butanol",
+    "crumbs": [
+      "Industrial Microbiology",
+      "<span class='chapter-number'>57</span>  <span class='chapter-title'>Microbial Products</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/01-plant-microbe-interactions.html",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/01-plant-microbe-interactions.html",
+    "title": "58  Plant-Microbe Interactions and Biofertilizers",
+    "section": "",
+    "text": "58.1 Rhizosphere and nitrogen-fixing symbioses Beyond syllabus",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>58</span>  <span class='chapter-title'>Plant-Microbe Interactions and Biofertilizers</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/01-plant-microbe-interactions.html#sec-biofertilizers-and-biopesticides",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/01-plant-microbe-interactions.html#sec-biofertilizers-and-biopesticides",
+    "title": "58  Plant-Microbe Interactions and Biofertilizers",
+    "section": "58.2 Biofertilizers and biopesticides Beyond syllabus",
+    "text": "58.2 Biofertilizers and biopesticides Beyond syllabus",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>58</span>  <span class='chapter-title'>Plant-Microbe Interactions and Biofertilizers</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html",
+    "title": "59  Genetic Engineering of Crops",
+    "section": "",
+    "text": "59.1 Photosynthesis, nitrogen fixation and nutrient uptake",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>59</span>  <span class='chapter-title'>Genetic Engineering of Crops</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html#sec-tolerance-to-biotic-stress",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html#sec-tolerance-to-biotic-stress",
+    "title": "59  Genetic Engineering of Crops",
+    "section": "59.2 Tolerance to biotic stress",
+    "text": "59.2 Tolerance to biotic stress",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>59</span>  <span class='chapter-title'>Genetic Engineering of Crops</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html#sec-tolerance-to-abiotic-stress",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html#sec-tolerance-to-abiotic-stress",
+    "title": "59  Genetic Engineering of Crops",
+    "section": "59.3 Tolerance to abiotic stress",
+    "text": "59.3 Tolerance to abiotic stress",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>59</span>  <span class='chapter-title'>Genetic Engineering of Crops</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html#sec-improving-nutritional-quality",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/02-genetic-engineering-of-crops.html#sec-improving-nutritional-quality",
+    "title": "59  Genetic Engineering of Crops",
+    "section": "59.4 Improving nutritional quality",
+    "text": "59.4 Improving nutritional quality",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>59</span>  <span class='chapter-title'>Genetic Engineering of Crops</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html",
+    "title": "60  Nanobiotechnology in Agriculture",
+    "section": "",
+    "text": "60.1 Green synthesis of metallic nanoparticles",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Nanobiotechnology in Agriculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-characterization-and-structural-analysis",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-characterization-and-structural-analysis",
+    "title": "60  Nanobiotechnology in Agriculture",
+    "section": "60.2 Characterization and structural analysis",
+    "text": "60.2 Characterization and structural analysis",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Nanobiotechnology in Agriculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-nanofertilizers",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-nanofertilizers",
+    "title": "60  Nanobiotechnology in Agriculture",
+    "section": "60.3 Nanofertilizers",
+    "text": "60.3 Nanofertilizers",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Nanobiotechnology in Agriculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-nanobiosensors",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-nanobiosensors",
+    "title": "60  Nanobiotechnology in Agriculture",
+    "section": "60.4 Nanobiosensors",
+    "text": "60.4 Nanobiosensors",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Nanobiotechnology in Agriculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-nanoformulations-for-crop-improvement",
+    "href": "chapters/12-agricultural-microbiology-and-nanobiotechnology/03-nanobiotechnology-in-agriculture.html#sec-nanoformulations-for-crop-improvement",
+    "title": "60  Nanobiotechnology in Agriculture",
+    "section": "60.5 Nanoformulations for crop improvement",
+    "text": "60.5 Nanoformulations for crop improvement",
+    "crumbs": [
+      "Agricultural Microbiology and Nanobiotechnology",
+      "<span class='chapter-number'>60</span>  <span class='chapter-title'>Nanobiotechnology in Agriculture</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/appendices/01-laboratory-techniques-and-biosafety.html",
+    "href": "chapters/appendices/01-laboratory-techniques-and-biosafety.html",
+    "title": "Appendix A — Laboratory Techniques and Biosafety",
+    "section": "",
+    "text": "A.1 Aseptic technique Beyond syllabus",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Laboratory Techniques and Biosafety</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/appendices/01-laboratory-techniques-and-biosafety.html#sec-biosafety-levels-and-containment",
+    "href": "chapters/appendices/01-laboratory-techniques-and-biosafety.html#sec-biosafety-levels-and-containment",
+    "title": "Appendix A — Laboratory Techniques and Biosafety",
+    "section": "A.2 Biosafety levels and containment Beyond syllabus",
+    "text": "A.2 Biosafety levels and containment Beyond syllabus",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Laboratory Techniques and Biosafety</span>"
+    ]
+  },
+  {
+    "objectID": "organisms.html",
+    "href": "organisms.html",
+    "title": "Organism and topic index",
+    "section": "",
+    "text": "Cell wall and staining\nClick any badge in the book to jump to its list here.",
+    "crumbs": [
+      "Appendices",
+      "Organism and topic index"
+    ]
+  },
+  {
+    "objectID": "organisms.html#cell-wall-and-staining",
+    "href": "organisms.html#cell-wall-and-staining",
+    "title": "Organism and topic index",
+    "section": "",
+    "text": "Gram-positive\n\nBacillus anthracisspore-former: History and Scope: Koch and anthrax\nStreptococcus pneumoniaecapsulated: History and Scope: Microbes and the birth of molecular biology\n\n\n\nGram-negative\n\nEscherichia coli: History and Scope: Microbes and the birth of molecular biology\nHaemophilus influenzae: History and Scope: Microbes and the birth of molecular biology\nHelicobacter pylorimicroaerophile: History and Scope: Rethinking the tree of life\nNeisseria meningitidis: History and Scope: Koch’s postulates\nSalmonella: History and Scope: Microbes and the birth of molecular biology\nTreponema pallidum: History and Scope: Koch’s postulates\nVibrio cholerae: History and Scope: Koch’s postulates · History and Scope: Microbiology in India\n\n\n\nAcid-fast\n\nMycobacterium leprae: History and Scope: Koch’s postulates\nMycobacterium tuberculosis: History and Scope: Koch and anthrax",
+    "crumbs": [
+      "Appendices",
+      "Organism and topic index"
+    ]
+  },
+  {
+    "objectID": "organisms.html#cell-shape",
+    "href": "organisms.html#cell-shape",
+    "title": "Organism and topic index",
+    "section": "Cell shape",
+    "text": "Cell shape\n\nDiplococci (pairs)\n\nNeisseria meningitidis: History and Scope: Koch’s postulates\nStreptococcus pneumoniaecapsulated: History and Scope: Microbes and the birth of molecular biology\n\n\n\nRods (bacilli)\n\nBacillus anthracisspore-former: History and Scope: Koch and anthrax\nEscherichia coli: History and Scope: Microbes and the birth of molecular biology\nMycobacterium leprae: History and Scope: Koch’s postulates\nMycobacterium tuberculosis: History and Scope: Koch and anthrax\nSalmonella: History and Scope: Microbes and the birth of molecular biology\n\n\n\nCoccobacilli\n\nHaemophilus influenzae: History and Scope: Microbes and the birth of molecular biology\n\n\n\nCurved rods (vibrios)\n\nVibrio cholerae: History and Scope: Koch’s postulates · History and Scope: Microbiology in India\n\n\n\nSpirilla\n\nHelicobacter pylorimicroaerophile: History and Scope: Rethinking the tree of life\n\n\n\nSpirochaetes\n\nTreponema pallidum: History and Scope: Koch’s postulates",
+    "crumbs": [
+      "Appendices",
+      "Organism and topic index"
+    ]
+  },
+  {
+    "objectID": "organisms.html#fungal-form",
+    "href": "organisms.html#fungal-form",
+    "title": "Organism and topic index",
+    "section": "Fungal form",
+    "text": "Fungal form\n\nMoulds (mycelial)\n\nPenicilliummould: History and Scope: Chemotherapy and antibiotics",
+    "crumbs": [
+      "Appendices",
+      "Organism and topic index"
+    ]
+  },
+  {
+    "objectID": "organisms.html#biochemical-properties",
+    "href": "organisms.html#biochemical-properties",
+    "title": "Organism and topic index",
+    "section": "Biochemical properties",
+    "text": "Biochemical properties\n\nSpore-formers\n\nBacillus anthracisspore-former: History and Scope: Koch and anthrax\n\n\n\nCapsulated\n\nStreptococcus pneumoniaecapsulated: History and Scope: Microbes and the birth of molecular biology",
+    "crumbs": [
+      "Appendices",
+      "Organism and topic index"
+    ]
+  },
+  {
+    "objectID": "organisms.html#oxygen-requirement",
+    "href": "organisms.html#oxygen-requirement",
+    "title": "Organism and topic index",
+    "section": "Oxygen requirement",
+    "text": "Oxygen requirement\n\nMicroaerophiles\n\nHelicobacter pylorimicroaerophile: History and Scope: Rethinking the tree of life",
+    "crumbs": [
+      "Appendices",
+      "Organism and topic index"
+    ]
+  },
+  {
+    "objectID": "organisms.html#sections",
+    "href": "organisms.html#sections",
+    "title": "Organism and topic index",
+    "section": "Sections",
+    "text": "Sections\n\nBeyond syllabus\n\nHistory and Scope: Branches and scope of microbiology\nMicroscopy and Staining: Light microscopy\nMicroscopy and Staining: Electron microscopy\nMicroscopy and Staining: Simple, differential and special stains\nProkaryotic Cell Structure: Size, shape and arrangement\nProkaryotic Cell Structure: Cell envelope of Gram-positive and Gram-negative bacteria\nProkaryotic Cell Structure: Appendages: flagella, pili and capsules\nProkaryotic Cell Structure: Inclusions and endospores\nMicrobial Nutrition: Nutrient uptake\nMetabolism and Carbon Assimilation: Energy metabolism: glycolysis, respiration and fermentation\nFungi: Classification of fungi\nMicroalgae and Protozoa: Protozoa\nMicrobial Ecology and Biogeochemical Cycles: Microbial communities and habitats\nMicrobial Ecology and Biogeochemical Cycles: Carbon, nitrogen, sulfur and phosphorus cycles\nOverview of the Immune System: Innate and adaptive immunity\nEpidemiology and Infections in the Community and Hospital: Principles of epidemiology\nPlant-Microbe Interactions and Biofertilizers: Rhizosphere and nitrogen-fixing symbioses\nPlant-Microbe Interactions and Biofertilizers: Biofertilizers and biopesticides\nLaboratory Techniques and Biosafety: Aseptic technique\nLaboratory Techniques and Biosafety: Biosafety levels and containment",
+    "crumbs": [
+      "Appendices",
+      "Organism and topic index"
+    ]
+  }
+]

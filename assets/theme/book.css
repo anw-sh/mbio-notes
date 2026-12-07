@@ -1,0 +1,225 @@
+body {
+  font-weight: 300;
+}
+
+strong {
+  font-weight: 500;
+}
+
+/* Reference list at the end of each chapter: rule + heading */
+#refs {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--bs-border-color);
+}
+#refs::before {
+  content: "References";
+  display: block;
+  margin-bottom: .75rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.references {
+  font-size: 0.85em;
+}
+
+/* Highlighted text: [1676]{.hl} or [spontaneous generation]{.hl}
+   Medium weight plus a yellow marker stripe on the lower part of the line. */
+.hl {
+  font-weight: 500;
+  color: inherit;
+  padding: 0 .15em;
+  border-radius: .15em;
+  background: linear-gradient(transparent 55%, rgba(255, 230, 0, .55) 55%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+body.quarto-dark .hl {
+  background: linear-gradient(transparent 55%, rgba(255, 220, 0, .40) 55%);
+}
+/* Inside headings or bold text, keep the heavier weight */
+strong .hl, .hl strong, h1 .hl, h2 .hl, h3 .hl, h4 .hl { font-weight: inherit; }
+/* Tidbit: a tiny side fact, lighter than a callout.
+   ::: {.tidbit}
+   Robert Hooke worked as Robert Boyle's assistant.
+   :::
+   Optional label: ::: {.tidbit label="Trivia"}
+   Colour is the theme's $info cerulean; tint uses color-mix like the badges. */
+.tidbit {
+  --c: #0090C1;
+  position: relative;
+  margin: 1rem 0 1.25rem;
+  padding: .5rem .85rem .5rem 2.1rem;
+  font-size: .9em;
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--bs-body-color) 85%, transparent);
+  border-left: 2px dotted color-mix(in srgb, var(--c) 60%, transparent);
+  background: color-mix(in srgb, var(--c) 5%, transparent);
+  border-radius: 0 .4em .4em 0;
+}
+.tidbit::before {
+  content: "\2726";            /* small four-point star */
+  position: absolute;
+  left: .7rem;
+  top: .5rem;
+  color: var(--c);
+  font-size: .95em;
+}
+.tidbit > p { margin: 0; }
+.tidbit > p + p { margin-top: .35rem; }
+/* Label sits on its own small line above the text, styled like the badges */
+.tidbit[data-label] { padding-top: 1.5rem; }
+.tidbit[data-label]::after {
+  content: attr(data-label);
+  position: absolute;
+  left: 2.1rem;
+  top: .45rem;
+  font-weight: 500;
+  font-size: .72em;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--c);
+}
+body.quarto-dark .tidbit {
+  --c: #33B5E0;
+  background: color-mix(in srgb, var(--c) 8%, transparent);
+}
+
+/* Organism names: [Bacillus anthracis]{.org tags="gp,spore"}
+   Italic, regular weight, deep green. Badges inside keep their own look. */
+.org {
+  --org: #1B7F5B;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--org);
+}
+.org em, .org i:not(.bi):not(.mb-i) { font-style: italic; color: inherit; }
+.org .mb-badge { font-style: normal; }
+body.quarto-dark .org { --org: #5ED3A5; }
+strong .org, .org strong, h1 .org, h2 .org, h3 .org, h4 .org { font-weight: inherit; }
+
+/* Related panel: extra information, e.g. other discoveries from the same period.
+   ::: {.related label="Also in the 1860s"}
+   - **1861** Pasteur ...
+   :::
+   filters/related.lua turns it into a collapsible <details>. */
+.related {
+  --c: #1C209C;
+  margin: 1.25rem 0 1.5rem;
+  border: 1px solid color-mix(in srgb, var(--c) 18%, transparent);
+  border-radius: .5em;
+  font-size: .92em;
+}
+.related > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: .5rem .9rem;
+  font-weight: 500;
+  font-size: .95em;
+  color: var(--c);
+  user-select: none;
+}
+.related > summary::-webkit-details-marker { display: none; }
+.related > summary::before {
+  content: "";
+  display: inline-block;
+  width: .45em;
+  height: .45em;
+  margin-right: .6em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .15s ease;
+  vertical-align: .1em;
+}
+.related[open] > summary::before { transform: rotate(45deg); vertical-align: .2em; }
+.related > summary:hover { background: color-mix(in srgb, var(--c) 5%, transparent); }
+.related[open] > summary { border-bottom: 1px solid color-mix(in srgb, var(--c) 12%, transparent); }
+.related-body { padding: .75rem 1rem .5rem 1rem; }
+
+/* Timeline: a thin line on the left with a dot for each entry */
+.related-body ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.1rem;
+  border-left: 1.5px solid color-mix(in srgb, var(--c) 30%, transparent);
+}
+.related-body li {
+  position: relative;
+  margin: 0 0 .6rem;
+}
+.related-body li::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.1rem - 4px);
+  top: .55em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bs-body-bg, #fff);
+  border: 1.5px solid var(--c);
+}
+.related-body li > strong:first-child { color: var(--c); margin-right: .25em; }
+.related-body > p { margin: 0 0 .6rem; }
+body.quarto-dark .related { --c: #5978F6; }
+
+figcaption {
+  font-size: 0.85em;
+}
+/* For/against entries in a related timeline.
+   - [1668]{.against} Francesco Redi ...   /   - [1748]{.for} John Needham ...
+   The year takes the colour, and so does the entry's timeline dot.
+   Optional key line: [Supporting]{.key .for} [Dismissive]{.key .against} */
+.related-body .for, .related-body .against { font-weight: 600; margin-right: .25em; }
+.related-body .for { color: var(--c-for); }
+.related-body .against { color: var(--c-against); }
+.related { --c-for: #0090C1; --c-against: #C9184A; }
+body.quarto-dark .related { --c-for: #33B5E0; --c-against: #F0668C; }
+.related-body li:has(> .for)::before,
+.related-body li:has(> p > .for:first-child)::before { border-color: var(--c-for); background: var(--c-for); }
+.related-body li:has(> .against)::before,
+.related-body li:has(> p > .against:first-child)::before { border-color: var(--c-against); background: var(--c-against); }
+.related-body .key {
+  display: inline-block;
+  font-size: .8em;
+  font-weight: 500;
+  padding: .05em .55em;
+  margin-right: .4em;
+  border-radius: 1em;
+  border: 1px solid currentColor;
+}
+
+/* Collapsed tidbit: ::: {.tidbit collapse="true" label="Trivia"} */
+details.tidbit-collapse { padding: 0; }
+details.tidbit-collapse::before { top: .45rem; }
+details.tidbit-collapse > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: .45rem .85rem .45rem 2.1rem;
+  font-weight: 500;
+  font-size: .8em;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--c);
+  user-select: none;
+}
+details.tidbit-collapse > summary::-webkit-details-marker { display: none; }
+details.tidbit-collapse > summary::after {
+  content: "";
+  display: inline-block;
+  width: .4em;
+  height: .4em;
+  margin-left: .6em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .15s ease;
+  vertical-align: .1em;
+}
+details.tidbit-collapse[open] > summary::after { transform: rotate(45deg); vertical-align: .25em; }
+details.tidbit-collapse .tidbit-body { padding: 0 .85rem .55rem 2.1rem; }
+details.tidbit-collapse .tidbit-body > p { margin: 0; }
+details.tidbit-collapse .tidbit-body > p + p { margin-top: .35rem; }
+details.tidbit-collapse .tidbit-body ul { margin: .3rem 0 0; padding-left: 1.1rem; }
+details.tidbit-collapse .tidbit-body li { margin: 0 0 .2rem; }
+details.tidbit-collapse .tidbit-body li::marker { color: var(--c); }

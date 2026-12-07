@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1256 412" width="1256" height="412" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Koch's postulates in four panels" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,5 L0,9 Z" fill="#5F5664"/></marker></defs>
+<rect width="1256" height="412" fill="#fff"/>
+<g transform="translate(10,10)">
+<rect width="300" height="392" rx="18" fill="#F6F9FC" stroke="#E2E8F0" stroke-width="1.5"/>
+<circle cx="30" cy="36" r="16" fill="#1C209C"/>
+<text x="30" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">1</text>
+<text x="54" y="43" font-size="21" fill="#2E2532" font-weight="600" text-anchor="start">Found in every case</text>
+<circle cx="82" cy="112" r="30" fill="#FDECEF" stroke="#7F93AB" stroke-width="1.8"/>
+<rect x="66.0" y="98.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(20 72.0 100.0)"/>
+<rect x="86.0" y="102.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(80 92.0 104.0)"/>
+<rect x="62.0" y="114.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(140 68.0 116.0)"/>
+<rect x="80.0" y="120.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(40 86.0 122.0)"/>
+<rect x="74.0" y="108.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(110 80.0 110.0)"/>
+<rect x="90.0" y="118.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(10 96.0 120.0)"/>
+<rect x="72.0" y="128.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(70 78.0 130.0)"/>
+<path d="M82,142 L80,186" stroke="#7F93AB" stroke-width="1.4" stroke-dasharray="3 3"/>
+<g transform="translate(80,208) scale(0.82)">
+<path d="M-30,8 C-52,10 -60,-2 -70,6" fill="none" stroke="#7F93AB" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="32" ry="17" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="24" cy="-8" r="7" fill="#F4C7D2" stroke="#7F93AB" stroke-width="1.6"/>
+<ellipse cx="32" cy="4" rx="17" ry="11.5" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8" transform="rotate(18 32 4)"/>
+<circle cx="47" cy="11" r="2.4" fill="#E58FA5"/>
+<path d="M31,2 q3,2.5 6,0" fill="none" stroke="#2E2532" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M-12,15 l-3,5 M12,15 l3,5" stroke="#7F93AB" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="76" y="252" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">diseased</text>
+<circle cx="222" cy="112" r="30" fill="#FDECEF" stroke="#7F93AB" stroke-width="1.8"/>
+<text x="222" y="118" font-size="15" fill="#A0909A" font-weight="400" text-anchor="middle">none</text>
+<path d="M222,142 L220,184" stroke="#7F93AB" stroke-width="1.4" stroke-dasharray="3 3"/>
+<g transform="translate(220,208) scale(0.82)">
+<path d="M-30,8 C-52,10 -60,-2 -70,6" fill="none" stroke="#7F93AB" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="32" ry="19" fill="#E6EBF2" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="24" cy="-18" r="7" fill="#F4C7D2" stroke="#7F93AB" stroke-width="1.6"/>
+<ellipse cx="32" cy="-6" rx="17" ry="11.5" fill="#E6EBF2" stroke="#7F93AB" stroke-width="1.8" transform="rotate(10 32 -6)"/>
+<circle cx="48" cy="-2" r="2.4" fill="#E58FA5"/>
+<circle cx="34" cy="-8" r="2.2" fill="#2E2532"/>
+<path d="M-14,17 l-2,6 M14,17 l2,6" stroke="#7F93AB" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="216" y="252" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">healthy</text>
+<path d="M150,90 L150,260" stroke="#DCE3EC" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="150.0" y="322" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">Present in every</text>
+<text x="150.0" y="344" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">diseased host, absent</text>
+<text x="150.0" y="366" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">from healthy ones.</text>
+</g>
+<g transform="translate(322,10)">
+<rect width="300" height="392" rx="18" fill="#F6F9FC" stroke="#E2E8F0" stroke-width="1.5"/>
+<circle cx="30" cy="36" r="16" fill="#1C209C"/>
+<text x="30" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">2</text>
+<text x="54" y="43" font-size="21" fill="#2E2532" font-weight="600" text-anchor="start">Pure culture</text>
+<g transform="translate(0,-14)">
+<g transform="translate(120,112) scale(0.82)">
+<path d="M-30,8 C-52,10 -60,-2 -70,6" fill="none" stroke="#7F93AB" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="32" ry="17" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="24" cy="-8" r="7" fill="#F4C7D2" stroke="#7F93AB" stroke-width="1.6"/>
+<ellipse cx="32" cy="4" rx="17" ry="11.5" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8" transform="rotate(18 32 4)"/>
+<circle cx="47" cy="11" r="2.4" fill="#E58FA5"/>
+<path d="M31,2 q3,2.5 6,0" fill="none" stroke="#2E2532" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M-12,15 l-3,5 M12,15 l3,5" stroke="#7F93AB" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="120" y="152" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">diseased host</text>
+<path d="M120,162 L120,186" stroke="#5F5664" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<circle cx="92" cy="232" r="38" fill="#EEF6FB" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="92" cy="232" r="34" fill="#FBF0CF" stroke="#E7D7A6" stroke-width="1"/>
+<circle cx="72" cy="214" r="3.4" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="84" cy="210" r="3.9" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="97" cy="212" r="3.6" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="68" cy="228" r="4.0" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="78" cy="234" r="4.0" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="90" cy="226" r="3.1" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="102" cy="228" r="3.0" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="112" cy="236" r="4.3" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="86" cy="244" r="3.4" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="100" cy="246" r="3.4" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="110" cy="218" r="4.6" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="76" cy="250" r="3.8" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="94" cy="256" r="4.3" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="116" cy="230" r="3.8" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="100" cy="228" r="7" fill="none" stroke="#7F93AB" stroke-width="1.4"/>
+<path d="M106,224 L158,202 M106,232 L158,254" stroke="#7F93AB" stroke-width="1.3" stroke-dasharray="3 3"/>
+<circle cx="180" cy="228" r="28" fill="#FFFFFF" stroke="#7F93AB" stroke-width="1.8"/>
+<rect x="164.0" y="214.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(20 170.0 216.0)"/>
+<rect x="184.0" y="218.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(80 190.0 220.0)"/>
+<rect x="160.0" y="230.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(140 166.0 232.0)"/>
+<rect x="178.0" y="236.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(40 184.0 238.0)"/>
+<rect x="172.0" y="224.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(110 178.0 226.0)"/>
+<rect x="188.0" y="234.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(10 194.0 236.0)"/>
+<rect x="170.0" y="244.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(70 176.0 246.0)"/>
+<text x="150" y="292" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">one kind of colony</text>
+</g>
+<text x="150.0" y="322" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">Isolated from the</text>
+<text x="150.0" y="344" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">diseased host and grown</text>
+<text x="150.0" y="366" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">in pure culture.</text>
+</g>
+<g transform="translate(634,10)">
+<rect width="300" height="392" rx="18" fill="#F6F9FC" stroke="#E2E8F0" stroke-width="1.5"/>
+<circle cx="30" cy="36" r="16" fill="#1C209C"/>
+<text x="30" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">3</text>
+<text x="54" y="43" font-size="21" fill="#2E2532" font-weight="600" text-anchor="start">Same disease</text>
+<g transform="translate(70,92) rotate(28)">
+<rect x="-34" y="-8" width="50" height="16" rx="3" fill="#EEF6FB" stroke="#7F93AB" stroke-width="1.8"/>
+<rect x="-10" y="-6" width="24" height="12" fill="#E2B85A" fill-opacity=".8"/>
+<path d="M16,0 L36,0" stroke="#7F93AB" stroke-width="2"/><path d="M-34,0 L-48,0 M-48,-8 L-48,8" stroke="#7F93AB" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g transform="translate(150,124) scale(0.82)">
+<path d="M-30,8 C-52,10 -60,-2 -70,6" fill="none" stroke="#7F93AB" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="32" ry="19" fill="#E6EBF2" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="24" cy="-18" r="7" fill="#F4C7D2" stroke="#7F93AB" stroke-width="1.6"/>
+<ellipse cx="32" cy="-6" rx="17" ry="11.5" fill="#E6EBF2" stroke="#7F93AB" stroke-width="1.8" transform="rotate(10 32 -6)"/>
+<circle cx="48" cy="-2" r="2.4" fill="#E58FA5"/>
+<circle cx="34" cy="-8" r="2.2" fill="#2E2532"/>
+<path d="M-14,17 l-2,6 M14,17 l2,6" stroke="#7F93AB" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="150" y="166" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">healthy host</text>
+<path d="M150,176 L150,204" stroke="#5F5664" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<g transform="translate(150,236) scale(0.82)">
+<path d="M-30,8 C-52,10 -60,-2 -70,6" fill="none" stroke="#7F93AB" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="32" ry="17" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="24" cy="-8" r="7" fill="#F4C7D2" stroke="#7F93AB" stroke-width="1.6"/>
+<ellipse cx="32" cy="4" rx="17" ry="11.5" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8" transform="rotate(18 32 4)"/>
+<circle cx="47" cy="11" r="2.4" fill="#E58FA5"/>
+<path d="M31,2 q3,2.5 6,0" fill="none" stroke="#2E2532" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M-12,15 l-3,5 M12,15 l3,5" stroke="#7F93AB" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="150" y="280" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">same disease</text>
+<text x="150.0" y="322" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">The culture causes the</text>
+<text x="150.0" y="344" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">same disease in a healthy,</text>
+<text x="150.0" y="366" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">susceptible host.</text>
+</g>
+<g transform="translate(946,10)">
+<rect width="300" height="392" rx="18" fill="#F6F9FC" stroke="#E2E8F0" stroke-width="1.5"/>
+<circle cx="30" cy="36" r="16" fill="#1C209C"/>
+<text x="30" y="42" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">4</text>
+<text x="54" y="43" font-size="21" fill="#2E2532" font-weight="600" text-anchor="start">Recovered again</text>
+<g transform="translate(0,-14)">
+<g transform="translate(120,112) scale(0.82)">
+<path d="M-30,8 C-52,10 -60,-2 -70,6" fill="none" stroke="#7F93AB" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="32" ry="17" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="24" cy="-8" r="7" fill="#F4C7D2" stroke="#7F93AB" stroke-width="1.6"/>
+<ellipse cx="32" cy="4" rx="17" ry="11.5" fill="#EDE3E7" stroke="#7F93AB" stroke-width="1.8" transform="rotate(18 32 4)"/>
+<circle cx="47" cy="11" r="2.4" fill="#E58FA5"/>
+<path d="M31,2 q3,2.5 6,0" fill="none" stroke="#2E2532" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M-12,15 l-3,5 M12,15 l3,5" stroke="#7F93AB" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="120" y="152" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">infected host</text>
+<path d="M120,162 L120,186" stroke="#5F5664" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+<circle cx="92" cy="232" r="38" fill="#EEF6FB" stroke="#7F93AB" stroke-width="1.8"/>
+<circle cx="92" cy="232" r="34" fill="#FBF0CF" stroke="#E7D7A6" stroke-width="1"/>
+<circle cx="72" cy="214" r="3.4" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="84" cy="210" r="3.9" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="97" cy="212" r="3.6" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="68" cy="228" r="4.0" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="78" cy="234" r="4.0" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="90" cy="226" r="3.1" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="102" cy="228" r="3.0" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="112" cy="236" r="4.3" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="86" cy="244" r="3.4" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="100" cy="246" r="3.4" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="110" cy="218" r="4.6" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="76" cy="250" r="3.8" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="94" cy="256" r="4.3" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="116" cy="230" r="3.8" fill="#E2B85A" stroke="#C99A3A" stroke-width="1"/>
+<circle cx="100" cy="228" r="7" fill="none" stroke="#7F93AB" stroke-width="1.4"/>
+<path d="M106,224 L158,202 M106,232 L158,254" stroke="#7F93AB" stroke-width="1.3" stroke-dasharray="3 3"/>
+<circle cx="180" cy="228" r="28" fill="#FFFFFF" stroke="#7F93AB" stroke-width="1.8"/>
+<rect x="164.0" y="214.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(20 170.0 216.0)"/>
+<rect x="184.0" y="218.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(80 190.0 220.0)"/>
+<rect x="160.0" y="230.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(140 166.0 232.0)"/>
+<rect x="178.0" y="236.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(40 184.0 238.0)"/>
+<rect x="172.0" y="224.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(110 178.0 226.0)"/>
+<rect x="188.0" y="234.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(10 194.0 236.0)"/>
+<rect x="170.0" y="244.0" width="12" height="4" rx="2.0" fill="#006082" transform="rotate(70 176.0 246.0)"/>
+<text x="150" y="292" font-size="18" fill="#5F5664" font-weight="400" text-anchor="middle">same organism</text>
+<circle cx="246" cy="286" r="13" fill="#0090C1"/><path d="M240,286 l4.5,4.5 l8,-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="150.0" y="322" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">The same organism is</text>
+<text x="150.0" y="344" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">isolated again from the</text>
+<text x="150.0" y="366" font-size="17.5" fill="#5F5664" font-weight="400" text-anchor="middle">infected host.</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkYzY4ZGFhNi01ZTNlLTQ4NzAtYmMyMy0yZjhkOWE5OGRmNmMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMVQ+0kV9VKf7yZbDoxMoS8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozYTIzMDU1ZS0xMTJiLTQ3ZWEtYjc2Ni05NzQyMmM3YzlhMjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoEzflBkernw7bNPRmLhrsFgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggSFzfDCEaCDRXBWYHLpUjABbSOQSiZFY0yT1nWXUlCKOkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFq5CvaygVUKNIpacxphujoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGmhhTqCvl7+MW+uyz2U71dXsup1UuHBMk6KwOYHsJhGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTy1Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRjNjhkYWE2LTVlM2UtNDg3MC1iYzIzLTJmOGQ5YTk4ZGY2Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBhMDJlODVlLTdmZDctNGM0Ni1hZTQwLWNmNDUxMzE1MTQ0MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBIXN8MIRoINFcFZgculSMAFtI5BKJkVjTJPWdZdSUIo6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggJzh1aTwhmKJp7dAaz+jg9P29Hhs6zY6jSaNjECW+h+KiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggNPtxt1q/u/dq/WUG3aBAmBx/teGV9gKAryFX+sXQAeB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLWqrGYQA71cNQv3YHbOd5j0GQYPMs0PRzRU8Z0ZLWsLd6a6pLIpgnSJZwpPa9GHgCD8sw/3FfuFBGpxY4nH7Jc=</c2pa:manifest></metadata></svg>
