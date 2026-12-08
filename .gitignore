@@ -1,3 +1,5 @@
-/.quarto/
-**/*.quarto_ipynb
-/_book/
+_book/
+.quarto/
+/.luarc.json
+*_files/
+.DS_Store

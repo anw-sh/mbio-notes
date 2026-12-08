@@ -1,0 +1,50 @@
+# Renders the book with Quarto and uploads it to anv.life/notes/mbio/ over FTP,
+# on every push to main (or by hand from the Actions tab).
+#
+# Repository secrets (Settings > Secrets and variables > Actions > Secrets):
+#   FTP_SERVER    e.g. ftp.anv.life, or the IP shown in hPanel > Files > FTP Accounts
+#   FTP_USERNAME  the FTP user from hPanel
+#   FTP_PASSWORD  its password
+# Repository variable (Variables tab):
+#   FTP_ROOT      the folder that holds public_html, as seen over FTP, with a trailing
+#                 slash, e.g. "domains/anv.life/". Same value as in the site repo.
+#
+# Only changed pages are sent, and pages deleted from the book are removed from the server.
+name: Publish book
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: publish-book
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The pre-render script (scripts/collect_organisms.py) uses only the standard library
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
+
+      - name: Render
+        run: quarto render
+
+      - name: Upload to anv.life/notes/mbio/
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftp            # change to ftp if the connection is refused
+          local-dir: ./_book/
+          server-dir: ${{ vars.FTP_ROOT }}public_html/notes/mbio/
